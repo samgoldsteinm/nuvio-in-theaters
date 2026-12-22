@@ -1,0 +1,22 @@
+{
+  "id": "personal.in-theaters",
+  "version": "1.0.51",
+  "name": "In Theaters",
+  "description": "Major movies now in US theaters, released in the last 20 weeks.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "in-theaters",
+      "name": "In Theaters"
+    }
+  ]
+}
