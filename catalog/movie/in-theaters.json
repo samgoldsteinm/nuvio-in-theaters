@@ -4,407 +4,300 @@
       "id": "tt21357150",
       "type": "movie",
       "name": "Avengers: Doomsday",
-      "poster": "https://images.metahub.space/poster/small/tt21357150/img",
+      "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt21357150/img",
-      "logo": "https://images.metahub.space/logo/medium/tt21357150/img",
-      "description": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
       "released": "2026-12-18T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "genres": [
+        "Science Fiction",
         "Action",
-        "Adventure",
-        "Sci-Fi"
+        "Adventure"
       ]
     },
     {
       "id": "tt31378509",
       "type": "movie",
       "name": "Dune: Part Three",
-      "poster": "https://images.metahub.space/poster/small/tt31378509/img",
+      "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt31378509/img",
-      "logo": "https://images.metahub.space/logo/medium/tt31378509/img",
-      "description": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
       "released": "2026-12-18T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
-      ],
-      "imdbRating": "7.9"
+        "Science Fiction",
+        "Drama",
+        "Action"
+      ]
     },
     {
       "id": "tt32558705",
       "type": "movie",
       "name": "The Hunger Games: Sunrise on the Reaping",
-      "poster": "https://images.metahub.space/poster/small/tt32558705/img",
+      "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt32558705/img",
-      "logo": "https://images.metahub.space/logo/medium/tt32558705/img",
-      "description": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "released": "2026-11-20T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "tt27988879",
+      "type": "movie",
+      "name": "Ramayana: Rise of a Legend",
+      "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-11-05T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
       "genres": [
         "Action",
         "Adventure",
         "Fantasy"
-      ],
-      "imdbRating": "7.6"
+      ]
     },
     {
-      "id": "tt34491649",
+      "id": "tt38773219",
       "type": "movie",
-      "name": "Zero A.D.: The Birth of Christ",
-      "poster": "https://live.metahub.space/poster/small/tt34491649/img",
+      "name": "Ebenezer",
+      "poster": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "background": "https://live.metahub.space/background/medium/tt34491649/img",
-      "logo": "https://live.metahub.space/logo/medium/tt34491649/img",
-      "description": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+      "released": "2026-11-13T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "6.0"
-    },
-    {
-      "id": "tt34966140",
-      "type": "movie",
-      "name": "Focker-In-Law",
-      "poster": "https://images.metahub.space/poster/small/tt34966140/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt34966140/img",
-      "logo": "https://images.metahub.space/logo/medium/tt34966140/img",
-      "description": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
-      "released": "2026-11-25T00:00:00.000Z",
-      "genres": [
+        "Fantasy",
         "Comedy"
+      ]
+    },
+    {
+      "id": "tt38686316",
+      "type": "movie",
+      "name": "Ghost Soldier",
+      "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-11-11T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+      "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+      "genres": [
+        "Action",
+        "Thriller"
       ]
     },
     {
       "id": "tt38077943",
       "type": "movie",
       "name": "Hexed",
-      "poster": "https://images.metahub.space/poster/small/tt38077943/img",
+      "poster": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt38077943/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38077943/img",
-      "description": "An awkward teen and her Type-A mother learn her peculiarities might be magical powers, transforming their lives and revealing a hidden magical realm.",
       "released": "2026-11-25T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "description": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
       "genres": [
         "Animation",
         "Adventure",
+        "Fantasy",
+        "Family",
         "Comedy"
-      ]
-    },
-    {
-      "id": "tt32432428",
-      "type": "movie",
-      "name": "Violent Night 2",
-      "poster": "https://images.metahub.space/poster/small/tt32432428/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt32432428/img",
-      "logo": "https://images.metahub.space/logo/medium/tt32432428/img",
-      "description": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless Crime Lord and his henchmen overrunning the town's mall.",
-      "released": "2026-12-04T00:00:00.000Z",
-      "genres": [
-        "Action",
-        "Comedy"
-      ],
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt38773219",
-      "type": "movie",
-      "name": "Ebenezer: A Christmas Carol",
-      "poster": "https://images.metahub.space/poster/small/tt38773219/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt38773219/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38773219/img",
-      "description": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
-      "released": "2026-11-13T00:00:00.000Z",
-      "genres": [
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt11995650",
-      "type": "movie",
-      "name": "I Play Rocky",
-      "poster": "https://images.metahub.space/poster/small/tt11995650/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt11995650/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11995650/img",
-      "description": "A failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa.",
-      "released": "2026-11-20T00:00:00.000Z",
-      "genres": [
-        "Biography",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt2321555",
-      "type": "movie",
-      "name": "The Cat in the Hat",
-      "poster": "https://images.metahub.space/poster/small/tt2321555/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt2321555/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2321555/img",
-      "description": "Meet the Cat in the Hat you don't know in an all-new, epic adventure where mischief, magic and mayhem reign supreme.",
-      "released": "2026-11-06T00:00:00.000Z",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt36415529",
-      "type": "movie",
-      "name": "Behemoth!",
-      "poster": "https://images.metahub.space/poster/small/tt36415529/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt36415529/img",
-      "logo": "https://images.metahub.space/logo/medium/tt36415529/img",
-      "description": "Follows a musician from a family of musicians who returns to Los Angeles. A love letter to the music of the movies and the people who make it.",
-      "released": "2026-12-04T00:00:00.000Z",
-      "genres": [
-        "Drama",
-        "Music"
-      ]
-    },
-    {
-      "id": "tt38058097",
-      "type": "movie",
-      "name": "Club Kid",
-      "poster": "https://images.metahub.space/poster/small/tt38058097/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt38058097/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38058097/img",
-      "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "released": "2026-11-04T00:00:00.000Z",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt15799564",
-      "type": "movie",
-      "name": "Wild Horse Nine",
-      "poster": "https://images.metahub.space/poster/small/tt15799564/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt15799564/img",
-      "logo": "https://images.metahub.space/logo/medium/tt15799564/img",
-      "description": "CIA agents Chris and Lee face a trust-testing mission from Santiago to Easter Island during 1973 in Chile.",
-      "released": "2026-11-06T00:00:00.000Z",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt45368240",
-      "type": "movie",
-      "name": "You Can See Everything",
-      "poster": "https://images.metahub.space/poster/small/tt45368240/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt45368240/img",
-      "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
-      "description": "Thirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey.",
-      "released": "2026-10-16T00:00:00.000Z",
-      "genres": [
-        "Documentary",
-        "Biography"
-      ],
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt40564737",
-      "type": "movie",
-      "name": "George Michael: The Faith Tour",
-      "poster": "https://live.metahub.space/poster/small/tt40564737/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "background": "https://live.metahub.space/background/medium/tt40564737/img",
-      "logo": "https://live.metahub.space/logo/medium/tt40564737/img",
-      "description": "A stunning delve into George Michael's 1988 Faith Tour, as shot live at the famous Palais Omnisports de Paris-Bercy. This exclusive footage, assembled from a 14-camera shoot captured on 35mm over two nights (30–31 May 1988), features the 24-year-old pop star at the height of his powers.",
-      "genres": [
-        "Music",
-        "Documentary"
-      ],
-      "imdbRating": "8.6"
-    },
-    {
-      "id": "tt34385689",
-      "type": "movie",
-      "name": "Paper Tiger",
-      "poster": "https://images.metahub.space/poster/small/tt34385689/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt34385689/img",
-      "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
-      "description": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
-      "released": "2026-11-20T00:00:00.000Z",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt36482679",
-      "type": "movie",
-      "name": "The Only Living Pickpocket in New York",
-      "poster": "https://images.metahub.space/poster/small/tt36482679/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt36482679/img",
-      "logo": "https://images.metahub.space/logo/medium/tt36482679/img",
-      "description": "When a theft goes awry, a veteran pickpocket is sent on a mission through New York to reclaim it.",
-      "released": "2026-01-27T00:00:00.000Z",
-      "genres": [
-        "Crime",
-        "Sci-Fi",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt27988879",
-      "type": "movie",
-      "name": "Ramayana",
-      "poster": "https://images.metahub.space/poster/small/tt27988879/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt27988879/img",
-      "logo": "https://images.metahub.space/logo/medium/tt27988879/img",
-      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-      "released": "2026-11-08T00:00:00.000Z",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
       ]
     },
     {
       "id": "tt34384661",
       "type": "movie",
       "name": "Godzilla Minus Zero",
-      "poster": "https://images.metahub.space/poster/small/tt34384661/img",
+      "poster": "https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt34384661/img",
-      "logo": "https://images.metahub.space/logo/medium/tt34384661/img",
-      "description": "Direct continuation of Takashi Yamazaki's Godzilla Minus One.",
       "released": "2026-11-06T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+      "description": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
+        "Science Fiction",
+        "Horror",
+        "Action"
       ]
     },
     {
-      "id": "tt17055444",
+      "id": "tt34515768",
       "type": "movie",
-      "name": "Hershey",
-      "poster": "https://images.metahub.space/poster/small/tt17055444/img",
+      "name": "O.M: Operation Mole",
+      "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt17055444/img",
-      "logo": "https://images.metahub.space/logo/medium/tt17055444/img",
-      "description": "The origin story of Milton and Kitty Hershey, who, when confronted by tragedy, determine to leave their amassed chocolate fortune in the hands of children.",
-      "released": "2026-11-26T00:00:00.000Z",
-      "genres": [
-        "Biography",
-        "Drama",
-        "Family"
-      ]
-    },
-    {
-      "id": "tt9219630",
-      "type": "movie",
-      "name": "November 1963",
-      "poster": "https://live.metahub.space/poster/small/tt9219630/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "background": "https://live.metahub.space/background/medium/tt9219630/img",
-      "logo": "https://live.metahub.space/logo/medium/tt9219630/img",
-      "description": "Through the eyes of mob boss Sam Giancana's brother, Pepe, an alleged conspiracy unfolds linking the Kennedy family's ties to organized crime with the assassination of President John F. Kennedy.",
+      "released": "2026-11-19T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
+      "description": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
       "genres": [
         "Crime",
-        "Thriller",
-        "Drama"
-      ],
-      "imdbRating": "6.1"
-    },
-    {
-      "id": "tt2056785",
-      "type": "movie",
-      "name": "Wildwood",
-      "poster": "https://images.metahub.space/poster/small/tt2056785/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt2056785/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2056785/img",
-      "description": "The adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother.",
-      "released": "2026-10-23T00:00:00.000Z",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "imdbRating": "8.7"
-    },
-    {
-      "id": "tt10098420",
-      "type": "movie",
-      "name": "Drummer Boy",
-      "poster": "https://images.metahub.space/poster/small/tt10098420/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt10098420/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10098420/img",
-      "description": "Two brothers they find themselves on opposite sides of the American Revolutionary War.",
-      "released": "2026-11-06T00:00:00.000Z",
-      "genres": [
         "Action",
-        "Family",
-        "Musical"
+        "Thriller"
       ]
     },
     {
-      "id": "tt34890576",
+      "id": "tt34491649",
       "type": "movie",
-      "name": "Clayface",
-      "poster": "https://images.metahub.space/poster/small/tt34890576/img",
+      "name": "Zero A.D.: The Birth of Christ",
+      "poster": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "background": "https://images.metahub.space/background/medium/tt34890576/img",
-      "logo": "https://images.metahub.space/logo/medium/tt34890576/img",
-      "description": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity.",
-      "released": "2026-10-23T00:00:00.000Z",
+      "released": "2026-12-11T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+      "description": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt34966140",
+      "type": "movie",
+      "name": "Focker In-Law",
+      "poster": "https://image.tmdb.org/t/p/w500/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-11-25T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ]
+    },
+    {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-10-02T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Science Fiction"
+      ]
+    },
+    {
+      "id": "tt32432428",
+      "type": "movie",
+      "name": "Violent Night 2",
+      "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-12-04T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+      "genres": [
+        "Action",
+        "Comedy"
+      ]
+    },
+    {
+      "id": "tt48310712",
+      "type": "movie",
+      "name": "Doomsday Avengers",
+      "poster": "https://image.tmdb.org/t/p/w500/2ucAjMiy2EKeYot1Oe9JT0t7cvJ.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-12-04T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/3fvfpBQKNijmkeO6Q1eN8BeDXrG.jpg",
+      "description": "As an angry and vengeful Zeus threatens to destroy Earth, gods and goddesses from different pantheons are forced to put their differences aside, banning together to save the one place they all call home from the mightiest god in history.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Science Fiction"
+      ]
+    },
+    {
+      "id": "tt13611778",
+      "type": "movie",
+      "name": "The Mongoose",
+      "poster": "https://image.tmdb.org/t/p/w500/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-10-30T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/bySCyjQXNPgsnLTlgJpSMnRazPD.jpg",
+      "description": "A falsely accused war hero with nothing to lose leads police on an epic televised cross-country car chase, helped by members of his former Special Forces Army battalion and closely monitored by a fascinated public rooting for his safe getaway.",
+      "genres": [
+        "Action",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt15799564",
+      "type": "movie",
+      "name": "Wild Horse Nine",
+      "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-11-06T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+      "description": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt34385135",
+      "type": "movie",
+      "name": "Colony",
+      "poster": "https://image.tmdb.org/t/p/w500/enz3WLx5QU1FUyhXZld04QWIc6N.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-08-28T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/iGViga8sDCET1S6GfwOlAbuhSGQ.jpg",
+      "description": "Professor Se-jeong is thrust into a bloody nightmare when a rapidly mutating virus is released during a biotech conference causing authorities to seal the facility. Trapped inside with no escape, Se-jeong along with a small group of survivors must fight to stay alive while the infected undergo horrific transformations.",
       "genres": [
         "Horror",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "imdbRating": "7.4"
+        "Action",
+        "Science Fiction"
+      ]
+    },
+    {
+      "id": "tt34382912",
+      "type": "movie",
+      "name": "The Gallerist",
+      "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-12-04T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+      "description": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt36103784",
+      "type": "movie",
+      "name": "Kung Fu Soccer",
+      "poster": "https://image.tmdb.org/t/p/w500/6QgJQrClh9ej357yzLWgCxrjAmJ.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-10-23T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/J1UgJwRxDQS92kw75KgeVFZMHf.jpg",
+      "description": "Dismissed as underdogs before they even step onto the pitch, the Emei Women's Football Team enters the prestigious Supreme Invincible Cup determined to prove everyone wrong. Led by captain Shuangshuang, star striker Yulong, and mentor Xu Feng, the team combines martial arts mastery with football skill in a thrilling quest for victory. Against mounting challenges and impossible odds, they fight to make their mark and chase their championship dream.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ]
     }
   ]
 }
