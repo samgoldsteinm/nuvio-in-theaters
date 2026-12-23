@@ -89,6 +89,7 @@ move((x) => x.key === "legends 4x8", any, "after", "supergirl 4x9");
 
 // One "season" per TV year, so the season picker stays usable.
 const tvYear = (e) => Number(e.day.slice(0, 4)) - (e.day.slice(5) < "08-15" ? 1 : 0);
+// Episodes carry only `name`: Stremio reads `title` and `name` as one field and rejects a page that has both.
 function videos(order) {
   const years = [...new Set(order.map(tvYear))].sort();
   const count = {};
@@ -96,7 +97,7 @@ function videos(order) {
   return order.map((e) => {
     season = Math.max(season, years.indexOf(tvYear(e)) + 1);
     count[season] = (count[season] || 0) + 1;
-    return { id: e.id, title: e.title, name: e.title, season, episode: count[season], released: e.day + "T00:00:00.000Z", overview: e.overview, thumbnail: e.thumbnail };
+    return { id: e.id, name: e.title, season, episode: count[season], released: e.day + "T00:00:00.000Z", overview: e.overview, thumbnail: e.thumbnail };
   });
 }
 
@@ -117,7 +118,7 @@ const crossoverVideos = CROSSOVERS.flatMap(([event, ...keys], i) => keys.map((ke
   const e = episodes.find((x) => x.key === key);
   if (!e) throw Error("no episode " + key);
   const title = `${event}${keys.length > 1 ? ` (${k + 1} of ${keys.length})` : ""}: ${e.title.split(":")[0]}`;
-  return { id: e.id, title, name: title, season: i + 1, episode: k + 1, released: e.day + "T00:00:00.000Z", overview: e.overview, thumbnail: e.thumbnail };
+  return { id: e.id, name: title, season: i + 1, episode: k + 1, released: e.day + "T00:00:00.000Z", overview: e.overview, thumbnail: e.thumbnail };
 }));
 
 const special = (id, name, description, list, releaseInfo = "2012-2024") => ({
@@ -151,7 +152,7 @@ for (const [i, [id, keys]] of [["release-order", RELEASE], ["timeline-order", TI
 }
 for (const { list, ...meta } of SPECIALS) await save(`meta/series/${meta.id}.json`, { meta: { ...meta, videos: list } });
 await writeFile(`${OUT}/manifest.json`, JSON.stringify({
-  id: "personal.arrowverse", version: "1.0.0", name: "Arrowverse",
+  id: "personal.arrowverse", version: "1.0.1", name: "Arrowverse",
   description: "Every CW Arrowverse show, web series and movie, in release order and timeline order.",
   resources: ["catalog", { name: "meta", types: ["series"], idPrefixes: ["arrowverse-"] }],
   types: ["series", "movie"], idPrefixes: ["tt", "arrowverse-"],
