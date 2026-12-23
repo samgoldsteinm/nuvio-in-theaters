@@ -82,7 +82,9 @@ function reject(m) {
   if (!/^tt\d+$/.test(m.imdb_id || "")) return "no IMDb id";
   if (!m.poster_path) return "no poster";
   m.usDate = wide;
-  if (!(m.revenue >= 1e7 || m.budget >= 1.5e7 || m.popularity >= 100)) return `not major (${stats(m)})`;
+  // A sequel in its first two weeks may have no money figures on TMDB yet.
+  const newSequel = wide >= day(new Date(now.getTime() - 14 * 86400000)) && !m.revenue && !m.budget && m.belongs_to_collection && m.popularity >= 25;
+  if (!(m.revenue >= 1e7 || m.budget >= 1.5e7 || m.popularity >= 100 || newSequel)) return `not major (${stats(m)})`;
   return "";
 }
 
