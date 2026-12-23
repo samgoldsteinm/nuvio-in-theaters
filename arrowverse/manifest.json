@@ -1,0 +1,38 @@
+{
+  "id": "personal.arrowverse",
+  "version": "1.0.0",
+  "name": "Arrowverse",
+  "description": "Every CW Arrowverse show, web series and movie, in release order and timeline order.",
+  "resources": [
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "series"
+      ],
+      "idPrefixes": [
+        "arrowverse-"
+      ]
+    }
+  ],
+  "types": [
+    "series",
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt",
+    "arrowverse-"
+  ],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "release-order",
+      "name": "Arrowverse: Release Order"
+    },
+    {
+      "type": "series",
+      "id": "timeline-order",
+      "name": "Arrowverse: Timeline Order"
+    }
+  ]
+}
