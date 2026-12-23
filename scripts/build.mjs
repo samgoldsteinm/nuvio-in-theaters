@@ -1,6 +1,7 @@
 // Rebuilds the In Theaters catalog from TMDB.
-// Keeps the most popular movies that had a wide US theatrical release in the last
-// 20 weeks and are not out digitally in the US yet.
+// Keeps major movies that had a wide US theatrical release in the last 20 weeks and
+// are not out digitally in the US yet. Major = earned $10M+, cost $15M+, or is very
+// popular right now (new releases often have no box office total yet).
 // This product uses the TMDB API but is not endorsed or certified by TMDB.
 import { mkdir, writeFile } from "node:fs/promises";
 
@@ -65,6 +66,9 @@ const pages = await pool(Array.from({ length: PAGES }, (_, i) => i + 1), PAGES, 
 const ids = [...new Set(pages.flatMap((p) => p.results.map((m) => m.id)))];
 const movies = await pool(ids, 5, (id) => tmdb(`/movie/${id}`, { append_to_response: "release_dates" }));
 
+const millions = (n) => "$" + ((n || 0) / 1e6).toFixed(1) + "M";
+const stats = (m) => `earned ${millions(m.revenue)}, cost ${millions(m.budget)}, popularity ${Math.round(m.popularity)}`;
+
 function reject(m) {
   const us = m.release_dates?.results?.find((r) => r.iso_3166_1 === "US")?.release_dates || [];
   const first = (...types) => us.filter((r) => types.includes(r.type)).map((r) => r.release_date.slice(0, 10)).sort()[0];
@@ -78,6 +82,7 @@ function reject(m) {
   if (!/^tt\d+$/.test(m.imdb_id || "")) return "no IMDb id";
   if (!m.poster_path) return "no poster";
   m.usDate = wide;
+  if (!(m.revenue >= 1e7 || m.budget >= 1.5e7 || m.popularity >= 100)) return `not major (${stats(m)})`;
   return "";
 }
 
@@ -127,5 +132,5 @@ const manifest = {
 await mkdir(`${OUT}/catalog/movie`, { recursive: true });
 await writeFile(`${OUT}/catalog/movie/in-theaters.json`, JSON.stringify({ metas }, null, 2) + "\n");
 await writeFile(`${OUT}/manifest.json`, JSON.stringify(manifest, null, 2) + "\n");
-for (const m of kept) console.log("keep", m.usDate, m.title, "popularity", Math.round(m.popularity));
+for (const m of kept) console.log("keep", m.usDate, m.title, `(${stats(m)})`);
 console.log(`${kept.length} movies, ${start} to ${today}`);
