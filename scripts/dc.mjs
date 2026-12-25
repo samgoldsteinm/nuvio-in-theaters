@@ -222,6 +222,8 @@ const FILMS = [
   ["tt38807532","Batman: Knightfall - Part 2: Knightquest","2026-12-15","A","bat"],
 ].sort((a, b) => a[2].localeCompare(b[2]));
 const tagged = (tag, kinds = "LSA") => ([, , , kind, tags]) => kinds.includes(kind) && tags.split(" ").includes(tag);
+// Only LISTED rows are in the manifest: Nuvio on Roku loads one list at a time per site. The rest stay online for older installs.
+const LISTED = ["superman-live", "superman-animated", "batman-live", "batman-animated", "all-live", "all-animated"];
 const CATALOGS = [
   ["superman-live", "Superman: Live Action", tagged("sup", "LS")],
   ["superman-animated", "Superman: Animated", tagged("sup", "A")],
@@ -262,9 +264,9 @@ for (const [id, name, test] of CATALOGS) {
   console.log(`${name}: ${metas.length}`);
 }
 await writeFile(`${OUT}/manifest.json`, JSON.stringify({
-  id: "personal.dc-movies", version: "1.0.0", name: "DC Movies",
-  description: "Every released DC movie, live action and animated, sorted into Superman, Batman, universes, teams and more.",
+  id: "personal.dc-movies", version: "1.1.0", name: "DC Movies",
+  description: "Every released DC movie, live action and animated, with separate Superman and Batman lists.",
   resources: ["catalog"], types: ["movie"], idPrefixes: ["tt"],
-  catalogs: CATALOGS.map(([id, name]) => ({ type: "movie", id, name })),
+  catalogs: CATALOGS.filter(([id]) => LISTED.includes(id)).map(([id, name]) => ({ type: "movie", id, name })),
 }, null, 2) + "\n");
 console.log(`${FILMS.length} films`);

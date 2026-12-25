@@ -1,8 +1,8 @@
 {
   "id": "personal.dc-movies",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "DC Movies",
-  "description": "Every released DC movie, live action and animated, sorted into Superman, Batman, universes, teams and more.",
+  "description": "Every released DC movie, live action and animated, with separate Superman and Batman lists.",
   "resources": [
     "catalog"
   ],
@@ -32,61 +32,6 @@
       "type": "movie",
       "id": "batman-animated",
       "name": "Batman: Animated"
-    },
-    {
-      "type": "movie",
-      "id": "dcu",
-      "name": "DC Universe (James Gunn)"
-    },
-    {
-      "type": "movie",
-      "id": "dceu",
-      "name": "DC Extended Universe"
-    },
-    {
-      "type": "movie",
-      "id": "justice-league",
-      "name": "Justice League & Teams"
-    },
-    {
-      "type": "movie",
-      "id": "heroes",
-      "name": "Wonder Woman, Flash & More Heroes"
-    },
-    {
-      "type": "movie",
-      "id": "villains",
-      "name": "Joker, Harley & Villains"
-    },
-    {
-      "type": "movie",
-      "id": "teen-titans",
-      "name": "Teen Titans"
-    },
-    {
-      "type": "movie",
-      "id": "animated-movie-universe",
-      "name": "DC Animated Movie Universe"
-    },
-    {
-      "type": "movie",
-      "id": "tomorrowverse",
-      "name": "Tomorrowverse"
-    },
-    {
-      "type": "movie",
-      "id": "family",
-      "name": "LEGO DC & Family"
-    },
-    {
-      "type": "movie",
-      "id": "imprints",
-      "name": "Vertigo & Other DC Imprints"
-    },
-    {
-      "type": "movie",
-      "id": "shorts",
-      "name": "DC Cartoon Shorts"
     },
     {
       "type": "movie",
