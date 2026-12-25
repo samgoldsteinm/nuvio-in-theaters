@@ -4,7 +4,7 @@
       "id": "tt21357150",
       "type": "movie",
       "name": "Avengers: Doomsday",
-      "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/fmcKCDdPXJkE3UbVwbmFuimqQX4.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
       "released": "2026-12-18T00:00:00.000Z",
@@ -46,6 +46,23 @@
         "Science Fiction",
         "Action",
         "Adventure"
+      ]
+    },
+    {
+      "id": "tt26735127",
+      "type": "movie",
+      "name": "Jumanji: Open World",
+      "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-12-25T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "description": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Action"
       ]
     },
     {
@@ -95,6 +112,38 @@
       ]
     },
     {
+      "id": "tt32557122",
+      "type": "movie",
+      "name": "The Angry Birds Movie 3",
+      "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-12-23T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "description": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Science Fiction"
+      ]
+    },
+    {
+      "id": "tt35514120",
+      "type": "movie",
+      "name": "Werwulf",
+      "poster": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-12-25T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "description": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+      "genres": [
+        "Horror"
+      ]
+    },
+    {
       "id": "tt38077943",
       "type": "movie",
       "name": "Hexed",
@@ -129,35 +178,18 @@
       ]
     },
     {
-      "id": "tt34491649",
+      "id": "tt31450459",
       "type": "movie",
-      "name": "Zero A.D.: The Birth of Christ",
-      "poster": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+      "name": "Digger",
+      "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "released": "2026-12-11T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
-      "description": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+      "released": "2026-10-02T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "genres": [
-        "Drama",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt32557122",
-      "type": "movie",
-      "name": "The Angry Birds Movie 3",
-      "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "released": "2026-12-23T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-      "description": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-      "genres": [
-        "Adventure",
-        "Animation",
         "Comedy",
-        "Family",
+        "Drama",
         "Science Fiction"
       ]
     },
@@ -177,19 +209,18 @@
       ]
     },
     {
-      "id": "tt31450459",
+      "id": "tt34491649",
       "type": "movie",
-      "name": "Digger",
-      "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "name": "Zero A.D.: The Birth of Christ",
+      "poster": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "released": "2026-10-02T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
-      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "released": "2026-12-11T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+      "description": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
       "genres": [
-        "Comedy",
         "Drama",
-        "Science Fiction"
+        "Thriller"
       ]
     },
     {
@@ -237,6 +268,36 @@
         "Horror",
         "Action",
         "Science Fiction"
+      ]
+    },
+    {
+      "id": "tt30093348",
+      "type": "movie",
+      "name": "Mr. Irrelevant",
+      "poster": "https://image.tmdb.org/t/p/w500/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-12-25T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/xhQsgJwT9vSLsqNWQCqKEgx6A1G.jpg",
+      "description": "The last player selected in the 1983 NFL draft by the New York Giants, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells, his newfound love, and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.",
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt36103784",
+      "type": "movie",
+      "name": "Kung Fu Soccer",
+      "poster": "https://image.tmdb.org/t/p/w500/6QgJQrClh9ej357yzLWgCxrjAmJ.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-10-23T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/J1UgJwRxDQS92kw75KgeVFZMHf.jpg",
+      "description": "Dismissed as underdogs before they even step onto the pitch, the Emei Women's Football Team enters the prestigious Supreme Invincible Cup determined to prove everyone wrong. Led by captain Shuangshuang, star striker Yulong, and mentor Xu Feng, the team combines martial arts mastery with football skill in a thrilling quest for victory. Against mounting challenges and impossible odds, they fight to make their mark and chase their championship dream.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
       ]
     }
   ]

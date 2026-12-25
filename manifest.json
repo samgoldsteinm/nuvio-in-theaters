@@ -1,6 +1,6 @@
 {
   "id": "personal.in-theaters",
-  "version": "2.2026.1223",
+  "version": "2.2026.1225",
   "name": "In Theaters",
   "description": "Major movies in US theaters, released in the last 20 weeks. Uses the TMDB API but is not endorsed or certified by TMDB.",
   "resources": [
