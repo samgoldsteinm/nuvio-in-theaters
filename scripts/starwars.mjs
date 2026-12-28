@@ -1,8 +1,10 @@
 // Builds the Star Wars add-on (starwars/). Run by hand: node scripts/starwars.mjs. To add a title, add a line to TITLES
 // (and to STORY if it has a place in the timeline). Descriptions come from Cinemeta (Stremio's catalog).
 // A title Cinemeta does not know stops the build, because Stremio could not open it.
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 
+// Posters are TMDB's, looked up by IMDb id. A new title needs a line in starwars-posters.json too.
+const POSTERS = JSON.parse(await readFile(new URL("./starwars-posters.json", import.meta.url), "utf8"));
 const OUT = process.env.OUT_DIR || "starwars";
 // [IMDb id, type (m movie, s series), name, first release, group], sorted by date below.
 // Groups: film, show, lego, extra (shorts, specials, parodies), doc (behind the scenes).
@@ -169,10 +171,8 @@ const STORY = [
 ];
 
 // Fixes for gaps and mistakes in Cinemeta.
-const PAGES = "https://samgoldsteinm.github.io/nuvio-in-theaters/starwars";
 const FIXES = {
-  tt33336632: { poster: `${PAGES}/phineas-and-ferb.png`, description: "Phineas and Ferb live next door to Luke Skywalker on Tatooine, and end up chasing the Rebels across the galaxy to return the Death Star plans." },
-  tt0361243: { poster: "https://image.tmdb.org/t/p/w500/jKfAVTGkf9qpGPZ4E1pNKdW6vra.jpg" }, // the usual image is for a Korean show
+  tt33336632: { description: "Phineas and Ferb live next door to Luke Skywalker on Tatooine, and end up chasing the Rebels across the galaxy to return the Death Star plans." },
   tt1020990: { description: "The Robot Chicken crew takes on Star Wars in a half hour of stop-motion sketches." },
   tt1334272: { description: "A second helping of Robot Chicken's stop-motion Star Wars sketches." },
   tt0458284: { description: "A documentary series on the real science and technology behind the ideas in Star Wars." },
@@ -197,8 +197,9 @@ await Promise.all(TITLES.map(async ([id, t, name, day]) => {
   const r = await fetch(`https://v3-cinemeta.strem.io/meta/${type}/${id}.json`, { signal: AbortSignal.timeout(30000) });
   const m = r.ok && (await r.json()).meta;
   if (!m?.name) throw Error(`${name} (${id}): not in Cinemeta`);
+  if (!POSTERS[id]) throw Error(`${name} (${id}): no poster in starwars-posters.json`);
   cards.set(id, {
-    id, type, name, poster: `https://images.metahub.space/poster/medium/${id}/img`, posterShape: "poster",
+    id, type, name, poster: `https://image.tmdb.org/t/p/w500${POSTERS[id]}`, posterShape: "poster",
     background: `https://images.metahub.space/background/medium/${id}/img`,
     releaseInfo: type === "movie" ? day.slice(0, 4) : (m.releaseInfo || day.slice(0, 4)).replace("–", "-").replace(/^(\d{4})-\1$/, "$1"),
     released: day + "T00:00:00.000Z", description: m.description || "", genres: m.genres || m.genre || [], ...FIXES[id],
@@ -212,8 +213,8 @@ for (const [id, type, name, list] of CATALOGS) {
   console.log(`${name}: ${metas.length}`);
 }
 await writeFile(`${OUT}/manifest.json`, JSON.stringify({
-  id: "personal.star-wars", version: "1.0.1", name: "Star Wars",
-  description: "Every Star Wars movie and show, plus Lego, cartoons, shorts, specials and documentaries.",
+  id: "personal.star-wars", version: "1.0.2", name: "Star Wars",
+  description: "Every Star Wars movie and show, plus Lego, cartoons, shorts, specials and documentaries. Uses the TMDB API but is not endorsed or certified by TMDB.",
   resources: ["catalog"], types: ["movie", "series"], idPrefixes: ["tt"],
   catalogs: CATALOGS.map(([id, type, name]) => ({ type, id, name })),
 }, null, 2) + "\n");

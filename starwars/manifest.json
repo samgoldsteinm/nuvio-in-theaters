@@ -1,8 +1,8 @@
 {
   "id": "personal.star-wars",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "name": "Star Wars",
-  "description": "Every Star Wars movie and show, plus Lego, cartoons, shorts, specials and documentaries.",
+  "description": "Every Star Wars movie and show, plus Lego, cartoons, shorts, specials and documentaries. Uses the TMDB API but is not endorsed or certified by TMDB.",
   "resources": [
     "catalog"
   ],
