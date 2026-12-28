@@ -172,7 +172,7 @@ const STORY = [
 const PAGES = "https://samgoldsteinm.github.io/nuvio-in-theaters/starwars";
 const FIXES = {
   tt33336632: { poster: `${PAGES}/phineas-and-ferb.png`, description: "Phineas and Ferb live next door to Luke Skywalker on Tatooine, and end up chasing the Rebels across the galaxy to return the Death Star plans." },
-  tt0361243: { poster: `${PAGES}/clone-wars-2003.png` }, // the usual image is for a Korean show
+  tt0361243: { poster: "https://image.tmdb.org/t/p/w500/jKfAVTGkf9qpGPZ4E1pNKdW6vra.jpg" }, // the usual image is for a Korean show
   tt1020990: { description: "The Robot Chicken crew takes on Star Wars in a half hour of stop-motion sketches." },
   tt1334272: { description: "A second helping of Robot Chicken's stop-motion Star Wars sketches." },
   tt0458284: { description: "A documentary series on the real science and technology behind the ideas in Star Wars." },
@@ -212,7 +212,7 @@ for (const [id, type, name, list] of CATALOGS) {
   console.log(`${name}: ${metas.length}`);
 }
 await writeFile(`${OUT}/manifest.json`, JSON.stringify({
-  id: "personal.star-wars", version: "1.0.0", name: "Star Wars",
+  id: "personal.star-wars", version: "1.0.1", name: "Star Wars",
   description: "Every Star Wars movie and show, plus Lego, cartoons, shorts, specials and documentaries.",
   resources: ["catalog"], types: ["movie", "series"], idPrefixes: ["tt"],
   catalogs: CATALOGS.map(([id, type, name]) => ({ type, id, name })),
