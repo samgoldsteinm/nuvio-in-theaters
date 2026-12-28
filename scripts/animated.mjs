@@ -1,7 +1,7 @@
 // Rebuilds the Animated Movies add-on (animated/) from TMDB: popular ones first, then a row per studio, newest first.
 // New movies join on their own. EXTRA adds titles TMDB files under another studio; SKIP drops TV specials,
 // films a studio only helped with, and one adults-only cartoon.
-import { byImdb, card, discover, pool, tmdb, today, writeAddon } from "./tmdb.mjs";
+import { byImdb, card, discover, pool, today, writeAddon } from "./tmdb.mjs";
 
 const DISNEY_CLASSICS = [
   "tt0029583", // Snow White and the Seven Dwarfs
@@ -51,9 +51,8 @@ const DISNEY_CLASSICS = [
   "tt0299172", // Home on the Range
   "tt0371606", // Chicken Little
 ];
-// Nausicaa was made just before Studio Ghibli was founded, and is always counted with it. Its IMDb id leads to
-// "Warriors of the Wind", an old cut-down version, on TMDB, so it is fetched by TMDB number instead.
-const NAUSICAA = { ...(await tmdb("/movie/81")), imdb_id: "tt0087544" };
+// Made just before Studio Ghibli was founded, and always counted with it. TMDB's US title is an old one.
+const NAUSICAA = { ...(await byImdb("tt0087544")), title: "Nausicaä of the Valley of the Wind" };
 const SKIP = new Set([
   "Buzz Lightyear of Star Command: The Adventure Begins", "Ghost in the Shell 2: Innocence", "Fixed", "Shrek's Thrilling Tales",
   "How to Train Your Dragon: Homecoming", "Madly Madagascar", "Puss in Boots: The Three Diablos",
