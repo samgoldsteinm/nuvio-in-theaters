@@ -1,0 +1,48 @@
+{
+  "id": "personal.star-wars",
+  "version": "1.0.0",
+  "name": "Star Wars",
+  "description": "Every Star Wars movie and show, plus Lego, cartoons, shorts, specials and documentaries.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "everything",
+      "name": "Star Wars: Everything"
+    },
+    {
+      "type": "series",
+      "id": "story-order",
+      "name": "Star Wars: Story Order"
+    },
+    {
+      "type": "movie",
+      "id": "movies",
+      "name": "Star Wars: Movies"
+    },
+    {
+      "type": "series",
+      "id": "shows",
+      "name": "Star Wars: Shows"
+    },
+    {
+      "type": "series",
+      "id": "lego",
+      "name": "Star Wars: Lego"
+    },
+    {
+      "type": "series",
+      "id": "extras",
+      "name": "Star Wars: Shorts, Specials & Behind the Scenes"
+    }
+  ]
+}
