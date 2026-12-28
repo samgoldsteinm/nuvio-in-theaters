@@ -1,7 +1,9 @@
 // Builds the Arrowverse add-on (arrowverse/). The franchise is finished, so this is run by hand, not on a schedule.
 // Episode data comes from Cinemeta, the same source Nuvio uses for ordinary show pages.
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 
+// Posters are TMDB's, looked up by IMDb id. A new title needs a line in arrowverse-posters.json too.
+const POSTERS = JSON.parse(await readFile(new URL("./arrowverse-posters.json", import.meta.url), "utf8"));
 const OUT = process.env.OUT_DIR || "arrowverse";
 const BASE = process.env.BASE_URL || "https://samgoldsteinm.github.io/nuvio-in-theaters/arrowverse";
 const CINEMETA = "https://v3-cinemeta.strem.io/meta";
@@ -136,8 +138,9 @@ if (episodes.length !== 838) throw Error(`${episodes.length} episodes; fix the d
 const card = (key) => {
   const [id, type, name, date] = TITLES[key];
   const m = data[key];
+  if (!POSTERS[id]) throw Error(`${name} (${id}): no poster in arrowverse-posters.json`);
   return {
-    id, type, name, poster: `https://images.metahub.space/poster/medium/${id}/img`, posterShape: "poster",
+    id, type, name, poster: `https://image.tmdb.org/t/p/w500${POSTERS[id]}`, posterShape: "poster",
     background: `https://images.metahub.space/background/medium/${id}/img`,
     releaseInfo: type === "movie" ? date.slice(0, 4) : (m.releaseInfo || date.slice(0, 4)).replace("–", "-"),
     released: date + "T00:00:00.000Z", description: short(m.description, 400), genres: m.genres || m.genre || [],
@@ -152,8 +155,8 @@ for (const [i, [id, keys]] of [["release-order", RELEASE], ["timeline-order", TI
 }
 for (const { list, ...meta } of SPECIALS) await save(`meta/series/${meta.id}.json`, { meta: { ...meta, videos: list } });
 await writeFile(`${OUT}/manifest.json`, JSON.stringify({
-  id: "personal.arrowverse", version: "1.0.1", name: "Arrowverse",
-  description: "Every CW Arrowverse show, web series and movie, in release order and timeline order.",
+  id: "personal.arrowverse", version: "1.0.2", name: "Arrowverse",
+  description: "Every CW Arrowverse show, web series and movie, in release order and timeline order. Uses the TMDB API but is not endorsed or certified by TMDB.",
   resources: ["catalog", { name: "meta", types: ["series"], idPrefixes: ["arrowverse-"] }],
   types: ["series", "movie"], idPrefixes: ["tt", "arrowverse-"],
   catalogs: [

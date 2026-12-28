@@ -1,7 +1,9 @@
 // Builds the DC Movies add-on (dc/). Run by hand: node scripts/dc.mjs. To add a film, add a line to FILMS.
 // Descriptions come from Cinemeta (Stremio's catalog). A film Cinemeta does not know stops the build, because Stremio could not open it.
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 
+// Posters are TMDB's, looked up by IMDb id. A new title needs a line in dc-posters.json too.
+const POSTERS = JSON.parse(await readFile(new URL("./dc-posters.json", import.meta.url), "utf8"));
 const OUT = process.env.OUT_DIR || "dc";
 // [IMDb id, name, release date, kind, tags], any order; sorted by date below.
 // Kinds: L live action, S live-action serial or short, A animated, C cartoon short.
@@ -249,8 +251,9 @@ await Promise.all(FILMS.map(async ([id, name, day]) => {
   const r = await fetch(`https://v3-cinemeta.strem.io/meta/movie/${id}.json`, { signal: AbortSignal.timeout(30000) });
   const m = r.ok && (await r.json()).meta;
   if (!m?.name) throw Error(`${name} (${id}): not in Cinemeta`);
+  if (!POSTERS[id]) throw Error(`${name} (${id}): no poster in dc-posters.json`);
   cards.set(id, {
-    id, type: "movie", name, poster: `https://images.metahub.space/poster/medium/${id}/img`, posterShape: "poster",
+    id, type: "movie", name, poster: `https://image.tmdb.org/t/p/w500${POSTERS[id]}`, posterShape: "poster",
     background: `https://images.metahub.space/background/medium/${id}/img`,
     releaseInfo: day.slice(0, 4), released: day + "T00:00:00.000Z",
     description: m.description || "", genres: m.genres || m.genre || [],
@@ -264,8 +267,8 @@ for (const [id, name, test] of CATALOGS) {
   console.log(`${name}: ${metas.length}`);
 }
 await writeFile(`${OUT}/manifest.json`, JSON.stringify({
-  id: "personal.dc-movies", version: "1.1.0", name: "DC Movies",
-  description: "Every released DC movie, live action and animated, with separate Superman and Batman lists.",
+  id: "personal.dc-movies", version: "1.1.1", name: "DC Movies",
+  description: "Every released DC movie, live action and animated, with separate Superman and Batman lists. Uses the TMDB API but is not endorsed or certified by TMDB.",
   resources: ["catalog"], types: ["movie"], idPrefixes: ["tt"],
   catalogs: CATALOGS.filter(([id]) => LISTED.includes(id)).map(([id, name]) => ({ type: "movie", id, name })),
 }, null, 2) + "\n");
