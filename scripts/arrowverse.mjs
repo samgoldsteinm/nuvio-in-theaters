@@ -131,16 +131,16 @@ const crisisVideos = CRISIS.map((key, i) => {
   return { id: e.id, name: `Part ${i + 1}: ${e.title.split(":")[0]}`, season: 1, episode: i + 1, released: e.day + "T00:00:00.000Z", overview: e.overview, thumbnail: e.thumbnail };
 });
 
-const special = (id, name, description, list, releaseInfo = "2012-2024") => ({
+const special = (id, name, description, list, releaseInfo = "2012-2024", ext = "png") => ({
   id, type: "series", name, description, list,
-  poster: `${BASE}/${id}.png`, posterShape: "poster", releaseInfo,
+  poster: `${BASE}/${id}.${ext}`, posterShape: "poster", releaseInfo,
   background: "https://images.metahub.space/background/medium/tt3107288/img", genres: ["Action", "Adventure", "Superhero"],
 });
 const SPECIALS = [
   special("arrowverse-release", "Arrowverse: Every Episode, Release Order", "All 838 Arrowverse episodes in one list, in the order they came out. Each season here is one TV year, so all the shows are mixed together the way they aired.", videos(release)),
   special("arrowverse-timeline", "Arrowverse: Every Episode, Timeline Order", "All 838 Arrowverse episodes in one list, in story order. Crossovers play in sequence, and episodes that came out of order are moved to where they happen.", videos(timeline)),
   special("arrowverse-crossovers", "Arrowverse: Crossovers Only", `Just the big crossover events, ${crossoverVideos.length} episodes in viewing order. Each season here is one event, from Flash vs. Arrow to The Flash's final season.`, crossoverVideos, "2014-2023"),
-  special("arrowverse-crisis", "Crisis on Infinite Earths", "The five-part Arrowverse event in one place, in order: Supergirl, Batwoman, The Flash, Arrow and Legends of Tomorrow. Heroes from every Earth unite to stop the Anti-Monitor from wiping out all of reality.", crisisVideos, "2019-2020"),
+  special("arrowverse-crisis", "Crisis on Infinite Earths", "The five-part Arrowverse event in one place, in order: Supergirl, Batwoman, The Flash, Arrow and Legends of Tomorrow. Heroes from every Earth unite to stop the Anti-Monitor from wiping out all of reality.", crisisVideos, "2019-2020", "jpg"),
 ];
 if (episodes.length !== 838) throw Error(`${episodes.length} episodes; fix the descriptions`);
 
@@ -164,7 +164,7 @@ for (const [i, [id, keys]] of [["release-order", RELEASE], ["timeline-order", TI
 }
 for (const { list, ...meta } of SPECIALS) await save(`meta/series/${meta.id}.json`, { meta: { ...meta, videos: list } });
 await writeFile(`${OUT}/manifest.json`, JSON.stringify({
-  id: "personal.arrowverse", version: "1.1.0", name: "Arrowverse",
+  id: "personal.arrowverse", version: "1.1.1", name: "Arrowverse",
   description: "Every CW Arrowverse show, web series and movie, in release order and timeline order. Uses the TMDB API but is not endorsed or certified by TMDB.",
   resources: ["catalog", { name: "meta", types: ["series"], idPrefixes: ["arrowverse-"] }],
   types: ["series", "movie"], idPrefixes: ["tt", "arrowverse-"],
