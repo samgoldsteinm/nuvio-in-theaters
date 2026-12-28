@@ -1,7 +1,7 @@
 // Rebuilds the Animated Movies add-on (animated/) from TMDB: popular ones first, then a row per studio, newest first.
 // New movies join on their own. EXTRA adds titles TMDB files under another studio; SKIP drops TV specials,
 // films a studio only helped with, and one adults-only cartoon.
-import { byImdb, card, discover, pool, today, writeAddon } from "./tmdb.mjs";
+import { byImdb, card, discover, pool, tmdb, today, writeAddon } from "./tmdb.mjs";
 
 const DISNEY_CLASSICS = [
   "tt0029583", // Snow White and the Seven Dwarfs
@@ -51,7 +51,9 @@ const DISNEY_CLASSICS = [
   "tt0299172", // Home on the Range
   "tt0371606", // Chicken Little
 ];
-const NAUSICAA = "tt0087544"; // made just before Studio Ghibli was founded, and always counted with it
+// Nausicaa was made just before Studio Ghibli was founded, and is always counted with it. Its IMDb id leads to
+// "Warriors of the Wind", an old cut-down version, on TMDB, so it is fetched by TMDB number instead.
+const NAUSICAA = { ...(await tmdb("/movie/81")), imdb_id: "tt0087544" };
 const SKIP = new Set([
   "Buzz Lightyear of Star Command: The Adventure Begins", "Ghost in the Shell 2: Innocence", "Fixed", "Shrek's Thrilling Tales",
   "How to Train Your Dragon: Homecoming", "Madly Madagascar", "Puss in Boots: The Three Diablos",
@@ -62,10 +64,10 @@ const find = async (params, pages, votes) => (await discover({
   with_genres: "16", "with_runtime.gte": "60", "vote_count.gte": String(votes), "primary_release_date.lte": today, ...params,
 }, pages)).filter((m) => /^tt\d+$/.test(m.imdb_id || "") && m.poster_path && m.release_date && m.release_date <= today && !SKIP.has(m.title));
 
-const studio = async (id, name, companies, min, { votes = 50, extra = [] } = {}) => {
+const studio = async (id, name, companies, min, { votes = 50, extra = [], also = [] } = {}) => {
   const movies = await find({ with_companies: companies.join("|"), sort_by: "primary_release_date.desc" }, 6, votes);
   const have = new Set(movies.map((m) => m.imdb_id));
-  movies.push(...await pool(extra.filter((x) => !have.has(x)), 5, byImdb));
+  movies.push(...also, ...await pool(extra.filter((x) => !have.has(x)), 5, byImdb));
   movies.sort((a, b) => (a.release_date < b.release_date ? 1 : -1));
   return { id, type: "movie", name, min, metas: movies.map((m) => card(m)) };
 };
@@ -81,7 +83,7 @@ await writeAddon(process.env.OUT_DIR || "animated", {
     await studio("disney", "Animated: Disney", [6125], 60, { extra: DISNEY_CLASSICS }),
     await studio("pixar", "Animated: Pixar", [3], 28),
     await studio("dreamworks", "Animated: DreamWorks", [521], 45),
-    await studio("ghibli", "Animated: Studio Ghibli", [10342], 22, { extra: [NAUSICAA] }),
+    await studio("ghibli", "Animated: Studio Ghibli", [10342], 22, { also: [NAUSICAA] }),
     await studio("illumination", "Animated: Illumination", [6704], 15),
     await studio("sony", "Animated: Sony", [2251], 24),
     // Blue Sky, Laika, Aardman, Warner Animation Group, Nickelodeon, Paramount Animation

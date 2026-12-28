@@ -54,8 +54,7 @@ export async function discover(params, maxPages) {
 // A movie or show by IMDb id.
 export async function byImdb(id) {
   const r = await tmdb(`/find/${id}`, { external_source: "imdb_id" });
-  // TMDB sometimes lists an old re-edit under the same id, so take the entry most people know.
-  const hit = [...r.movie_results, ...r.tv_results].sort((a, b) => b.vote_count - a.vote_count)[0];
+  const hit = r.movie_results[0] || r.tv_results[0];
   if (!hit) throw Error(`${id}: not on TMDB`);
   return { ...(await tmdb(`/${hit.media_type}/${hit.id}`)), imdb_id: id, tv: hit.media_type === "tv" };
 }
