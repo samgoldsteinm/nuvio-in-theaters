@@ -1,4 +1,4 @@
-name: Update In Theaters
+name: Update lists
 
 on:
   schedule:
@@ -21,15 +21,37 @@ jobs:
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: node scripts/build.mjs
+      # A list that fails keeps its published version and does not hold up the others.
+      - name: Rebuild Coming Soon
+        if: ${{ !cancelled() }}
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: node scripts/coming-soon.mjs
+      - name: Rebuild Wizarding World & Middle-earth
+        if: ${{ !cancelled() }}
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: node scripts/worlds.mjs
+      - name: Rebuild Animated Movies
+        if: ${{ !cancelled() }}
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: node scripts/animated.mjs
+      - name: Rebuild Award Winners
+        if: ${{ !cancelled() }}
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: node scripts/awards.mjs
       - name: Publish
+        if: ${{ !cancelled() }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add manifest.json catalog
+          for d in manifest.json catalog coming-soon worlds animated awards; do if [ -e "$d" ]; then git add "$d"; fi; done
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update In Theaters list"
+          git commit -m "Update lists"
           git push
           # Pushes made by a workflow don't rebuild the site on their own.
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
