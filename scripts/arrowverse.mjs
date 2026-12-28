@@ -123,6 +123,14 @@ const crossoverVideos = CROSSOVERS.flatMap(([event, ...keys], i) => keys.map((ke
   return { id: e.id, name: title, season: i + 1, episode: k + 1, released: e.day + "T00:00:00.000Z", overview: e.overview, thumbnail: e.thumbnail };
 }));
 
+// The five-part TV event on its own. Black Lightning's tie-in is not one of the five parts; it stays in Crossovers Only.
+const CRISIS = ["supergirl 5x9", "batwoman 1x9", "flash 6x9", "arrow 8x8", "legends 5x1"];
+const crisisVideos = CRISIS.map((key, i) => {
+  const e = episodes.find((x) => x.key === key);
+  if (!e) throw Error("no episode " + key);
+  return { id: e.id, name: `Part ${i + 1}: ${e.title.split(":")[0]}`, season: 1, episode: i + 1, released: e.day + "T00:00:00.000Z", overview: e.overview, thumbnail: e.thumbnail };
+});
+
 const special = (id, name, description, list, releaseInfo = "2012-2024") => ({
   id, type: "series", name, description, list,
   poster: `${BASE}/${id}.png`, posterShape: "poster", releaseInfo,
@@ -132,6 +140,7 @@ const SPECIALS = [
   special("arrowverse-release", "Arrowverse: Every Episode, Release Order", "All 838 Arrowverse episodes in one list, in the order they came out. Each season here is one TV year, so all the shows are mixed together the way they aired.", videos(release)),
   special("arrowverse-timeline", "Arrowverse: Every Episode, Timeline Order", "All 838 Arrowverse episodes in one list, in story order. Crossovers play in sequence, and episodes that came out of order are moved to where they happen.", videos(timeline)),
   special("arrowverse-crossovers", "Arrowverse: Crossovers Only", `Just the big crossover events, ${crossoverVideos.length} episodes in viewing order. Each season here is one event, from Flash vs. Arrow to The Flash's final season.`, crossoverVideos, "2014-2023"),
+  special("arrowverse-crisis", "Crisis on Infinite Earths", "The five-part Arrowverse event in one place, in order: Supergirl, Batwoman, The Flash, Arrow and Legends of Tomorrow. Heroes from every Earth unite to stop the Anti-Monitor from wiping out all of reality.", crisisVideos, "2019-2020"),
 ];
 if (episodes.length !== 838) throw Error(`${episodes.length} episodes; fix the descriptions`);
 
@@ -150,12 +159,12 @@ const save = (path, value) => writeFile(`${OUT}/${path}`, JSON.stringify(value) 
 await mkdir(`${OUT}/catalog/series`, { recursive: true });
 await mkdir(`${OUT}/meta/series`, { recursive: true });
 for (const [i, [id, keys]] of [["release-order", RELEASE], ["timeline-order", TIMELINE]].entries()) {
-  const specials = [SPECIALS[i], SPECIALS[2]].map(({ list, ...meta }) => meta);
+  const specials = [SPECIALS[i], SPECIALS[2], SPECIALS[3]].map(({ list, ...meta }) => meta);
   await save(`catalog/series/${id}.json`, { metas: [...specials, ...keys.map(card)] });
 }
 for (const { list, ...meta } of SPECIALS) await save(`meta/series/${meta.id}.json`, { meta: { ...meta, videos: list } });
 await writeFile(`${OUT}/manifest.json`, JSON.stringify({
-  id: "personal.arrowverse", version: "1.0.2", name: "Arrowverse",
+  id: "personal.arrowverse", version: "1.1.0", name: "Arrowverse",
   description: "Every CW Arrowverse show, web series and movie, in release order and timeline order. Uses the TMDB API but is not endorsed or certified by TMDB.",
   resources: ["catalog", { name: "meta", types: ["series"], idPrefixes: ["arrowverse-"] }],
   types: ["series", "movie"], idPrefixes: ["tt", "arrowverse-"],
