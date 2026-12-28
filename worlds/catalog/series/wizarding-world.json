@@ -1,0 +1,255 @@
+{
+ "metas": [
+  {
+   "id": "tt3183660",
+   "type": "movie",
+   "name": "Fantastic Beasts and Where to Find Them",
+   "poster": "https://image.tmdb.org/t/p/w500/h6NYfVUyM6CDURtZSnBpz647Ldd.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "released": "2016-11-16T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/8Qsr8pvDL3s1jNZQ4HK1d1Xlvnh.jpg",
+   "description": "In 1926, Newt Scamander arrives at the Magical Congress of the United States of America with a magically expanded briefcase, which houses a number of dangerous creatures and their habitats. When the creatures escape from the briefcase, it sends the American wizarding authorities after Newt, and threatens to strain even further the state of magical and non-magical relations.",
+   "genres": [
+    "Fantasy",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt4123430",
+   "type": "movie",
+   "name": "Fantastic Beasts: The Crimes of Grindelwald",
+   "poster": "https://image.tmdb.org/t/p/w500/fMMrl8fD9gRCFJvsx0SuFwkEOop.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "released": "2018-11-14T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/i3rRY0EKYhSpyOLRAQ7iB05zhAp.jpg",
+   "description": "Gellert Grindelwald has escaped imprisonment and has begun gathering followers to his cause—elevating wizards above all non-magical beings. The only one capable of putting a stop to him is the wizard he once called his closest friend, Albus Dumbledore. However, Dumbledore will need to seek help from the wizard who had thwarted Grindelwald once before, his former student Newt Scamander, who agrees to help, unaware of the dangers that lie ahead. Lines are drawn as love and loyalty are tested, even among the truest friends and family, in an increasingly divided wizarding world.",
+   "genres": [
+    "Fantasy",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt4123432",
+   "type": "movie",
+   "name": "Fantastic Beasts: The Secrets of Dumbledore",
+   "poster": "https://image.tmdb.org/t/p/w500/3c5GNLB4yRSLBby0trHoA1DSQxQ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "released": "2022-04-06T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/zGLHX92Gk96O1DJvLil7ObJTbaL.jpg",
+   "description": "Professor Albus Dumbledore knows the powerful, dark wizard Gellert Grindelwald is moving to seize control of the wizarding world. Unable to stop him alone, he entrusts magizoologist Newt Scamander to lead an intrepid team of wizards and witches. They soon encounter an array of old and new beasts as they clash with Grindelwald's growing legion of followers.",
+   "genres": [
+    "Fantasy",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt0241527",
+   "type": "movie",
+   "name": "Harry Potter and the Sorcerer's Stone",
+   "poster": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "released": "2001-11-16T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+   "description": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0295297",
+   "type": "movie",
+   "name": "Harry Potter and the Chamber of Secrets",
+   "poster": "https://image.tmdb.org/t/p/w500/sdEOH0992YZ0QSxgXNIGLq1ToUi.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "released": "2002-11-13T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg",
+   "description": "Cars fly, trees fight back, and a mysterious house-elf comes to warn Harry Potter at the start of his second year at Hogwarts. Adventure and danger await when bloody writing on a wall announces: The Chamber Of Secrets Has Been Opened. To save Hogwarts will require all of Harry, Ron and Hermione's magical abilities and courage.",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0304141",
+   "type": "movie",
+   "name": "Harry Potter and the Prisoner of Azkaban",
+   "poster": "https://image.tmdb.org/t/p/w500/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "released": "2004-05-31T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg",
+   "description": "Year three at Hogwarts means new adventures and new challenges as Harry learns the delicate art of approaching a Hippogriff, transforming shape-shifting Boggarts into hilarity and even turning back time. But the term also brings danger: soul-sucking Dementors hover over the school, an ally of the accursed He-Who-Cannot-Be-Named lurks within the castle walls, and fearsome wizard Sirius Black escapes Azkaban. And Harry will confront them all.",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0330373",
+   "type": "movie",
+   "name": "Harry Potter and the Goblet of Fire",
+   "poster": "https://image.tmdb.org/t/p/w500/fECBtHlr0RB3foNHDiCBXeg9Bv9.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "released": "2005-11-16T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/8f9dnOtpArDrOMEylpSN9Sc6fuz.jpg",
+   "description": "After his name emerges from the Goblet of Fire, Harry Potter becomes a competitor in a grueling battle for glory among three wizarding schools in the Triwizard Tournament. But if Harry never submitted his name for the Tournament, then who did? Nevertheless, Harry must confront a deadly dragon, fierce water monsters, and an enchanted maze—only to find himself in the cruel grasp of He Who Must Not Be Named.",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0373889",
+   "type": "movie",
+   "name": "Harry Potter and the Order of the Phoenix",
+   "poster": "https://image.tmdb.org/t/p/w500/5aOyriWkPec0zUDxmHFP9qMmBaj.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "released": "2007-07-08T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/9svsJni0pNROt53QBEj9JqZMuEK.jpg",
+   "description": "Returning for his fifth year at Hogwarts, Harry is stunned to find that his warnings about the return of Lord Voldemort have been ignored. Left with no choice, Harry takes matters into his own hands, training a small group of motivated students to defend themselves against the Dark Arts.",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0417741",
+   "type": "movie",
+   "name": "Harry Potter and the Half-Blood Prince",
+   "poster": "https://image.tmdb.org/t/p/w500/z7uo9zmQdQwU5ZJHFpv2Upl30i1.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "released": "2009-07-15T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/mITJS77BV4TSqdFB5FPGBc7JKXj.jpg",
+   "description": "As Lord Voldemort tightens his grip on both the Muggle and wizarding worlds, Hogwarts is no longer a safe haven. Harry suspects perils may even lie within the castle, but Dumbledore is more intent upon preparing him for the final battle fast approaching. Even as the decisive showdown looms, romance blossoms for Harry, Ron, Hermione and their classmates. Love is in the air, but danger lies ahead and Hogwarts may never be the same again.",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0926084",
+   "type": "movie",
+   "name": "Harry Potter and the Deathly Hallows: Part 1",
+   "poster": "https://image.tmdb.org/t/p/w500/iGoXIpQb7Pot00EEdwpwPajheZ5.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "released": "2010-11-17T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/slW0M2G9txC0aUbftCTm1nYX1K8.jpg",
+   "description": "Harry, Ron and Hermione walk away from their last year at Hogwarts to find and destroy the remaining Horcruxes, putting an end to Voldemort's bid for immortality. But with Harry's beloved Dumbledore dead and Voldemort's unscrupulous Death Eaters on the loose, the world is more dangerous than ever.",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt1201607",
+   "type": "movie",
+   "name": "Harry Potter and the Deathly Hallows: Part 2",
+   "poster": "https://image.tmdb.org/t/p/w500/c54HpQmuwXjHq2C9wmoACjxoom3.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "released": "2011-07-12T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/eKUk4oN4ucwnLJml7wRnjuB9AQH.jpg",
+   "description": "Harry, Ron and Hermione continue their quest to vanquish the evil Voldemort once and for all. Just as things begin to look hopeless for the young wizards, Harry discovers a trio of magical objects that endow him with powers to rival Voldemort's formidable skills.",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt13918446",
+   "type": "series",
+   "name": "Harry Potter",
+   "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2026-",
+   "released": "2026-12-25T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+   "description": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+   "genres": [
+    "Sci-Fi & Fantasy",
+    "Action & Adventure"
+   ]
+  },
+  {
+   "id": "tt16116174",
+   "type": "movie",
+   "name": "Harry Potter 20th Anniversary: Return to Hogwarts",
+   "poster": "https://image.tmdb.org/t/p/w500/jntLBq0MLR3hrwKaTQswxACRPMs.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "released": "2022-01-01T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/8rft8A9nH43IReybFtYt21ezfMK.jpg",
+   "description": "An enchanting making-of story told through all-new in-depth interviews and cast conversations, inviting fans on a magical first-person journey through one of the most beloved film franchises of all time.",
+   "genres": [
+    "Documentary"
+   ]
+  },
+  {
+   "id": "tt15431326",
+   "type": "series",
+   "name": "Harry Potter: Hogwarts Tournament of Houses",
+   "poster": "https://image.tmdb.org/t/p/w500/tEHHfzqHnfNJUp4L30wQeYl2xRo.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "released": "2021-11-28T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/saCYLtfiYHxvnQzAQTP4mc6YHtX.jpg",
+   "description": "Wizarding World fans put their Harry Potter knowledge to the test for the ultimate honor to be named House Cup champion.",
+   "genres": [
+    "Reality",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt32374361",
+   "type": "series",
+   "name": "Harry Potter: Wizards of Baking",
+   "poster": "https://image.tmdb.org/t/p/w500/yHBttKi9pU9A1FdAKL1CMACBzIp.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2024-",
+   "released": "2024-11-14T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/9mDlwBdCu501924dXnzz2Gtc8XI.jpg",
+   "description": "Pairs of professional bakers compete to create spellbinding edible showpieces on the actual sets where the Harry Potter films were made.",
+   "genres": [
+    "Reality"
+   ]
+  },
+  {
+   "id": "tt7783322",
+   "type": "movie",
+   "name": "Harry Potter: A History Of Magic",
+   "poster": "https://image.tmdb.org/t/p/w500/kkzDng2S8w2hT1gap7MdMdx7uUE.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "released": "2017-10-28T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/mjCYpJXCBYDZgMr1U1KZcFgFDfC.jpg",
+   "description": "A thrilling journey through legends, belief and folklore, this film goes behind the scenes with the British Library as they search to tell that story through objects in their collection, in an ambitious new exhibition: Harry Potter: A History Of Magic.  J.K. Rowling, who is lending unseen manuscripts, drawings and drafts from her private archives (which will sit alongside treasures from the British Library, as well as original drafts and drawings from Jim Kay) talks about some of the personal items she has lent to the exhibition and gives new insight into her writing, looking at some of the objects from the exhibition that have fired her imagination.",
+   "genres": [
+    "Documentary"
+   ]
+  },
+  {
+   "id": "tt11709244",
+   "type": "movie",
+   "name": "Fantastic Beasts: A Natural History",
+   "poster": "https://image.tmdb.org/t/p/w500/wcdlsiw5fIVteprvq8a6VyRsFHN.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "released": "2022-02-27T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/4bsUSjiMFyeUvtkEEwextk2j4R6.jpg",
+   "description": "Stephen Fry embarks on a journey to discover the stories behind some of the world's most fantastic beasts that have inspired myths and legends in history, story-telling and film.",
+   "genres": [
+    "Documentary"
+   ]
+  }
+ ]
+}

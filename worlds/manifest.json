@@ -1,0 +1,27 @@
+{
+  "id": "personal.worlds",
+  "version": "1.0.0",
+  "name": "Wizarding World & Middle-earth",
+  "description": "Every Harry Potter, Fantastic Beasts, Lord of the Rings and Hobbit movie and show, in story order. Uses the TMDB API but is not endorsed or certified by TMDB.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "series"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "wizarding-world",
+      "name": "Wizarding World"
+    },
+    {
+      "type": "series",
+      "id": "middle-earth",
+      "name": "Middle-earth"
+    }
+  ]
+}

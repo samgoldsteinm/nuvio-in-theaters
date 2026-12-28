@@ -4,7 +4,7 @@
       "id": "tt21357150",
       "type": "movie",
       "name": "Avengers: Doomsday",
-      "poster": "https://image.tmdb.org/t/p/w500/fmcKCDdPXJkE3UbVwbmFuimqQX4.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
       "released": "2026-12-18T00:00:00.000Z",
@@ -33,19 +33,18 @@
       ]
     },
     {
-      "id": "tt32558705",
+      "id": "tt38686316",
       "type": "movie",
-      "name": "The Hunger Games: Sunrise on the Reaping",
-      "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "name": "Ghost Soldier",
+      "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "released": "2026-11-20T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "released": "2026-11-11T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+      "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
       "genres": [
-        "Science Fiction",
         "Action",
-        "Adventure"
+        "Thriller"
       ]
     },
     {
@@ -66,22 +65,6 @@
       ]
     },
     {
-      "id": "tt27988879",
-      "type": "movie",
-      "name": "Ramayana: Rise of a Legend",
-      "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "released": "2026-11-05T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ]
-    },
-    {
       "id": "tt38773219",
       "type": "movie",
       "name": "Ebenezer",
@@ -97,18 +80,33 @@
       ]
     },
     {
-      "id": "tt38686316",
+      "id": "tt35514120",
       "type": "movie",
-      "name": "Ghost Soldier",
-      "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "name": "Werwulf",
+      "poster": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "released": "2026-11-11T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-      "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+      "released": "2026-12-25T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "description": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+      "genres": [
+        "Horror"
+      ]
+    },
+    {
+      "id": "tt27988879",
+      "type": "movie",
+      "name": "Ramayana: Rise of a Legend",
+      "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-11-05T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
+      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
       "genres": [
         "Action",
-        "Thriller"
+        "Adventure",
+        "Fantasy"
       ]
     },
     {
@@ -130,17 +128,18 @@
       ]
     },
     {
-      "id": "tt35514120",
+      "id": "tt31450459",
       "type": "movie",
-      "name": "Werwulf",
-      "poster": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+      "name": "Digger",
+      "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "released": "2026-12-25T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-      "description": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+      "released": "2026-10-02T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
+      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "genres": [
-        "Horror"
+        "Drama",
+        "Comedy"
       ]
     },
     {
@@ -162,6 +161,21 @@
       ]
     },
     {
+      "id": "tt34966140",
+      "type": "movie",
+      "name": "Focker In-Law",
+      "poster": "https://image.tmdb.org/t/p/w500/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-11-25T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ]
+    },
+    {
       "id": "tt34384661",
       "type": "movie",
       "name": "Godzilla Minus Zero",
@@ -178,34 +192,32 @@
       ]
     },
     {
-      "id": "tt31450459",
+      "id": "tt30093348",
       "type": "movie",
-      "name": "Digger",
-      "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "name": "Mr. Irrelevant",
+      "poster": "https://image.tmdb.org/t/p/w500/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "released": "2026-10-02T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
-      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "released": "2026-12-25T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/xhQsgJwT9vSLsqNWQCqKEgx6A1G.jpg",
+      "description": "The last player selected in the 1983 NFL draft by the New York Giants, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells, his newfound love, and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.",
       "genres": [
-        "Comedy",
-        "Drama",
-        "Science Fiction"
+        "Drama"
       ]
     },
     {
-      "id": "tt34966140",
+      "id": "tt32432428",
       "type": "movie",
-      "name": "Focker In-Law",
-      "poster": "https://image.tmdb.org/t/p/w500/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+      "name": "Violent Night 2",
+      "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "released": "2026-11-25T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-      "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+      "released": "2026-12-04T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
       "genres": [
-        "Comedy",
-        "Romance"
+        "Action",
+        "Comedy"
       ]
     },
     {
@@ -224,18 +236,19 @@
       ]
     },
     {
-      "id": "tt32432428",
+      "id": "tt36103784",
       "type": "movie",
-      "name": "Violent Night 2",
-      "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+      "name": "Kung Fu Soccer",
+      "poster": "https://image.tmdb.org/t/p/w500/6QgJQrClh9ej357yzLWgCxrjAmJ.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "released": "2026-12-04T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-      "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+      "released": "2026-10-23T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/J1UgJwRxDQS92kw75KgeVFZMHf.jpg",
+      "description": "Dismissed as underdogs before they even step onto the pitch, the Emei Women's Football Team enters the prestigious Supreme Invincible Cup determined to prove everyone wrong. Led by captain Shuangshuang, star striker Yulong, and mentor Xu Feng, the team combines martial arts mastery with football skill in a thrilling quest for victory. Against mounting challenges and impossible odds, they fight to make their mark and chase their championship dream.",
       "genres": [
         "Action",
-        "Comedy"
+        "Comedy",
+        "Fantasy"
       ]
     },
     {
@@ -268,36 +281,6 @@
         "Horror",
         "Action",
         "Science Fiction"
-      ]
-    },
-    {
-      "id": "tt30093348",
-      "type": "movie",
-      "name": "Mr. Irrelevant",
-      "poster": "https://image.tmdb.org/t/p/w500/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "released": "2026-12-25T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/xhQsgJwT9vSLsqNWQCqKEgx6A1G.jpg",
-      "description": "The last player selected in the 1983 NFL draft by the New York Giants, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells, his newfound love, and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.",
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt36103784",
-      "type": "movie",
-      "name": "Kung Fu Soccer",
-      "poster": "https://image.tmdb.org/t/p/w500/6QgJQrClh9ej357yzLWgCxrjAmJ.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "released": "2026-10-23T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/J1UgJwRxDQS92kw75KgeVFZMHf.jpg",
-      "description": "Dismissed as underdogs before they even step onto the pitch, the Emei Women's Football Team enters the prestigious Supreme Invincible Cup determined to prove everyone wrong. Led by captain Shuangshuang, star striker Yulong, and mentor Xu Feng, the team combines martial arts mastery with football skill in a thrilling quest for victory. Against mounting challenges and impossible odds, they fight to make their mark and chase their championship dream.",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Fantasy"
       ]
     }
   ]

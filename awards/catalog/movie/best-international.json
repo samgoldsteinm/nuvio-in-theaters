@@ -1,0 +1,1052 @@
+{
+ "metas": [
+  {
+   "id": "tt27714581",
+   "type": "movie",
+   "name": "Sentimental Value",
+   "poster": "https://image.tmdb.org/t/p/w500/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "released": "2025-08-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/o6c4TQsnZilCFuQExQuRkF2letr.jpg",
+   "description": "Sisters Nora and Agnes reunite with their estranged father, the charismatic Gustav, a once-renowned director who offers stage actress Nora a role in what he hopes will be his comeback film. When Nora turns it down, she soon discovers he has given her part to an eager young Hollywood star.",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt14961016",
+   "type": "movie",
+   "name": "I'm Still Here",
+   "poster": "https://image.tmdb.org/t/p/w500/gZnsMbhCvhzAQlKaVpeFRHYjGyb.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "released": "2024-09-19T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/x0pkoGlwWdkzRxgQioD3cUG0awu.jpg",
+   "description": "A woman married to a former politician during the 1971 military dictatorship in Brazil is forced to reinvent herself and chart a new course for her family after a violent and arbitrary act.",
+   "genres": [
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "id": "tt7160372",
+   "type": "movie",
+   "name": "The Zone of Interest",
+   "poster": "https://image.tmdb.org/t/p/w500/hUu9zyZmDd8VZegKi1iK1Vk0RYS.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "released": "2023-12-15T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/pnTSOKcYnvdpQNQElAtJM1rWOxH.jpg",
+   "description": "The commandant of Auschwitz, Rudolf Höss, and his wife Hedwig, strive to build a dream life for their family in a house and garden next to the camp.",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ]
+  },
+  {
+   "id": "tt1016150",
+   "type": "movie",
+   "name": "All Quiet on the Western Front",
+   "poster": "https://image.tmdb.org/t/p/w500/2IRjbi9cADuDMKmHdLK7LaqQDKA.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "released": "2022-10-07T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/xBwtP27cx8WfjHJVFkpuV6F1RES.jpg",
+   "description": "Paul Baumer and his friends Albert and Muller, egged on by romantic dreams of heroism, voluntarily enlist in the German army. Full of excitement and patriotic fervour, the boys enthusiastically march into a war they believe in. But once on the Western Front, they discover the soul-destroying horror of World War I.",
+   "genres": [
+    "War",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt14039582",
+   "type": "movie",
+   "name": "Drive My Car",
+   "poster": "https://image.tmdb.org/t/p/w500/znXps7wPyYq8UDCfeyO2vfEIeRS.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "released": "2021-08-18T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/r6aqhlmJmu8Dv5E7QYEruaEXKYm.jpg",
+   "description": "Yusuke Kafuku, a stage actor and director, still unable, after two years, to cope with the loss of his beloved wife, accepts to direct Uncle Vanya at a theater festival in Hiroshima. There he meets Misaki, an introverted young woman, appointed to drive his car. In between rides, secrets from the past and heartfelt confessions will be unveiled.",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt10288566",
+   "type": "movie",
+   "name": "Another Round",
+   "poster": "https://image.tmdb.org/t/p/w500/aDcIt4NHURLKnAEu7gow51Yd00Q.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "released": "2020-09-24T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/a2pPepVPtKY7E4XEkT7W3ZxUOY5.jpg",
+   "description": "Four stagnant high school teachers decide to test out a theory that maintaining a constant level of intoxication will improve their overall lives.",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt6751668",
+   "type": "movie",
+   "name": "Parasite",
+   "poster": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "released": "2019-05-30T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/hiKmpZMGZsrkA3cdce8a7Dpos1j.jpg",
+   "description": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident.",
+   "genres": [
+    "Comedy",
+    "Thriller",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt6155172",
+   "type": "movie",
+   "name": "Roma",
+   "poster": "https://image.tmdb.org/t/p/w500/dtIIyQyALk57ko5bjac7hi01YQ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "released": "2018-11-21T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/zl9uqCl5iUSb50sTk2BPzw6bJnU.jpg",
+   "description": "In 1970s Mexico City, two domestic workers help a mother of four while her husband is away for an extended period of time.",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt5639354",
+   "type": "movie",
+   "name": "A Fantastic Woman",
+   "poster": "https://image.tmdb.org/t/p/w500/x2yNruMR8bAJOIQ3wd7HR9qWjW3.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "released": "2017-04-06T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/hnDmX7PwpnrNrAQvYQgYemkS9Fx.jpg",
+   "description": "Marina's life is thrown into turmoil following the death of her partner. Mourning the loss of the man she loved, she finds herself under intense scrutiny from those with no regard for her privacy.",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt5186714",
+   "type": "movie",
+   "name": "The Salesman",
+   "poster": "https://image.tmdb.org/t/p/w500/x4PIuYU5ZMMXiTrheNR8vCTYPBf.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "released": "2016-06-24T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/woSmQgo1wxE4WRVXWHrmgv3jy2O.jpg",
+   "description": "Forced out of their apartment due to dangerous works on a neighboring building, Emad and Rana move into a new flat in the center of Tehran. An incident linked to the previous tenant will dramatically change the young couple’s life.",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt3808342",
+   "type": "movie",
+   "name": "Son of Saul",
+   "poster": "https://image.tmdb.org/t/p/w500/9ZcX6NjCJam5uwkooXffhHI29Lj.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "released": "2015-06-11T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/vM7FGdOnzSHYNdlJYxlzKamSPa.jpg",
+   "description": "In the horror of 1944 Auschwitz, a prisoner forced to burn the corpses of his own people finds moral survival trying to save from the flames the body of a boy he takes for his son, seeking to give him a proper Jewish burial.",
+   "genres": [
+    "War",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt2718492",
+   "type": "movie",
+   "name": "Ida",
+   "poster": "https://image.tmdb.org/t/p/w500/gkZzErWo7Hc3dAsQhRs5HZ2MJYc.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "released": "2013-10-25T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/c9SvfYLJyai34bafR1AvqD9vAJi.jpg",
+   "description": "In 1960s Poland, young novitiate Anna is on the verge of taking her vows when she discovers a family secret dating back to the years of the German occupation.",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt2358891",
+   "type": "movie",
+   "name": "The Great Beauty",
+   "poster": "https://image.tmdb.org/t/p/w500/7suf0vaQfv5E7X1GVh4HJwK90yo.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "released": "2013-05-21T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/4T5d7KGrpx3BTDq9IKm6KpMeeNp.jpg",
+   "description": "Jep Gambardella has seduced his way through the lavish nightlife of Rome for decades, but after his 65th birthday and a shock from the past, Jep looks past the nightclubs and parties to find a timeless landscape of absurd, exquisite beauty.",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt1602620",
+   "type": "movie",
+   "name": "Amour",
+   "poster": "https://image.tmdb.org/t/p/w500/19hyCudualHxCD0GrEngqsi0wBF.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "released": "2012-09-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/w7Z4BVMin49voNN61IUWyN9DopV.jpg",
+   "description": "Georges and Anne are in their eighties. They are cultivated, retired music teachers. Their daughter, who is also a musician, lives abroad with her family. One day, Anne has a stroke, and the couple's bond of love is severely tested.",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt1832382",
+   "type": "movie",
+   "name": "A Separation",
+   "poster": "https://image.tmdb.org/t/p/w500/xQadpnoLokxzN3hRpCPbBGpxsiz.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "released": "2011-02-15T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/vSQ2FK4LzevXeHeXvEHb7t4I0SW.jpg",
+   "description": "A married couple are faced with a difficult decision – to improve the life of their child by moving to another country or to stay in Iran and look after a deteriorating parent who has Alzheimer's disease.",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt1340107",
+   "type": "movie",
+   "name": "In a Better World",
+   "poster": "https://image.tmdb.org/t/p/w500/dJpPpgf2z5lNw6xVxvfWm0lexNH.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "released": "2010-08-26T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/jso7QKHWwkdlEHFef68kFWHsltx.jpg",
+   "description": "The lives of two Danish families cross each other, and an extraordinary but risky friendship comes into bud. But loneliness, frailty and sorrow lie in wait.",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt1305806",
+   "type": "movie",
+   "name": "The Secret in Their Eyes",
+   "poster": "https://image.tmdb.org/t/p/w500/n1HEAsJApBlnP6fkHjwFs7yT2vf.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "released": "2009-08-13T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/zaANf06OtqDJr5saqp5ymEkDPsi.jpg",
+   "description": "Hoping to put to rest years of unease concerning a past case, retired criminal investigator Benjamín begins writing a novel based on the unsolved mystery of a newlywed’s rape and murder. With the help of a former colleague, judge Irene, he attempts to make sense of the past.",
+   "genres": [
+    "Mystery",
+    "Thriller",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt1069238",
+   "type": "movie",
+   "name": "Departures",
+   "poster": "https://image.tmdb.org/t/p/w500/3DEkQzL6YSknqbixNpRBq7BH3ru.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "released": "2008-09-13T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/kYYpR0okoW7O1gwXwWMlRkgL2sa.jpg",
+   "description": "Daigo, a cellist, is laid off from his orchestra and moves with his wife back to his small hometown where the living is cheaper. Thinking he’s applying for a job at a travel agency he finds he’s being interviewed for work with departures of a more permanent nature – as an undertaker’s assistant.",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0813547",
+   "type": "movie",
+   "name": "The Counterfeiters",
+   "poster": "https://image.tmdb.org/t/p/w500/Af6I9RZF0SIPeNnp8hAleGDTnKd.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "released": "2007-03-22T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/f6c63X99xkhWtdfet0aZqXgW2vc.jpg",
+   "description": "The story of Jewish counterfeiter Salomon Sorowitsch, who was coerced into assisting the Nazi operation of the Sachsenhausen concentration camp during World War II.",
+   "genres": [
+    "Drama",
+    "War"
+   ]
+  },
+  {
+   "id": "tt0405094",
+   "type": "movie",
+   "name": "The Lives of Others",
+   "poster": "https://image.tmdb.org/t/p/w500/cVUDMnskSc01rdbyH0tLATTJUdP.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "released": "2006-03-23T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/uyUdNIzl3FWBRxqeVK4ZQKdGGUS.jpg",
+   "description": "In 1984 East Berlin, dedicated Stasi officer Gerd Wiesler begins spying on a famous playwright and his actress-lover Christa-Maria. Wiesler becomes unexpectedly sympathetic to the couple, and faces conflicting loyalties when his superior takes a liking to Christa-Maria.",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0468565",
+   "type": "movie",
+   "name": "Tsotsi",
+   "poster": "https://image.tmdb.org/t/p/w500/r3ebTJFcDZ35GaKcuUQQe243z4f.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "released": "2005-12-23T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/gLxgqHpJcMvB6cMTA4hUBxoOMJ1.jpg",
+   "description": "A young South African boy from the Johannesburg ghetto named Tsotsi, meaning Gangster, leaves home as a child to get away from his helpless parents. Now a teenage thug, Tsotsi finds a baby in the back seat of a car he's just stolen. He decides that it is his responsibility to care for the infant and in the process learns that maybe the criminal life isn’t the best way.",
+   "genres": [
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0369702",
+   "type": "movie",
+   "name": "The Sea Inside",
+   "poster": "https://image.tmdb.org/t/p/w500/mQW1JJKCUg02cmWBzr9JFu9vM1V.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "released": "2004-09-03T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/7XmDhCTkce5GH8KCdbMoTZdxn1p.jpg",
+   "description": "Ramón Sampedro is a ship mechanic and part-time poet left a quadriplegic following a diving accident. Ramón fought for 30 years for the legal right to end his own life. He develops close relationships with his long-term lawyer Julia and his friend Rosa, who tries to convince him that his life is worth living. Despite his situation, Ramón manages to inspire those around him to live life to the fullest.",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0338135",
+   "type": "movie",
+   "name": "The Barbarian Invasions",
+   "poster": "https://image.tmdb.org/t/p/w500/mqlgZiQHT3B5J8Q4mkgaCkt47uJ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "released": "2003-05-01T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/7PefpVkSOiQmcdGv6TGHU8kn296.jpg",
+   "description": "In this belated sequel to 'The Decline of the American Empire', middle-aged Montreal college professor, Remy, learns that he is dying of liver cancer. His ex-wife, Louise, asks their estranged son, Sebastian, a successful businessman living in London, to come home. Sebastian makes the impossible happen, using his contacts and disrupting the Canadian healthcare system in every way possible to help his father fight his terminal illness to the bitter end, while reuniting some of Remy's old friends, including Pierre, Alain, Dominique, Diane, and Claude, who return to see their friend before he passes on.",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0161860",
+   "type": "movie",
+   "name": "Nowhere in Africa",
+   "poster": "https://image.tmdb.org/t/p/w500/2ED1GaTKhHielGYa1giBsxfoacp.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "released": "2001-12-11T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/7WcWTWOmCNLFnazUmIY64eSvMMz.jpg",
+   "description": "A Jewish woman named Jettel Redlich flees Nazi Germany with her daughter Regina, to join her husband, Walter, on a farm in Kenya. At first, Jettel refuses to adjust to her new circumstances, bringing with her a set of china dishes and an evening gown. While Regina adapts readily to this new world, forming a strong bond with her father's cook, an African named Owuor.",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0283509",
+   "type": "movie",
+   "name": "No Man's Land",
+   "poster": "https://image.tmdb.org/t/p/w500/oTEmaYRKqWig5lhmwEQE0ZU3SRl.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "released": "2001-05-12T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/e86j48mkpIzFSNutRGcNiltWCNt.jpg",
+   "description": "Two soldiers from opposite sides get stuck between the front lines in the same trench. The UN is asked to free them and both sides agree on a ceasefire, but will they stick to it?",
+   "genres": [
+    "Action",
+    "History",
+    "War"
+   ]
+  },
+  {
+   "id": "tt0190332",
+   "type": "movie",
+   "name": "Crouching Tiger, Hidden Dragon",
+   "poster": "https://image.tmdb.org/t/p/w500/iNDVBFNz4XyYzM9Lwip6atSTFqf.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "released": "2000-07-06T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/nSm9cij9VRrGDoZoS16CPnX0FqK.jpg",
+   "description": "Two warriors in pursuit of a stolen sword and a notorious fugitive are led to an impetuous, physically-skilled, teenage nobleman's daughter, who is at a crossroads in her life.",
+   "genres": [
+    "Romance",
+    "Drama",
+    "Action"
+   ]
+  },
+  {
+   "id": "tt0185125",
+   "type": "movie",
+   "name": "All About My Mother",
+   "poster": "https://image.tmdb.org/t/p/w500/hjQhzhkGYXPNM96k0mOgob6HMmn.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "released": "1999-04-16T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/tilClWjFZeUTGJu0pxgF72fvUmN.jpg",
+   "description": "Following the tragic death of her teenage son, Manuela travels from Madrid to Barcelona in an attempt to contact the long-estranged father the boy never knew. She reunites with an old friend, an outspoken transgender sex worker, and befriends a troubled actress and a pregnant, HIV-positive nun.",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0118799",
+   "type": "movie",
+   "name": "Life Is Beautiful",
+   "poster": "https://image.tmdb.org/t/p/w500/74hLDKjD5aGYOotO6esUVaeISa2.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "released": "1997-12-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/6aNKD81RHR1DqUUa8kOZ1TBY1Lp.jpg",
+   "description": "A touching story of an Italian book seller of Jewish ancestry who lives in his own little fairy tale. His creative and happy life would come to an abrupt halt when his entire family is deported to a concentration camp during World War II. While locked up he tries to convince his son that the whole thing is just a game.",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0119448",
+   "type": "movie",
+   "name": "Character",
+   "poster": "https://image.tmdb.org/t/p/w500/v7TWGTZ6fNkY72IyoiVIcnlwniU.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "released": "1997-04-17T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/7rxKreyDYVaHCOm93cZ1GaK5ZeO.jpg",
+   "description": "In pre-WWII Holland, the penniless, illegitimate son of a powerful bailiff sets out to become a lawyer as he spends a lifetime struggling to prove his worth to his relentlessly spiteful father.",
+   "genres": [
+    "History",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0116790",
+   "type": "movie",
+   "name": "Kolya",
+   "poster": "https://image.tmdb.org/t/p/w500/fB0cGiEOngfsfyDHXIpFOmEwFgi.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "released": "1996-05-15T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/q9GAThBRXMeXFLArzxt1tpbjK7E.jpg",
+   "description": "After a fictitious marriage with a Russian emigrant, Cellisten Louka, a Czech man, must suddenly take responsibility for her son. However, it’s not long before the communication barrier is broken between the two new family members.",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0112379",
+   "type": "movie",
+   "name": "Antonia's Line",
+   "poster": "https://image.tmdb.org/t/p/w500/nUCVi6bBIL7LGC61nYaCqikAhIA.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "released": "1995-09-21T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/sOkUBkwq21ZEThCX7wboY2Xl3m5.jpg",
+   "description": "After World War II, Antonia and her daughter, Danielle, go back to their Dutch hometown, where Antonia's late mother has bestowed a small farm upon her. There, Antonia settles down and joins a tightly-knit but unusual community. Those around her include quirky friend Crooked Finger, would-be suitor Bas and, eventually for Antonia, a granddaughter and great-granddaughter who help create a strong family of empowered women.",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0111579",
+   "type": "movie",
+   "name": "Burnt by the Sun",
+   "poster": "https://image.tmdb.org/t/p/w500/jcpvnPSuRrynrgY7menuyZe7X4r.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "released": "1994-05-01T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/dR6oO0xtzUhRy9pGe5aL0yLARCu.jpg",
+   "description": "Russia, 1936: revolutionary hero Colonel Kotov is spending an idyllic summer in his dacha with his young wife and six-year-old daughter Nadia and other assorted family and friends. Things change dramatically with the unheralded arrival of Cousin Dmitri from Moscow, who charms the women and little Nadia with his games and pianistic bravura. But Kotov isn't fooled: this is the time of Stalin's repression, with telephone calls in the middle of the night spelling doom - and he knows that Dmitri isn't paying a social call...",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0103791",
+   "type": "movie",
+   "name": "Belle Époque",
+   "poster": "https://image.tmdb.org/t/p/w500/2pb7i9pI6wMH5dlyjbVTXdfSKun.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "released": "1992-12-04T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/1HOO7m6NeK3wFw22xGBLdwvim51.jpg",
+   "description": "In 1931, a young soldier deserts from the army and falls into a country farm, where he is welcomed by the owner due to his political ideas. Manolo has four daughters, Fernando likes all of them and they like him, so he has to decide which one to love.",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt0104507",
+   "type": "movie",
+   "name": "Indochine",
+   "poster": "https://image.tmdb.org/t/p/w500/sAemRfr6mOSwtQ76e4yUQVImo8B.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "released": "1992-04-15T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/jOoVCTz4OqIYbLku71eHYhLjtd9.jpg",
+   "description": "In colonial Vietnam, dashing French naval captain Jean-Baptiste, wealthy plantation owner Éliane Devries, and her adopted Vietnamese daughter Camillevare form the three points of a cross-cultural romantic triangle. As the struggle against European imperialism sweeps Indochina, Jean-Baptiste and Camille have to choose sides and Éliane faces the emotionally difficult challenge of raising the child of her daughter and ex-lover.",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt0102426",
+   "type": "movie",
+   "name": "Mediterraneo",
+   "poster": "https://image.tmdb.org/t/p/w500/omFU47TZSR7xAAZcDHKM48SmVwe.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1991",
+   "released": "1991-02-02T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/o2alIK1pBH0xVQIswPXWJwLGy48.jpg",
+   "description": "Greek Sea, World War II. An Italian ship leaves a handful of soldiers in a little island; their mission is to spot enemy ships and to hold the island in case of attack. The village of the island seems abandoned and there isn't a single enemy in sight, so the soldiers begin to relax a little. Things change when their ship is hit and destroyed by the enemy, and the soldiers find themselves abandoned there.",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "War"
+   ]
+  },
+  {
+   "id": "tt0100470",
+   "type": "movie",
+   "name": "Journey of Hope",
+   "poster": "https://image.tmdb.org/t/p/w500/dbNpWp7sGGIN2Qk8v10oxvNKFfq.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "released": "1990-09-28T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/6UyKfxOKWIDyoNIljjoXgo2F81B.jpg",
+   "description": "In a village in eastern Turkey, tales of the economic success of Turks in Switzerland inspire Haydar to convince his wife Meryem that they must go. He sells their livestock and small plot of land in exchange for passage for two. He wants to leave their seven children in the care of the eldest and his parents; his father advises him to take one son to be educated in Europe. Will anyone reach the land of promise?",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0095765",
+   "type": "movie",
+   "name": "Cinema Paradiso",
+   "poster": "https://image.tmdb.org/t/p/w500/aRgPnx4aPS96f7CnhJH7IG5dN1A.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "released": "1988-11-17T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/zoVeIgKzGJzpdG6Gwnr7iOYfIMU.jpg",
+   "description": "A filmmaker recalls his childhood, when he fell in love with the movies at his village's theater and formed a deep friendship with the theater's projectionist.",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt0093713",
+   "type": "movie",
+   "name": "Pelle the Conqueror",
+   "poster": "https://image.tmdb.org/t/p/w500/oSsu4khg459yTR1sw4qjEC4LO5J.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "released": "1987-12-21T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/dXUiiryxCk1QqvS9F4MhIAPjpF3.jpg",
+   "description": "In the late 19th century, two Swedish emigrants, Lasse Karlsson and his son Pelle, arrive on the Danish island of Bornholm hoping to find work on a farm and save enough money to travel to the United States of America.",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0092603",
+   "type": "movie",
+   "name": "Babette's Feast",
+   "poster": "https://image.tmdb.org/t/p/w500/3ibptSbnAHd0SUBnOKapNZQBpCl.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "released": "1987-08-11T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/iFl8eN4vWcMNNozmJk8E7cLgeT9.jpg",
+   "description": "A French housekeeper with a mysterious past brings quiet revolution in the form of one exquisite meal to a circle of starkly pious villagers in late 19th century Denmark.",
+   "genres": [
+    "Drama",
+    "History",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0090576",
+   "type": "movie",
+   "name": "The Assault",
+   "poster": "https://image.tmdb.org/t/p/w500/wvklfVmpr4i5BexkvytKtpfu7DM.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "released": "1986-02-06T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/n5DLPRibl9ysKoHqc7DvMvs4T89.jpg",
+   "description": "At the end of WWII the Dutch resistance kills a German officer in front of the house of a Dutch family. Years after the war the young boy who witnessed the killing runs into the members of the resistance who committed the killing.",
+   "genres": [
+    "War",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0089276",
+   "type": "movie",
+   "name": "The Official Story",
+   "poster": "https://image.tmdb.org/t/p/w500/kkeUKaETggOrR0eW9nzPOIoZkZH.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "released": "1985-04-03T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/qYQmznfMC433HrX5m58MJB0QOlK.jpg",
+   "description": "Buenos Aires, Argentina, 1983. In the last and turbulent days of the military dictatorship, Alicia, a high school history teacher, begins to ask uncomfortable questions about the dark origins of Gaby, her adopted daughter.",
+   "genres": [
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "id": "tt0087144",
+   "type": "movie",
+   "name": "Dangerous Moves",
+   "poster": "https://image.tmdb.org/t/p/w500/erbO9GYdVc7ska0fpzQ8qqLrgC6.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1984",
+   "released": "1984-04-15T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/tIqcAOe23mIGghMUQR7sT6Y2WMj.jpg",
+   "description": "During the Cold War, the World Chess Championship clashed complete opposites - personal and political.",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0083922",
+   "type": "movie",
+   "name": "Fanny and Alexander",
+   "poster": "https://image.tmdb.org/t/p/w500/hINIehr41DPZ4jB0aKoymGJML4.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "released": "1982-12-17T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/8reX3CMog1QHqGoym2Esvuk5MnK.jpg",
+   "description": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander.",
+   "genres": [
+    "Fantasy",
+    "Drama",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt0084874",
+   "type": "movie",
+   "name": "Begin the Beguine",
+   "poster": "https://image.tmdb.org/t/p/w500/v1KY4B6lEyos8Zh28hmr2NKNPMp.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "released": "1982-03-01T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/wf2DfT6vJ1VPGmNRCPbuBFlbZa2.jpg",
+   "description": "A Nobel prize winner returns to his natal city looking for his home.",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt0082736",
+   "type": "movie",
+   "name": "Mephisto",
+   "poster": "https://image.tmdb.org/t/p/w500/SNJoUTU8PSxQlj3RkrwYGOQPyj.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1981",
+   "released": "1981-02-11T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/ncO9pjB0PZ603Tp1LgbNpkeUxzL.jpg",
+   "description": "A German stage actor finds unexpected success and mixed blessings in the popularity of his performance in a Faustian play as the Nazis take power in pre-WWII Germany. As his associates and friends flee or are ground under by the Nazi terror, the popularity of his character supercedes his own existence until he finds that his best performance is keeping up appearances for his Nazi patrons.",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0079579",
+   "type": "movie",
+   "name": "Moscow Does Not Believe in Tears",
+   "poster": "https://image.tmdb.org/t/p/w500/r0VULHcfJ2njqOI0GuQHe4TNF5e.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "released": "1980-02-11T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/eVbDEVjNIj2fRBiWObMTcuI5bI3.jpg",
+   "description": "Living together in a workers' dorm, Katerina and her friends are determined to make it in Moscow. But when a boorish cameraman forces himself on her, Katerina finds herself pregnant and alone as her friends move on. Twenty years later, Katerina is a factory director, outpacing her old roommates career-wise, yet still alone but for her daughter. Love seems possible again when she meets a genial mechanic.",
+   "genres": [
+    "Drama",
+    "Comedy",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt0078875",
+   "type": "movie",
+   "name": "The Tin Drum",
+   "poster": "https://image.tmdb.org/t/p/w500/z4QsBWJbbBxct2zU7LnYSOw8UFz.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1979",
+   "released": "1979-05-02T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/xemaeNc6pssgSKcpLhpEfh3AOlH.jpg",
+   "description": "In 1924, Oskar Matzerath is born in the Free City of Danzig. At age three, he falls down a flight of stairs and stops growing. In 1939, World War II breaks out.",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ]
+  },
+  {
+   "id": "tt0078122",
+   "type": "movie",
+   "name": "Get Out Your Handkerchiefs",
+   "poster": "https://image.tmdb.org/t/p/w500/vS4BlPEJV9QBS7W0urYlomYNWG7.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1978",
+   "released": "1978-01-11T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/vtasUI25QQHG8cwwk7dNyAdk6vh.jpg",
+   "description": "Solange is seriously depressed, and her kindhearted husband, Raoul, makes it his mission to cure her doldrums. After many failed attempts to cheer her up, Raoul hits upon a possible solution: find his wife a lover. Unfortunately, his choice, Stéphane, proves to be just as ineffectual in restoring her flagging spirits. In the end, the gorgeous Solange finds her own, highly problematic tonic to her troubles in the form of a 13-year-old boy.",
+   "genres": [
+    "Romance",
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0076348",
+   "type": "movie",
+   "name": "Madame Rosa",
+   "poster": "https://image.tmdb.org/t/p/w500/o2yCU9XwakKnpD33D8TxenRSiNM.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1977",
+   "released": "1977-11-02T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/qC23PvwjKwJ1Qi6oav0l9aJIMCl.jpg",
+   "description": "Madame Rosa lives in a sixth-floor walkup in the Pigalle; she's a retired prostitute, Jewish and an Auschwitz survivor, a foster mom to children of other prostitutes. Momo is the oldest and her favorite, an Algerian lad whom she raises as a Muslim. He asks about his parents; she answers evasively. As she ages and takes fewer children, Momo must do more for her; as money is tight, he tries to earn pennies on the street with a puppet. He's a beautiful man-child, and Madame Rosa makes him promise never to sell himself or become a pimp. A film editor, Nadine, befriends him, and his father appears as well. Madame Rosa reaches her last days in fear of hospitals, and Momo must act.",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0074972",
+   "type": "movie",
+   "name": "Black and White in Color",
+   "poster": "https://image.tmdb.org/t/p/w500/8G86Ow4Qcm7FEcHsJoR3pFIBCaj.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1976",
+   "released": "1976-09-22T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/jldqANKBNQyomhcBXLLIMsNzXtt.jpg",
+   "description": "French colonists in Africa, several months behind in the news, find themselves at war with their German neighbors. Deciding that they must do their proper duty and fight the Germans, they promptly conscript the local native population. Issuing them boots and rifles, the French attempt to make \"proper\" soldiers out of the Africans. A young, idealistic French geographer seems to be the only rational person in the town, and he takes over control of the \"war\" after several bungles on the part of the others.",
+   "genres": [
+    "Drama",
+    "Comedy",
+    "War"
+   ]
+  },
+  {
+   "id": "tt0071411",
+   "type": "movie",
+   "name": "Dersu Uzala",
+   "poster": "https://image.tmdb.org/t/p/w500/bIOrDQ3Gg68k3qJAnRU7nIZr0BW.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "released": "1975-08-02T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/33hRze5MIFzwV2MR3kF5QzPkgjR.jpg",
+   "description": "A military explorer meets and befriends a Goldi man in Russia’s unmapped forests. A deep and abiding bond evolves between the two men, one civilized in the usual sense, the other at home in the glacial Siberian woods.",
+   "genres": [
+    "Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0071129",
+   "type": "movie",
+   "name": "Amarcord",
+   "poster": "https://image.tmdb.org/t/p/w500/kS7i093sQpkLTawUEdgf4HVOHSc.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "released": "1973-12-18T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/iFQzlUmO5QmMPcSHHDdfd522x33.jpg",
+   "description": "In an Italian seaside town, young Titta gets into trouble with his friends and watches various local eccentrics as they engage in often absurd behavior. Frequently clashing with his stern father and defended by his doting mother, Titta witnesses the actions of a wide range of characters, from his extended family to Fascist loyalists to sensual women, with certain moments shifting into fantastical scenarios.",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0070460",
+   "type": "movie",
+   "name": "Day for Night",
+   "poster": "https://image.tmdb.org/t/p/w500/e5xDrSx6zDEUlMe2dWKGhv88PDZ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "released": "1973-05-24T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/6MbFN88F27WvGC9WhAXq5KUIgTj.jpg",
+   "description": "A committed filmmaker struggles to complete his latest project while coping with a myriad of crises, personal and professional, among the cast and crew.",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0068361",
+   "type": "movie",
+   "name": "The Discreet Charm of the Bourgeoisie",
+   "poster": "https://image.tmdb.org/t/p/w500/zN4ILX2x64PvT2jIOAHXxCOi5WA.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1972",
+   "released": "1972-09-15T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/f9F4mFHYT7KUbEnWUj1ypS0T96l.jpg",
+   "description": "An upper-class sextet sits down to dinner but never eats, their attempts continually thwarted by a vaudevillian mixture of events both actual and imagined.",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0065777",
+   "type": "movie",
+   "name": "The Garden of the Finzi-Continis",
+   "poster": "https://image.tmdb.org/t/p/w500/qHDATOZMoiJjfy2bb1xEFFPzkuG.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1970",
+   "released": "1970-12-04T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/bMTBDpipkszdWcY9U9lRTVy4zh9.jpg",
+   "description": "In 1930s Italy, a wealthy Jewish family tries to maintain their privileged lifestyle, hosting friends for tennis and parties at their villa. As anti-Semitism intensifies under Fascism, they must ultimately face the horrors of the Holocaust.",
+   "genres": [
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "id": "tt0065889",
+   "type": "movie",
+   "name": "Investigation of a Citizen Above Suspicion",
+   "poster": "https://image.tmdb.org/t/p/w500/vPTZwlq1IC4o1DCsEZEl2uGljzm.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1970",
+   "released": "1970-10-16T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/7SUT9mYb7SD88Gz7rFeLbjC2YeG.jpg",
+   "description": "Rome, Italy. After committing a heinous crime, a senior police officer exposes evidence incriminating him because his moral commitment prevents him from circumventing the law and the social order it protects.",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0065234",
+   "type": "movie",
+   "name": "Z",
+   "poster": "https://image.tmdb.org/t/p/w500/dFAJyFNgvOv24f2RQyI9KDxjGr3.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1969",
+   "released": "1969-02-26T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/ofSyquvDw78bpOmDAwisAfQoBYQ.jpg",
+   "description": "A prominent politician is murdered during a demonstration. The government and army are trying to suppress the truth, but a tenacious magistrate is determined not to let them get away with it.",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0063794",
+   "type": "movie",
+   "name": "War and Peace",
+   "poster": "https://image.tmdb.org/t/p/w500/tvMJ84g2lx2XusA29wvOeaanwWZ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "released": "1968-04-28T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/1MfNkV5WISM3jFbJlMgpGxpj4M0.jpg",
+   "description": "The love story of young Countess Natasha Rostova and Count Pierre Bezukhov is interwoven with the Great Patriotic War of 1812 against Napoleon's invading army.",
+   "genres": [
+    "History",
+    "Drama",
+    "War",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt0060802",
+   "type": "movie",
+   "name": "Closely Watched Trains",
+   "poster": "https://image.tmdb.org/t/p/w500/oKiOhsSRWO6fRqxtvda8WuCiXBm.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1966",
+   "released": "1966-11-18T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/pe2APM7NsJXfNRfq2cUWdc0dRbQ.jpg",
+   "description": "At a village railway station in occupied Czechoslovakia, a bumbling dispatcher’s apprentice longs to liberate himself from his virginity. Oblivious to the war and the resistance that surrounds him, this young man embarks on a journey of sexual awakening and self-discovery, encountering a universe of frustration, eroticism, and adventure within his sleepy backwater depot.",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "War"
+   ]
+  },
+  {
+   "id": "tt0061138",
+   "type": "movie",
+   "name": "A Man and a Woman",
+   "poster": "https://image.tmdb.org/t/p/w500/boDZQiubhyhksN8fcgM4sXZ2btW.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1966",
+   "released": "1966-05-27T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/chVgCErGuL1oUNFg6Gs7iQZGGZF.jpg",
+   "description": "A man and a woman meet by accident on a Sunday evening at their childrens' boarding school. Slowly, they reveal themselves to each other, finding that they have something deeply in common.",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt0059527",
+   "type": "movie",
+   "name": "The Shop on Main Street",
+   "poster": "https://image.tmdb.org/t/p/w500/pOjsOzPzYrCFsMsatKxAwYzIeCg.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1965",
+   "released": "1965-06-24T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/dpa5PiYGIvkjeMTcBG9VD4bQOjg.jpg",
+   "description": "In a small town in Nazi-occupied Slovakia during World War II, decent but timid carpenter Tono is named \"Aryan comptroller\" of a button store owned by an old Jewish widow, Rozalie. Since the post comes with a salary and standing in the town's corrupt hierarchy, Tono wrestles with greed and guilt as he and Rozalie gradually befriend each other. When the authorities order all Jews in town to be rounded up, Tono faces a moral dilemma unlike any he's known before.",
+   "genres": [
+    "Drama",
+    "War"
+   ]
+  },
+  {
+   "id": "tt0057171",
+   "type": "movie",
+   "name": "Yesterday, Today and Tomorrow",
+   "poster": "https://image.tmdb.org/t/p/w500/uRJuHGtdNES7OgCoBpTXkOTO9IL.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1963",
+   "released": "1963-12-21T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/i7awVEzUulqDX35EDKtXijRCpzM.jpg",
+   "description": "Three tales of very different women using their sexuality as a means to getting what they want.",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt0056801",
+   "type": "movie",
+   "name": "8½",
+   "poster": "https://image.tmdb.org/t/p/w500/23VIf7zNxAgaXwIlvzd3IvOd9sY.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1963",
+   "released": "1963-02-14T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/y2FNZLHynsevBnVTocGW6c3pQpr.jpg",
+   "description": "Guido Anselmi, a film director, finds himself creatively barren at the peak of his career. Urged by his doctors to rest, Anselmi heads for a luxurious resort, but a sorry group gathers—his producer, staff, actors, wife, mistress, and relatives—each one begging him to get on with the show. In retreat from their dependency, he fantasizes about past women and dreams of his childhood.",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0055910",
+   "type": "movie",
+   "name": "Sundays and Cybele",
+   "poster": "https://image.tmdb.org/t/p/w500/9L5DtYYlO3yrg2qtTCxROLnLl2V.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "released": "1962-11-12T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/dMQcHcEMDLuCjtrIY1nfuktoLW8.jpg",
+   "description": "The tragic story of a young orphan girl who is befriended by an innocent but emotionally disabled veteran of the French Indochina War.",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0055499",
+   "type": "movie",
+   "name": "Through a Glass Darkly",
+   "poster": "https://image.tmdb.org/t/p/w500/rYD30Fm4vAcBqk1kTsxHw1s8P29.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1961",
+   "released": "1961-10-16T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/xUvE2qim7mBzdUomoYDP9YC8gsZ.jpg",
+   "description": "Karin hopes to recover from her recent stay at a mental hospital by spending the summer at her family's cottage on a tiny island. Her husband, Martin, cares for her but is frustrated by her physical withdrawal. Her younger brother, Minus, is confused by Karin's vulnerability and his own budding sexuality. Their father, David, cannot overcome his haughty remoteness. Beset by visions, Karin descends further into madness.",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0053976",
+   "type": "movie",
+   "name": "The Virgin Spring",
+   "poster": "https://image.tmdb.org/t/p/w500/z70YM3Y4pNYZATMhFMKonngaeMC.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1960",
+   "released": "1960-02-08T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/pcBIabUibUmpOBggWckkjohXtiP.jpg",
+   "description": "Devout Christians Töre and Märeta send their only daughter, the virginal Karin, and their foster daughter, the unrepentant Ingeri, to deliver candles to a distant church. On their way through the woods, the girls encounter a group of savage goat herders who brutally rape and murder Karin as Ingeri remains hidden. When the killers unwittingly seek refuge in the farmhouse of Töre and Märeta, Töre plots a fitting revenge.",
+   "genres": [
+    "Drama",
+    "History"
+   ]
+  },
+  {
+   "id": "tt0053146",
+   "type": "movie",
+   "name": "Black Orpheus",
+   "poster": "https://image.tmdb.org/t/p/w500/fJWzdNRnfjcJuaZiKqaSURFV6Lg.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1959",
+   "released": "1959-06-12T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/mXHZJu6wmmNIhbidSMp24PQ3WNw.jpg",
+   "description": "Young lovers Orfeu and Eurydice run through the favelas of Rio during Carnaval, on the lam from a hitman dressed like Death and Orfeu's vengeful fiancée Mira and passing between moments of fantasy and stark reality. This impressionistic retelling of the Greek legend of Orpheus and Eurydice introduced bossa nova to the world with its soundtrack by young Brazilian composers Luiz Bonfá and Antonio Carlos Jobim.",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt0050706",
+   "type": "movie",
+   "name": "Mon Oncle",
+   "poster": "https://image.tmdb.org/t/p/w500/wH6RyPiXFy8INLbViVkchLVOmBc.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1958",
+   "released": "1958-05-10T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/3yYNJeR6JynSE3Y1AfVIJQ6g3UX.jpg",
+   "description": "Genial, bumbling Monsieur Hulot loves his top-floor apartment in a grimy corner of the city, and cannot fathom why his sister's family has moved to the suburbs. Their house is an ultra-modern nightmare, which Hulot only visits for the sake of stealing away his rambunctious young nephew. Hulot's sister, however, wants to win him over to her new way of life, and conspires to set him up with a wife and job.",
+   "genres": [
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0050783",
+   "type": "movie",
+   "name": "Nights of Cabiria",
+   "poster": "https://image.tmdb.org/t/p/w500/xF4oCG3PLNbcrtPZbqB3BtkIbKg.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1957",
+   "released": "1957-10-03T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/3nxq6mvyJItjmWYbalmR4V5QxDq.jpg",
+   "description": "Rome, 1957. A woman, Cabiria, is robbed and left to drown by her boyfriend, Giorgio. Rescued, she resumes her life and tries her best to find happiness in a cynical world. Even when she thinks her struggles are over and she has found happiness and contentment, things may not be what they seem.",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0047528",
+   "type": "movie",
+   "name": "La Strada",
+   "poster": "https://image.tmdb.org/t/p/w500/rwjbT0zlsUDMztaCcWjlWuxaEL1.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1954",
+   "released": "1954-09-23T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/p6qM3hlviWYIgpPq4zNwrttn6Io.jpg",
+   "description": "When Gelsomina, a naïve young woman, is purchased from her impoverished mother by brutish circus strongman Zampanò to be his wife and partner, she loyally endures her husband's coldness and abuse as they travel the Italian countryside performing together. Soon Zampanò must deal with his jealousy and conflicted feelings about Gelsomina when she finds a kindred spirit in Il Matto, the carefree circus fool, and contemplates leaving Zampanò.",
+   "genres": [
+    "Drama"
+   ]
+  }
+ ]
+}

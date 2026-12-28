@@ -1,0 +1,482 @@
+{
+ "metas": [
+  {
+   "id": "tt27613895",
+   "type": "movie",
+   "name": "GOAT",
+   "poster": "https://image.tmdb.org/t/p/w500/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "released": "2026-02-11T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/vcM0CWnMGdOo6ty1iyt7zE1jtd6.jpg",
+   "description": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt14205554",
+   "type": "movie",
+   "name": "KPop Demon Hunters",
+   "poster": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "released": "2025-06-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
+   "description": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats.",
+   "genres": [
+    "Fantasy",
+    "Music",
+    "Comedy",
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt9362722",
+   "type": "movie",
+   "name": "Spider-Man: Across the Spider-Verse",
+   "poster": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "released": "2023-05-31T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+   "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt9848626",
+   "type": "movie",
+   "name": "Hotel Transylvania: Transformania",
+   "poster": "https://image.tmdb.org/t/p/w500/teCy1egGQa0y8ULJvlrDHQKnxBL.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "released": "2022-01-31T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/7QabKu8tizoqy8qCZJXljdSpP4A.jpg",
+   "description": "When Van Helsing's mysterious invention, the \"Monsterfication Ray,\" goes haywire, Drac and his monster pals are all transformed into humans, and Johnny becomes a monster. In their new mismatched bodies, Drac and Johnny must team up and race across the globe to find a cure before it's too late, and before they drive each other crazy.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt6338498",
+   "type": "movie",
+   "name": "Vivo",
+   "poster": "https://image.tmdb.org/t/p/w500/eRLlrhbdYE7XN6VtcZKy6o2BsOw.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "released": "2021-07-30T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/n6VIVhInF8OvEwxW38ko8P7zcRV.jpg",
+   "description": "A music-loving kinkajou named Vivo embarks on the journey of a lifetime to fulfill his destiny and deliver a love song for an old friend.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy",
+    "Music"
+   ]
+  },
+  {
+   "id": "tt7979580",
+   "type": "movie",
+   "name": "The Mitchells vs. the Machines",
+   "poster": "https://image.tmdb.org/t/p/w500/mI2Di7HmskQQ34kz0iau6J1vr70.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "released": "2021-04-22T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/vsZLf5uog08pAnfsMuDWrsLWUUF.jpg",
+   "description": "A quirky, dysfunctional family's road trip is upended when they find themselves in the middle of the robot apocalypse and suddenly become humanity's unlikeliest last hope.",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt5562070",
+   "type": "movie",
+   "name": "Wish Dragon",
+   "poster": "https://image.tmdb.org/t/p/w500/lnPf6hzANL6pVQTxUlsNYSuhT5l.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "released": "2021-01-15T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/4kIRrW1AlHP5Idne8CPHeQt8nR5.jpg",
+   "description": "Determined teen Din is longing to reconnect with his childhood best friend when he meets a wish-granting dragon who shows him the magic of possibilities.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt6095472",
+   "type": "movie",
+   "name": "The Angry Birds Movie 2",
+   "poster": "https://image.tmdb.org/t/p/w500/ebe8hJRCwdflNQbUjRrfmqtUiNi.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "released": "2019-08-02T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/tTVjF5q63fli9ecSg5L9ljHibKJ.jpg",
+   "description": "Red, Chuck, Bomb and the rest of their feathered friends are surprised when a green pig suggests that they put aside their differences and unite to fight a common threat. Aggressive birds from an island covered in ice are planning to use an elaborate weapon to destroy the fowl and swine.",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Family",
+    "Action"
+   ]
+  },
+  {
+   "id": "tt4633694",
+   "type": "movie",
+   "name": "Spider-Man: Into the Spider-Verse",
+   "poster": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "released": "2018-12-06T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+   "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension.",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt5220122",
+   "type": "movie",
+   "name": "Hotel Transylvania 3: Summer Vacation",
+   "poster": "https://image.tmdb.org/t/p/w500/lzE5BwGQea1nek7TPXUuC5AZ6rq.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "released": "2018-06-28T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/gvUYIHWzq7r3KuzAaKvly2h0SjM.jpg",
+   "description": "Dracula, Mavis, Johnny and the rest of the Drac Pack take a vacation on a luxury Monster Cruise Ship, where Dracula falls in love with the ship’s captain, Ericka, who’s secretly a descendant of Abraham Van Helsing, the notorious monster slayer.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt5117670",
+   "type": "movie",
+   "name": "Peter Rabbit",
+   "poster": "https://image.tmdb.org/t/p/w500/lugOvdaNpbVGQK9TyMRDiUbLtY6.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "released": "2018-02-07T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/1wj8H9gdtkb98Tl3zu0hrHfW0qw.jpg",
+   "description": "Peter Rabbit's feud with Mr. McGregor escalates to greater heights than ever before as they rival for the affections of the warm-hearted animal lover who lives next door.",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt4587656",
+   "type": "movie",
+   "name": "The Star",
+   "poster": "https://image.tmdb.org/t/p/w500/tEbDvivUfsCupngKIfMJJ725eAD.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "released": "2017-11-15T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/gpVg9EA5tieNCxmPtx9KTbUKXrU.jpg",
+   "description": "A small but brave donkey and his animal friends become the unsung heroes of the greatest story ever told: the first Christmas.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt4877122",
+   "type": "movie",
+   "name": "The Emoji Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/60bTx5z9zL1AqCjZ0gmWoRMJ6Bb.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "released": "2017-07-23T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/kTrgxhRSj2sun89bDbnGCPBiey6.jpg",
+   "description": "Gene, a multi-expressional emoji, sets out on a journey to become a normal emoji.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt2398241",
+   "type": "movie",
+   "name": "Smurfs: The Lost Village",
+   "poster": "https://image.tmdb.org/t/p/w500/swt9crREg1UcKgg3wGWfoFNlXOz.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "released": "2017-03-23T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/sN1sIv6YZTpdBr7D9mQBxGzRnLL.jpg",
+   "description": "In this fully animated, all-new take on the Smurfs, a mysterious map sets Smurfette and her friends Brainy, Clumsy and Hefty on an exciting race through the Forbidden Forest leading to the discovery of the biggest secret in Smurf history.",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Animation",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt5513260",
+   "type": "movie",
+   "name": "Surf's Up 2: WaveMania",
+   "poster": "https://image.tmdb.org/t/p/w500/wdSX8enQ5uEvNLQ3yXTnAVGtrCy.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "released": "2017-01-26T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/3ozfGOxzwsVS5C5QiJN3qOD8CZE.jpg",
+   "description": "Cody, Chicken Joe and Lani are back in their most epic adventure yet! The most radical surfing dream team, The Hang Five puts Cody and his friends to the test and teaches them the meaning of teamwork as they journey to the most legendary surfing spot on the planet.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt4938374",
+   "type": "movie",
+   "name": "Open Season: Scared Silly",
+   "poster": "https://image.tmdb.org/t/p/w500/tFD3HdVIXVbvVixIGhNmJBaqyAI.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "released": "2015-12-18T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/lvxznRSXxzmGGh4kicfmYvZhedK.jpg",
+   "description": "The humans and animals believe a werewolf is on the loose, and former hunter Shaw uses the opportunity to re-open the season. Boog, Elliot, and Mr. Weenie have to face their fears and find the werewolf to get the season closed permanently.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Adventure",
+    "TV Movie"
+   ]
+  },
+  {
+   "id": "tt2510894",
+   "type": "movie",
+   "name": "Hotel Transylvania 2",
+   "poster": "https://image.tmdb.org/t/p/w500/3nFnrivNgipSKZ8LZJJbRSlAcTR.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "released": "2015-09-21T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/mfnkxXWuh2Br097Qteq8ieqKfev.jpg",
+   "description": "When the old-old-old-fashioned vampire Vlad arrives at the hotel for an impromptu family get-together, Hotel Transylvania is in for a collision of supernatural old-school and modern day cool.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt1985966",
+   "type": "movie",
+   "name": "Cloudy with a Chance of Meatballs 2",
+   "poster": "https://image.tmdb.org/t/p/w500/ss5NcK2NWFg2YcKKYXLrk8q1myS.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "released": "2013-09-26T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/vWriOBVlgW0XWdgbOiijhyLW7B8.jpg",
+   "description": "After the disastrous food storm in the first film, Flint and his friends are forced to leave the town. Flint accepts the invitation from his idol Chester V to join The Live Corp Company, which has been tasked to clean the island, and where the best inventors in the world create technologies for the betterment of mankind. When Flint discovers that his machine still operates and now creates mutant food beasts like living pickles, hungry tacodiles, shrimpanzees and apple pie-thons, he and his friends must return to save the world.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt2017020",
+   "type": "movie",
+   "name": "The Smurfs 2",
+   "poster": "https://image.tmdb.org/t/p/w500/tmjvgbEH4BKYFfHmWXjXrHgi8wT.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "released": "2013-07-30T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/5SvgGTeY0VLM8cJF59TJu7YU5uU.jpg",
+   "description": "Evil wizard Gargamel creates a couple of mischievous Smurf-like creatures called the Naughties, hoping they will let him harness the magical Smurf-essence. However, he soon discovers that he needs the help of Smurfette, who knows the secret to turning the Naughties into real Smurfs. When Gargamel and his Naughties kidnap Smurfette from Smurf Village and bring her to Paris, it's up to Papa, Clumsy, Grouchy and Vanity to reunite with their human friends, Patrick and Grace Winslow, and rescue her!",
+   "genres": [
+    "Fantasy",
+    "Family",
+    "Comedy",
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt0837562",
+   "type": "movie",
+   "name": "Hotel Transylvania",
+   "poster": "https://image.tmdb.org/t/p/w500/eJGvzGrsfe2sqTUPv5IwLWXjVuR.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "released": "2012-09-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/5rARlA8beRAVXPYzSaF2NoS8Ry5.jpg",
+   "description": "Welcome to Hotel Transylvania, Dracula's lavish five-stake resort, where monsters and their families can live it up and no humans are allowed. One special weekend, Dracula has invited all his best friends to celebrate his beloved daughter Mavis's 118th birthday. For Dracula catering to all of these legendary monsters is no problem but the party really starts when one ordinary guy stumbles into the hotel and changes everything!",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt1430626",
+   "type": "movie",
+   "name": "The Pirates! In an Adventure with Scientists!",
+   "poster": "https://image.tmdb.org/t/p/w500/bkLeXPDP6sramrTiF5W7TzUl4t0.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "released": "2012-03-12T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/9UZnCIeUVHzZQLDXN7lht2T4ndB.jpg",
+   "description": "The enthusiastic Pirate Captain, along with his rag-tag crew, sets out to beat his bitter rivals. The chaotic adventure takes them from exotic shores to Victorian London, and from a haplessly smitten scientist to a diabolical queen.",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt1430607",
+   "type": "movie",
+   "name": "Arthur Christmas",
+   "poster": "https://image.tmdb.org/t/p/w500/brELZkSbkLrcCXJ0xt5hQUMXhut.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "released": "2011-11-10T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/hwtYE4Gs0IsBnrJ0nTZItOXlz19.jpg",
+   "description": "For hundreds of years, the Claus family has delegated the title \"Santa\" to a chosen few of its members, which can be passed down upon retirement. Each Christmas, Santa and his vast army of highly trained elves produce gifts and distribute them around the world in a one-night high-tech operation. However, when one of 600 million children to receive a gift from Santa on Christmas Eve is missed, it is deemed ‘acceptable’ to all but one—Arthur Claus, the current Santa’s misfit son deemed ineligible for the title, who executes an unauthorised rookie mission to get the last present halfway around the globe before dawn on Christmas morning.",
+   "genres": [
+    "Drama",
+    "Animation",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0472181",
+   "type": "movie",
+   "name": "The Smurfs",
+   "poster": "https://image.tmdb.org/t/p/w500/vRhnslP2gW0QDym7BsMeSuioUfK.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "released": "2011-07-29T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/d15ZaAiGMHp9LmBzXQfo2Qva5ZU.jpg",
+   "description": "When the evil wizard Gargamel chases the tiny blue Smurfs out of their village, they tumble from their magical world and into ours -- in fact, smack dab in the middle of Central Park. Just three apples high and stuck in the Big Apple, the Smurfs must find a way to get back to their village before Gargamel tracks them down.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt1646926",
+   "type": "movie",
+   "name": "Open Season 3",
+   "poster": "https://image.tmdb.org/t/p/w500/qEr9fkGLQUWcAnVfDV46L79bdFs.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "released": "2010-10-21T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/jDO0O3mowmz5tl7S2MGGxJGn71R.jpg",
+   "description": "Boog, Elliot, and their forest friends return with an all-new adventure, this time in a Big Top Circus! The comedy begins when Boog's pals choose their family obligations over the annual guy's trip, and a disappointed Boog decides to take a trip of his own, which leads him right into the middle of a circus ring...literally. When he switches places with a devious look-a-like circus grizzly and falls for an alluring Russian troupe member, he'll come to realize that maybe you don't have to choose between family and friendship after all.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family",
+    "Comedy",
+    "TV Movie"
+   ]
+  },
+  {
+   "id": "tt0844471",
+   "type": "movie",
+   "name": "Cloudy with a Chance of Meatballs",
+   "poster": "https://image.tmdb.org/t/p/w500/qhOhIKf7QEyQ5dMrRUqs5eTX1Oq.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "released": "2009-09-17T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/doNIj6jX27hhfcbD6GEb22ydLSF.jpg",
+   "description": "Inventor Flint Lockwood creates a machine that makes clouds rain food, enabling the down-and-out citizens of Chewandswallow to feed themselves. But when the falling food reaches gargantuan proportions, Flint must scramble to avert disaster. Can he regain control of the machine and put an end to the wild weather before the town is destroyed?",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt1107365",
+   "type": "movie",
+   "name": "Open Season 2",
+   "poster": "https://image.tmdb.org/t/p/w500/lM4bahouPblYcfngZtnNSkaWxCU.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "released": "2008-09-24T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/dnZdaGpQ36DlPkyr2bvaxPvc2OA.jpg",
+   "description": "After falling head over hooves in love with Giselle, Elliot's road to the altar takes a slight detour when Mr. Weenie is kidnapped by a group of pampered pets determined to return him to his owners.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "TV Movie"
+   ]
+  },
+  {
+   "id": "tt0423294",
+   "type": "movie",
+   "name": "Surf's Up",
+   "poster": "https://image.tmdb.org/t/p/w500/tTDsCVlDA8QR4Dc6t6nERfwl5z.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "released": "2007-06-08T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/Y50RfoNVKIj9dSJavE8uBdN377.jpg",
+   "description": "With a documentary crew in tow, Cody Maverick—a young surfer from Antarctica—travels to the pacific for his first professional competition. Determined to earn respect and live up to his idol, Big Z, Cody pushes himself to the limit. But all that changes when an encounter with a laid-back local forces him to rethink his values.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0400717",
+   "type": "movie",
+   "name": "Open Season",
+   "poster": "https://image.tmdb.org/t/p/w500/w5Lctmkc1yah215Luxmci4djaiW.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "released": "2006-09-27T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/wttDKH1WRXGpebDVzrqnVSdh15u.jpg",
+   "description": "Boog, a domesticated 900lb. Grizzly bear finds himself stranded in the woods 3 days before Open Season. Forced to rely on Elliot, a fast-talking mule deer, the two form an unlikely friendship and must quickly rally other forest animals if they are to form a rag-tag army against the hunters.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure",
+    "Comedy"
+   ]
+  }
+ ]
+}

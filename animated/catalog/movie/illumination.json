@@ -1,0 +1,297 @@
+{
+ "metas": [
+  {
+   "id": "tt32890033",
+   "type": "movie",
+   "name": "Minions & Monsters",
+   "poster": "https://image.tmdb.org/t/p/w500/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "released": "2026-06-24T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
+   "description": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt28650488",
+   "type": "movie",
+   "name": "The Super Mario Galaxy Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "released": "2026-04-01T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
+   "description": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade.",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Fantasy",
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt7510222",
+   "type": "movie",
+   "name": "Despicable Me 4",
+   "poster": "https://image.tmdb.org/t/p/w500/wWba3TaojhK7NdycRhoQpsG0FaH.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "released": "2024-06-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
+   "description": "Gru and Lucy and their girls—Margo, Edith and Agnes—welcome a new member to the Gru family, Gru Jr., who is intent on tormenting his dad. Gru also faces a new nemesis in Maxime Le Mal and his femme fatale girlfriend Valentina, forcing the family to go on the run.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Action",
+    "Science Fiction",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt6495056",
+   "type": "movie",
+   "name": "Migration",
+   "poster": "https://image.tmdb.org/t/p/w500/ldfCF9RhR40mppkzmftxapaHeTo.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "released": "2023-12-06T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/d1ECsrOqB17DamTMPtiUTd6HdXd.jpg",
+   "description": "After a migrating duck family alights on their pond with thrilling tales of far-flung places, the Mallard family embarks on a family road trip, from New England, to New York City, to tropical Jamaica.",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt6718170",
+   "type": "movie",
+   "name": "The Super Mario Bros. Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "released": "2023-04-05T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/9n2tJBplPbgR2ca05hS5CKXwP2c.jpg",
+   "description": "While working underground to fix a water main, Brooklyn plumbers—and brothers—Mario and Luigi are transported down a mysterious pipe and wander into a magical new world. But when the brothers are separated, Mario embarks on an epic quest to find Luigi.",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Fantasy",
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt5113044",
+   "type": "movie",
+   "name": "Minions: The Rise of Gru",
+   "poster": "https://image.tmdb.org/t/p/w500/4dBDk1LPdvdhcZdjQBmdXwiVKUA.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "released": "2022-06-29T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/wZS4xSfPtk1NPQnx9zsT5R2WhCu.jpg",
+   "description": "A fanboy of a supervillain supergroup known as the Vicious 6, Gru hatches a plan to become evil enough to join them, with the backup of his followers, the Minions.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Crime",
+    "Science Fiction",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt6467266",
+   "type": "movie",
+   "name": "Sing 2",
+   "poster": "https://image.tmdb.org/t/p/w500/aWeKITRFbbwY8txG5uCj4rMCfSP.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "released": "2021-12-01T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/ztiFxuG0gC6wQ8y7JZFYbCQyN4Y.jpg",
+   "description": "Buster and his new cast now have their sights set on debuting a new show at the Crystal Tower Theater in glamorous Redshore City. But with no connections, he and his singers must sneak into the Crystal Entertainment offices, run by the ruthless wolf mogul Jimmy Crystal, where the gang pitches the ridiculous idea of casting the lion rock legend Clay Calloway in their show. Buster must embark on a quest to find the now-isolated Clay and persuade him to return to the stage.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Music"
+   ]
+  },
+  {
+   "id": "tt5113040",
+   "type": "movie",
+   "name": "The Secret Life of Pets 2",
+   "poster": "https://image.tmdb.org/t/p/w500/s9xg4V5EDKiphgIksVJ9gewBM11.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "released": "2019-05-24T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/zDIievPXqjfjLogXFqnnopU0OkK.jpg",
+   "description": "Max the terrier must cope with some major life changes when his owner gets married and has a baby. When the family takes a trip to the countryside, nervous Max has numerous run-ins with canine-intolerant cows, hostile foxes and a scary turkey. Luckily for Max, he soon catches a break when he meets Rooster, a gruff farm dog who tries to cure the lovable pooch of his neuroses.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt2709692",
+   "type": "movie",
+   "name": "The Grinch",
+   "poster": "https://image.tmdb.org/t/p/w500/Al7DMUp8bqUN4JwXVNxfJYyv5cH.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "released": "2018-11-08T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
+   "description": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt3469046",
+   "type": "movie",
+   "name": "Despicable Me 3",
+   "poster": "https://image.tmdb.org/t/p/w500/e72KCMHNkbZ6USRJmABeqwmaJ5n.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "released": "2017-06-15T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/ftRkFtAGuHngHnLiOxktq0aCVMF.jpg",
+   "description": "Gru and his wife Lucy must stop former '80s child star Balthazar Bratt from achieving world domination.",
+   "genres": [
+    "Action",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt3470600",
+   "type": "movie",
+   "name": "Sing",
+   "poster": "https://image.tmdb.org/t/p/w500/rwopfpHqPCYBSgBuZwkaXXqHp14.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "released": "2016-11-23T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/z9ft5HYHzWcasR6SGcgeluxTznB.jpg",
+   "description": "A koala named Buster recruits his best friend to help him drum up business for his theater by hosting a singing competition.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Music"
+   ]
+  },
+  {
+   "id": "tt2709768",
+   "type": "movie",
+   "name": "The Secret Life of Pets",
+   "poster": "https://image.tmdb.org/t/p/w500/g3Hms6AE174doeGR1gz5zX5sVsv.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "released": "2016-06-18T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/c1Ywtvlqls6tPBZ3BqbPtBwHyng.jpg",
+   "description": "The quiet life of a terrier named Max is upended when his owner takes in Duke, a stray whom Max instantly dislikes.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt2293640",
+   "type": "movie",
+   "name": "Minions",
+   "poster": "https://image.tmdb.org/t/p/w500/dr02BdCNAUPVU07aOodwPYv6HCf.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "released": "2015-06-17T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/wKrxeY6lbu7KFBsWVcMH6M8avwr.jpg",
+   "description": "Minions Stuart, Kevin and Bob are recruited by Scarlet Overkill, a super-villain who, alongside her inventor husband Herb, hatches a plot to take over the world.",
+   "genres": [
+    "Family",
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt1690953",
+   "type": "movie",
+   "name": "Despicable Me 2",
+   "poster": "https://image.tmdb.org/t/p/w500/5Fh4NdoEnCjCK9wLjdJ9DJNFl2b.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "released": "2013-06-26T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/uD267eSiACfWLxp47t3gYymOQRj.jpg",
+   "description": "Gru is recruited by the Anti-Villain League to help deal with a powerful new super criminal.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt1482459",
+   "type": "movie",
+   "name": "The Lorax",
+   "poster": "https://image.tmdb.org/t/p/w500/tePFnZFw5JvjwjQjaKkqDPNMLPU.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "released": "2012-03-01T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/71FjlP0qZPc1iymcHf8u5vXfH50.jpg",
+   "description": "A 12-year-old boy searches for the one thing that will enable him to win the affection of the girl of his dreams. To find it he must discover the story of the Lorax, the grumpy yet charming creature who fights to protect his world.",
+   "genres": [
+    "Animation",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt1411704",
+   "type": "movie",
+   "name": "Hop",
+   "poster": "https://image.tmdb.org/t/p/w500/2FrDmwXWjRE1zpNP288YncRt5RF.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "released": "2011-03-30T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/h217Zex0muVgQDfXoeQ7cQXwHzS.jpg",
+   "description": "E.B., the Easter Bunny's teenage son, heads to Hollywood, determined to become a drummer in a rock 'n' roll band. In L.A., he's taken in by Fred after the out-of-work slacker hits E.B. with his car.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt1323594",
+   "type": "movie",
+   "name": "Despicable Me",
+   "poster": "https://image.tmdb.org/t/p/w500/b1BT309QWjtFUlJPLmXmrcHOWEL.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "released": "2010-07-08T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/2XSeKDmIa2KxaiJy4J9e8FrIZhk.jpg",
+   "description": "Determined to prove he's the world's greatest supervillain, Gru hatches an audacious plan to steal the Moon. To pull it off, he adopts three orphaned girls—Margo, Edith, and Agnes—intending to use them as pawns in his scheme. But the unexpected bond they form forces him to question the criminal life he's always known.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Crime",
+    "Science Fiction",
+    "Family"
+   ]
+  }
+ ]
+}

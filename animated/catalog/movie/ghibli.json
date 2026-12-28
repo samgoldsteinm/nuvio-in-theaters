@@ -1,0 +1,413 @@
+{
+ "metas": [
+  {
+   "id": "tt6587046",
+   "type": "movie",
+   "name": "The Boy and the Heron",
+   "poster": "https://image.tmdb.org/t/p/w500/4GKye5dR4uJyYbcyTveSue1gATD.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "released": "2023-07-14T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/75nSb1fbWooipwcSU5bUttiOriI.jpg",
+   "description": "While the Second World War rages, the teenage Mahito, haunted by his mother's tragic death, is relocated from Tokyo to the serene rural home of his new stepmother Natsuko, a woman who bears a striking resemblance to the boy's mother.  As he tries to adjust, this strange new world grows even stranger following the appearance of a persistent gray heron, who perplexes and bedevils Mahito, dubbing him the \"long-awaited one.\"",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt12441478",
+   "type": "movie",
+   "name": "Earwig and the Witch",
+   "poster": "https://image.tmdb.org/t/p/w500/9oK820JieICOcfUhI6mkpFrcA9m.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "released": "2021-02-03T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/qMxpGzmmnY1jLd4p7EhhoW43wWF.jpg",
+   "description": "A headstrong orphan discovers a world of spells and potions while living with a selfish witch.",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Family",
+    "Music",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt3666024",
+   "type": "movie",
+   "name": "The Red Turtle",
+   "poster": "https://image.tmdb.org/t/p/w500/wOBU3SLjQ9358Km9YWYasPZyebp.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "released": "2016-03-27T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/dotEMpAXmAp6lAYulMVK4lqKFiX.jpg",
+   "description": "The dialogue-less film follows the major life stages of a castaway on a deserted tropical island populated by turtles, crabs and birds.",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Fantasy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt3398268",
+   "type": "movie",
+   "name": "When Marnie Was There",
+   "poster": "https://image.tmdb.org/t/p/w500/vug1dvDI1tSa60Z8qjCuUE7ntkO.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "released": "2014-07-19T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/rVDOeOccg0K9tXuw6b9uOG6q4mf.jpg",
+   "description": "Upon being sent to live with relatives in the countryside due to an illness, an emotionally distant adolescent girl becomes obsessed with an abandoned mansion and infatuated with a girl who lives there - a girl who may or may not be real.",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt2576852",
+   "type": "movie",
+   "name": "The Tale of The Princess Kaguya",
+   "poster": "https://image.tmdb.org/t/p/w500/cQidJuA546OSSXKWXoiCeINDxuj.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "released": "2013-11-23T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/lMaWlYThCSnsmW3usxWTpSuyZp1.jpg",
+   "description": "Found inside a shining stalk of bamboo by an old bamboo cutter and his wife, a tiny girl grows rapidly into an exquisite young lady. The mysterious young princess enthrals all who encounter her. But, ultimately, she must confront her fate.",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt2013293",
+   "type": "movie",
+   "name": "The Wind Rises",
+   "poster": "https://image.tmdb.org/t/p/w500/jfwSexzlIzaOgxP9A8bTA6t8YYb.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "released": "2013-07-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/938lqhAQaO3hmLg44VbUR7OqlMs.jpg",
+   "description": "A lifelong love of flight inspires Japanese aviation engineer Jiro Horikoshi, whose storied career includes the creation of the A-6M World War II fighter plane.",
+   "genres": [
+    "Animation",
+    "Drama",
+    "History",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt1798188",
+   "type": "movie",
+   "name": "From Up on Poppy Hill",
+   "poster": "https://image.tmdb.org/t/p/w500/rRLYX4RZIyloHSJwvZKAhphAjiB.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "released": "2011-07-16T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/mazqYfDUreT2KE6ZsaWT59JARHZ.jpg",
+   "description": "Yokohama, 1963. Japan is picking itself up from the devastation of World War II and preparing to host the 1964 Olympics—and the mood is one of both optimism and conflict as the young generation struggles to throw off the shackles of a troubled past. Against this backdrop of hope and change, a friendship begins to blossom between high school students Umi and Shun—but a buried secret from their past emerges to cast a shadow on the future and pull them apart.",
+   "genres": [
+    "Animation",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt1568921",
+   "type": "movie",
+   "name": "Arrietty",
+   "poster": "https://image.tmdb.org/t/p/w500/3lSRaSjDp2nkXMQkzzjpRi3035O.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "released": "2010-07-16T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/7Z7WVzJsSReG8B0CaPk0bvWD7tK.jpg",
+   "description": "14-year-old Arrietty and the rest of the Clock family live in peaceful anonymity as they make their own home from items \"borrowed\" from the house's human inhabitants. However, life changes for the Clocks when a human boy discovers Arrietty.",
+   "genres": [
+    "Fantasy",
+    "Animation",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0876563",
+   "type": "movie",
+   "name": "Ponyo",
+   "poster": "https://image.tmdb.org/t/p/w500/yp8vEZflGynlEylxEesbYasc06i.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "released": "2008-07-19T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/1QmEcK0w2Ub4Hm094fHbZT8vA7o.jpg",
+   "description": "When Sosuke, a young boy who lives on a clifftop overlooking the sea, rescues a stranded goldfish named Ponyo, he discovers more than he bargained for. Ponyo is a curious, energetic young creature who yearns to be human, but even as she causes chaos around the house, her father, a powerful sorcerer, schemes to return Ponyo to the sea.",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0495596",
+   "type": "movie",
+   "name": "Tales from Earthsea",
+   "poster": "https://image.tmdb.org/t/p/w500/y0VnJt4eRPMjA1hpJ8f1EFoVaSf.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "released": "2006-07-29T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/x5ufEAM7bS7DVXaovApamQh5BNE.jpg",
+   "description": "As crops dwindle and dragons reappear, mankind stands on the verge of total chaos. Lord Archmage Sparrowhawk, a powerful wizard, and Arren, a troubled young prince, search for the force behind this mysterious imbalance that threatens to destroy the land of Earthsea.",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt0347149",
+   "type": "movie",
+   "name": "Howl's Moving Castle",
+   "poster": "https://image.tmdb.org/t/p/w500/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "released": "2004-09-09T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/nv5wwZou159v5OC61i4ElR7OqyY.jpg",
+   "description": "Sophie, a young milliner, is turned into an elderly woman by a witch who enters her shop and curses her. She encounters a wizard named Howl and gets caught up in his resistance to fighting for the king.",
+   "genres": [
+    "Fantasy",
+    "Animation",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt0347618",
+   "type": "movie",
+   "name": "The Cat Returns",
+   "poster": "https://image.tmdb.org/t/p/w500/pqyY7IEWkCWNZ7EuRStQaJITEta.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "released": "2002-07-19T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/uIF0sIkLTc7BHB0WZ6Cl0dDwd5z.jpg",
+   "description": "Young Haru rescues a cat from being run over, but soon learns it's no ordinary feline; it happens to be the Prince of the Cats.",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Animation",
+    "Drama",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0245429",
+   "type": "movie",
+   "name": "Spirited Away",
+   "poster": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "released": "2001-07-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+   "description": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt0206013",
+   "type": "movie",
+   "name": "My Neighbors the Yamadas",
+   "poster": "https://image.tmdb.org/t/p/w500/nj0ijnOozQtu52r0ncut769G1FX.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "released": "1999-07-17T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/9pIRnrvWOCG62HmDWELopE1Ip3k.jpg",
+   "description": "The Yamadas are a typical middle class Japanese family in urban Tokyo and this film shows us a variety of episodes of their lives. With tales that range from the humorous to the heartbreaking, we see this family cope with life's little conflicts, problems, and joys in their own way.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0119698",
+   "type": "movie",
+   "name": "Princess Mononoke",
+   "poster": "https://image.tmdb.org/t/p/w500/cMYCDADoLKLbB83g4WnJegaZimC.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "released": "1997-07-12T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/gl0jzn4BupSbL2qMVeqrjKkF9Js.jpg",
+   "description": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure. Along the way, he encounters San, a young human woman fighting to protect the forest, and Lady Eboshi, who is trying to destroy it. Ashitaka must find a way to bring balance to this conflict.",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt0113824",
+   "type": "movie",
+   "name": "Whisper of the Heart",
+   "poster": "https://image.tmdb.org/t/p/w500/5FROLD8zpWFs9ja7aYho1uOMJHg.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "released": "1995-07-15T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/rphor0XQcYO4CQoQ6auaQm3UPap.jpg",
+   "description": "Shizuku lives a simple life, dominated by her love for stories and writing. One day she notices that all the library books she has have been previously checked out by the same person: \"Seiji Amasawa.\"",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0110008",
+   "type": "movie",
+   "name": "Pom Poko",
+   "poster": "https://image.tmdb.org/t/p/w500/gyoJmFf24MOUc4TTu97sd0cHIQF.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "released": "1994-07-16T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/2uv0VEoyWxb3KgsiF5FInWP18wQ.jpg",
+   "description": "The Raccoons of the Tama Hills are being forced from their homes by the rapid development of houses and shopping malls. As it becomes harder to find food and shelter, they decide to band together and fight back. The Raccoons practice and perfect the ancient art of transformation until they are even able to appear as humans in hilarious circumstances.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0108432",
+   "type": "movie",
+   "name": "Ocean Waves",
+   "poster": "https://image.tmdb.org/t/p/w500/fSR1LLMIJZ6WcQEkM82yKy4F9vQ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "released": "1993-10-09T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/6ryHAHtpcNTExUVekeaNe0xmDbb.jpg",
+   "description": "At Kichijōji Station, Tokyo, Taku Morisaki glimpses a familiar woman on the platform opposite boarding a train. Later, her photo falls from a shelf as he exits his apartment before flying to Kōchi Prefecture. Picking it up, he looks at it briefly before leaving. As the aeroplane takes off, he narrates the events that brought her into his life...",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Romance",
+    "TV Movie"
+   ]
+  },
+  {
+   "id": "tt0104652",
+   "type": "movie",
+   "name": "Porco Rosso",
+   "poster": "https://image.tmdb.org/t/p/w500/8mIvSvnVBApfORL9N6S38Q7wD6A.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "released": "1992-07-18T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/ec4m0EvVlEtVl5aySdw6ab9uG0b.jpg",
+   "description": "In Italy in the 1930s, sky pirates in biplanes terrorize wealthy cruise ships as they sail the Adriatic Sea. The only pilot brave enough to stop the scourge is the mysterious Porco Rosso, a former World War I flying ace who was somehow turned into a pig during the war. As he prepares to battle the pirate crew's American ace, Porco Rosso enlists the help of spunky girl mechanic Fio Piccolo and his longtime friend Madame Gina.",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0102587",
+   "type": "movie",
+   "name": "Only Yesterday",
+   "poster": "https://image.tmdb.org/t/p/w500/tOSnFE9e82iH3ZAzSTtuOkBsabJ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1991",
+   "released": "1991-07-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/jsIxoKIuH6lLt4Y3NW7Tf1BwcIO.jpg",
+   "description": "In lyrical switches between the present and the past, Taeko contemplates the arc of her life, and wonders if she has been true to the dreams of her childhood self.",
+   "genres": [
+    "Animation",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0097814",
+   "type": "movie",
+   "name": "Kiki's Delivery Service",
+   "poster": "https://image.tmdb.org/t/p/w500/Aufa4YdZIv4AXpR9rznwVA5SEfd.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "released": "1989-07-29T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/ooGaNXI2OYszAajCFdIXLr73E1S.jpg",
+   "description": "A young witch, on her mandatory year of independent life, finds fitting into a new community difficult while she supports herself by running an air courier service.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0096283",
+   "type": "movie",
+   "name": "My Neighbor Totoro",
+   "poster": "https://image.tmdb.org/t/p/w500/rtGDOeG9LzoerkDGZF9dnVeLppL.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "released": "1988-04-16T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/zkThiZAaAie8Lw7RAc5yPTOewBV.jpg",
+   "description": "Two sisters move to the country with their father in order to be closer to their hospitalized mother, and discover the surrounding trees are inhabited by Totoros, magical spirits of the forest. When the youngest runs away from home, the older sister seeks help from the spirits to find her.",
+   "genres": [
+    "Fantasy",
+    "Animation",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0095327",
+   "type": "movie",
+   "name": "Grave of the Fireflies",
+   "poster": "https://image.tmdb.org/t/p/w500/k9tv1rXZbOhH7eiCk378x61kNQ1.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "released": "1988-04-16T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/aHaqZpOL7UyVu0nKqp3SMz0o2E1.jpg",
+   "description": "In the final months of World War II, 14-year-old Seita and his sister Setsuko are orphaned when their mother is killed during an air raid in Kobe, Japan. After a falling out with their aunt, they move into an abandoned bomb shelter. With no surviving relatives and their emergency rations depleted, Seita and Setsuko struggle to survive.",
+   "genres": [
+    "Animation",
+    "Drama",
+    "War"
+   ]
+  },
+  {
+   "id": "tt0092067",
+   "type": "movie",
+   "name": "Castle in the Sky",
+   "poster": "https://image.tmdb.org/t/p/w500/41XxSsJc5OrulP0m7TrrUeO2hoz.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "released": "1986-08-02T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/3cyjYtLWCBE1uvWINHFsFnE8LUK.jpg",
+   "description": "A young boy and a girl with a magic crystal must race against pirates and foreign agents in a search for a legendary floating castle.",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Animation",
+    "Action",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0087544",
+   "type": "movie",
+   "name": "Warriors of the Wind",
+   "poster": "https://image.tmdb.org/t/p/w500/tcrkfB8SRPQCgwI88hQScua6nxh.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1984",
+   "released": "1984-03-11T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/z2jsAbXWGdJvadhovznjGg33VND.jpg",
+   "description": "After a global war, the seaside kingdom known as the Valley of the Wind remains one of the last strongholds on Earth untouched by a poisonous jungle and the powerful insects that guard it. Led by the courageous Princess Nausicaä, the people of the Valley engage in an epic struggle to restore the bond between humanity and Earth.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Fantasy"
+   ]
+  }
+ ]
+}

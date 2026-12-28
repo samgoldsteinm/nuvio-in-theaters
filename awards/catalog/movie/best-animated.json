@@ -1,0 +1,428 @@
+{
+ "metas": [
+  {
+   "id": "tt14205554",
+   "type": "movie",
+   "name": "KPop Demon Hunters",
+   "poster": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "released": "2025-06-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
+   "description": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats.",
+   "genres": [
+    "Fantasy",
+    "Music",
+    "Comedy",
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt4772188",
+   "type": "movie",
+   "name": "Flow",
+   "poster": "https://image.tmdb.org/t/p/w500/z2sG41PxfL1hnL1mHbxzSREUtOf.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "released": "2024-08-29T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg",
+   "description": "A solitary cat, displaced by a great flood, finds refuge on a boat with various species and must navigate the challenges of adapting to a transformed world together.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt6587046",
+   "type": "movie",
+   "name": "The Boy and the Heron",
+   "poster": "https://image.tmdb.org/t/p/w500/4GKye5dR4uJyYbcyTveSue1gATD.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "released": "2023-07-14T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/75nSb1fbWooipwcSU5bUttiOriI.jpg",
+   "description": "While the Second World War rages, the teenage Mahito, haunted by his mother's tragic death, is relocated from Tokyo to the serene rural home of his new stepmother Natsuko, a woman who bears a striking resemblance to the boy's mother.  As he tries to adjust, this strange new world grows even stranger following the appearance of a persistent gray heron, who perplexes and bedevils Mahito, dubbing him the \"long-awaited one.\"",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt1488589",
+   "type": "movie",
+   "name": "Guillermo del Toro's Pinocchio",
+   "poster": "https://image.tmdb.org/t/p/w500/vx1u0uwxdlhV2MUzj4VlcMB0N6m.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "released": "2022-11-09T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/e782pDRAlu4BG0ahd777n8zfPzZ.jpg",
+   "description": "During the rise of fascism in Mussolini's Italy, a wooden boy brought magically to life struggles to live up to his father's expectations.",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt2953050",
+   "type": "movie",
+   "name": "Encanto",
+   "poster": "https://image.tmdb.org/t/p/w500/4j0PNHkMr5ax3IA8tjtxcmPU3QT.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "released": "2021-11-24T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/3G1Q5xF40HkUBJXxt2DQgQzKTp5.jpg",
+   "description": "The tale of an extraordinary family, the Madrigals, who live hidden in the mountains of Colombia, in a magical house, in a vibrant town, in a wondrous, charmed place called an Encanto. The magic of the Encanto has blessed every child in the family—every child except one, Mirabel. But when she discovers that the magic surrounding the Encanto is in danger, Mirabel decides that she, the only ordinary Madrigal, might just be her exceptional family's last hope.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt2948372",
+   "type": "movie",
+   "name": "Soul",
+   "poster": "https://image.tmdb.org/t/p/w500/hm58Jw4Lw8OIeECIq5qyPYhAeRJ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "released": "2020-12-25T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/rQaHA74pevnGsxcKGaoZVGWe9TC.jpg",
+   "description": "Joe Gardner is a middle school teacher with a love for jazz music. After a successful audition at the Half Note Club, he suddenly gets into an accident that separates his soul from his body and is transported to the You Seminar, a center in which souls develop and gain passions before being transported to a newborn child. Joe must enlist help from the other souls-in-training, like 22, a soul who has spent eons in the You Seminar, in order to get back to Earth.",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Family",
+    "Music",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt1979376",
+   "type": "movie",
+   "name": "Toy Story 4",
+   "poster": "https://image.tmdb.org/t/p/w500/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "released": "2019-06-19T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/q62bpQ67qaXY0u6b2wFEnQYIbPd.jpg",
+   "description": "Woody has always been confident about his place in the world, devoted to taking care of his kid—whether that's Andy or Bonnie. But after Bonnie creates a reluctant new toy called \"Forky\", a road trip adventure alongside old and new friends challenges everything Woody believes about loyalty, purpose, and what it truly means to be a toy.",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Animation",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt4633694",
+   "type": "movie",
+   "name": "Spider-Man: Into the Spider-Verse",
+   "poster": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "released": "2018-12-06T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+   "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension.",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt2380307",
+   "type": "movie",
+   "name": "Coco",
+   "poster": "https://image.tmdb.org/t/p/w500/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "released": "2017-10-27T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+   "description": "Despite his family’s baffling generations-old ban on music, Miguel dreams of becoming an accomplished musician like his idol, Ernesto de la Cruz. Desperate to prove his talent, Miguel finds himself in the stunning and colorful Land of the Dead following a mysterious chain of events. Along the way, he meets charming trickster Hector, and together, they set off on an extraordinary journey to unlock the real story behind Miguel's family history.",
+   "genres": [
+    "Family",
+    "Animation",
+    "Music",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt2948356",
+   "type": "movie",
+   "name": "Zootopia",
+   "poster": "https://image.tmdb.org/t/p/w500/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "released": "2016-02-11T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+   "description": "Determined to prove herself, Officer Judy Hopps, the first bunny on Zootopia's police force, jumps at the chance to crack her first case - even if it means partnering with scam-artist fox Nick Wilde to solve the mystery.",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt2096673",
+   "type": "movie",
+   "name": "Inside Out",
+   "poster": "https://image.tmdb.org/t/p/w500/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "released": "2015-06-17T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
+   "description": "When 11-year-old Riley moves to a new city, her Emotions team up to help her through the transition. Joy, Fear, Anger, Disgust and Sadness work together, but when Joy and Sadness get lost, they must journey through unfamiliar places to get back home.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure",
+    "Drama",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt2245084",
+   "type": "movie",
+   "name": "Big Hero 6",
+   "poster": "https://image.tmdb.org/t/p/w500/2mxS4wUimwlLmI1xp6QW6NSU361.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "released": "2014-10-24T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/4s2d3xdyqotiVNHTlTlJjrr3q0H.jpg",
+   "description": "A special bond develops between plus-sized inflatable robot Baymax, and prodigy Hiro Hamada, who team up with a group of friends to form a band of high-tech heroes.",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Animation",
+    "Action",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt2294629",
+   "type": "movie",
+   "name": "Frozen",
+   "poster": "https://image.tmdb.org/t/p/w500/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "released": "2013-11-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg",
+   "description": "Young princess Anna of Arendelle dreams about finding true love at her sister Elsa’s coronation. Fate takes her on a dangerous journey in an attempt to end the eternal winter that has fallen over the kingdom. She's accompanied by ice delivery man Kristoff, his reindeer Sven, and snowman Olaf. On an adventure where she will find out what friendship, courage, family, and true love really means.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt1217209",
+   "type": "movie",
+   "name": "Brave",
+   "poster": "https://image.tmdb.org/t/p/w500/1XAuDtMWpL0sYSFK0R6EZate2Ux.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "released": "2012-06-21T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/qx9ts2hBYJrkIQxhryitxnLlm2u.jpg",
+   "description": "In the mystical Scottish Highlands, Merida is the princess of a kingdom ruled by King Fergus and Queen Elinor. An unruly daughter and an accomplished archer, Merida one day defies a sacred custom of the land and inadvertently brings turmoil to the kingdom. In an attempt to set things right, Merida seeks out an eccentric old Wise Woman and is granted an ill-fated wish.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt1192628",
+   "type": "movie",
+   "name": "Rango",
+   "poster": "https://image.tmdb.org/t/p/w500/A5MP1guV8pbruieG0tnpPIbaJtt.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "released": "2011-03-02T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/mOtKQlXdL5J4lwqcSFlkZmgmFeZ.jpg",
+   "description": "When Rango, a lost family pet, accidentally winds up in the gritty, gun-slinging Western town of Dirt, the theater-loving lizard suddenly finds himself the newly appointed sheriff. Welcomed as the last hope the town has been waiting for, Rango is forced to play his new role to the hilt and uncover the truth behind a looming water crisis—before his act catches up with him.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Western",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt0435761",
+   "type": "movie",
+   "name": "Toy Story 3",
+   "poster": "https://image.tmdb.org/t/p/w500/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "released": "2010-06-16T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/wE5JGzujfvDPMIfFjJyrhXFjZLc.jpg",
+   "description": "Woody, Buzz, and the rest of Andy's toys haven't been played with in years. With Andy about to go to college, the gang find themselves accidentally left at a nefarious day care center. The toys must band together to escape and return home to Andy.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt1049413",
+   "type": "movie",
+   "name": "Up",
+   "poster": "https://image.tmdb.org/t/p/w500/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "released": "2009-05-28T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
+   "description": "Carl Fredricksen spent his entire life dreaming of exploring the globe and experiencing life to its fullest. But at age 78, life seems to have passed him by, until a twist of fate (and a persistent 8-year old Wilderness Explorer named Russell) gives him a new lease on life.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt0910970",
+   "type": "movie",
+   "name": "WALL·E",
+   "poster": "https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "released": "2008-06-26T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
+   "description": "After hundreds of lonely years of doing what he was built for, the curious and lovable robot WALL·E discovers a new purpose in life when he meets a sleek robot named EVE.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0382932",
+   "type": "movie",
+   "name": "Ratatouille",
+   "poster": "https://image.tmdb.org/t/p/w500/t3vaWRPSf6WjDSamIkKDs1iQWna.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "released": "2007-06-28T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+   "description": "In one of Paris's finest restaurants, Remy, a determined young rat, dreams of becoming a renowned French chef. Torn between his family's wishes and his true calling, Remy and his pal Linguini set in motion a hilarious chain of events that turns the City of Lights upside down.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0366548",
+   "type": "movie",
+   "name": "Happy Feet",
+   "poster": "https://image.tmdb.org/t/p/w500/zP4CK9O70P8GDilfTkPm4lrmaks.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "released": "2006-11-16T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/pxsR974ez8bQx0GDixxiKr7pk1o.jpg",
+   "description": "Into the world of the Emperor Penguins, who find their soul mates through song, a penguin is born who cannot sing. But he can tap dance something fierce!",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0312004",
+   "type": "movie",
+   "name": "Wallace & Gromit: The Curse of the Were-Rabbit",
+   "poster": "https://image.tmdb.org/t/p/w500/cMQ2lNd7sBe6PCf6zF5QxrKzbRG.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "released": "2005-09-15T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/Aqvtwgu1G4eEwIf8nSIxiCN5ewC.jpg",
+   "description": "Cheese-loving eccentric Wallace and his cunning canine pal Gromit run a business ridding the town of garden pests. Using only humane methods, which turns their home into a halfway house for evicted vermin, the pair stumble upon a mystery involving a voracious vegetarian monster that threatens to ruin the annual veggie-growing contest.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0317705",
+   "type": "movie",
+   "name": "The Incredibles",
+   "poster": "https://image.tmdb.org/t/p/w500/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "released": "2004-10-27T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+   "description": "Bob Parr has given up his superhero days to log in time as an insurance adjuster and raise his three children with his formerly heroic wife in suburbia. But when he receives a mysterious assignment, it's time to get back into costume.",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0266543",
+   "type": "movie",
+   "name": "Finding Nemo",
+   "poster": "https://image.tmdb.org/t/p/w500/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "released": "2003-05-30T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+   "description": "Nemo, an adventurous young clownfish, is unexpectedly taken from his Great Barrier Reef home to a dentist's office aquarium. It's up to his worrisome father Marlin and a friendly but forgetful fish Dory to bring Nemo home -- meeting vegetarian sharks, surfer dude turtles, hypnotic jellyfish, hungry seagulls, and more along the way.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt0245429",
+   "type": "movie",
+   "name": "Spirited Away",
+   "poster": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "released": "2001-07-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+   "description": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt0126029",
+   "type": "movie",
+   "name": "Shrek",
+   "poster": "https://image.tmdb.org/t/p/w500/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "released": "2001-05-18T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+   "description": "It ain't easy bein' green -- especially if you're a likable (albeit smelly) ogre named Shrek. On a mission to retrieve a gorgeous princess from the clutches of a fire-breathing dragon, Shrek teams up with an unlikely compatriot -- a wisecracking donkey.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Fantasy",
+    "Adventure",
+    "Family"
+   ]
+  }
+ ]
+}

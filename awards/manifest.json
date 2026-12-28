@@ -1,0 +1,32 @@
+{
+  "id": "personal.awards",
+  "version": "1.0.0",
+  "name": "Award Winners",
+  "description": "Every Oscar winner for Best Picture, Best Animated Feature and Best International Feature, newest first. Uses the TMDB API but is not endorsed or certified by TMDB.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "best-picture",
+      "name": "Oscars: Best Picture"
+    },
+    {
+      "type": "movie",
+      "id": "best-animated",
+      "name": "Oscars: Best Animated Feature"
+    },
+    {
+      "type": "movie",
+      "id": "best-international",
+      "name": "Oscars: Best International Feature"
+    }
+  ]
+}

@@ -1,0 +1,1144 @@
+{
+ "metas": [
+  {
+   "id": "tt2056785",
+   "type": "movie",
+   "name": "Wildwood",
+   "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "released": "2026-10-22T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+   "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt1756855",
+   "type": "movie",
+   "name": "Coyote vs. Acme",
+   "poster": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "released": "2026-08-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+   "description": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+   "genres": [
+    "Comedy",
+    "Adventure",
+    "Family",
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt18259538",
+   "type": "movie",
+   "name": "Avatar Aang: The Last Airbender",
+   "poster": "https://image.tmdb.org/t/p/w500/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "released": "2026-07-24T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
+   "description": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Fantasy",
+    "Action"
+   ]
+  },
+  {
+   "id": "tt29356163",
+   "type": "movie",
+   "name": "PAW Patrol: The Dino Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/cxXSF4aY5N2cOGwaga5OnpPFHzk.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "released": "2026-07-23T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
+   "description": "The Paw Patrol lands on a mysterious dinosaur island after a storm, where they meet Rex, a stranded pup. When Humdinger's reckless mining triggers a volcano, the team faces their biggest rescue mission yet to save the island.",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family",
+    "Fantasy",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt23572848",
+   "type": "movie",
+   "name": "The SpongeBob Movie: Search for SquarePants",
+   "poster": "https://image.tmdb.org/t/p/w500/xJnOMMsFASxNiFnG7v3TNIQ3ife.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "released": "2025-12-16T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/pMxO1beNNFYMDM7RcDyKW5Wheuz.jpg",
+   "description": "Desperate to be a big guy, SpongeBob sets out to prove his bravery to Mr. Krabs by following The Flying Dutchman—a mysterious swashbuckling ghost pirate—on a seafaring adventure that takes him to the deepest depths of the deep sea, where no Sponge has gone before.",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Animation",
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt18069420",
+   "type": "movie",
+   "name": "Smurfs",
+   "poster": "https://image.tmdb.org/t/p/w500/8o6lkhL32xQJeB52IIG1us5BVey.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "released": "2025-06-30T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/9whEVuKte4Qi0LI4TzPf7glinJW.jpg",
+   "description": "When Papa Smurf is mysteriously taken by evil wizards, Razamel and Gargamel, Smurfette leads the Smurfs on a mission into the real world to save him. With the help of new friends, the Smurfs must discover what defines their destiny to save the universe.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt32560777",
+   "type": "movie",
+   "name": "Plankton: The Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/8wjbrYbkT09m2MCJnCpe5w3zvTF.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "released": "2025-03-08T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/lsgT602GYV8ts97sKH1gWFtQs1k.jpg",
+   "description": "Plankton's tangled love story with his sentient computer wife goes sideways when she takes a stand — and decides to destroy the world without him.",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Animation",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt17163970",
+   "type": "movie",
+   "name": "Wallace & Gromit: Vengeance Most Fowl",
+   "poster": "https://image.tmdb.org/t/p/w500/jUWFSBxTOiCinPdTOh3IDUXVemZ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "released": "2024-12-18T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/kO8auxMzNXrs4YqHdD08lefXIUV.jpg",
+   "description": "Gromit’s concern that Wallace is becoming too dependent on his inventions proves justified, when Wallace invents a “smart” gnome that seems to develop a mind of its own. When it emerges that a vengeful figure from the past might be masterminding things, it falls to Gromit to battle sinister forces and save his master… or Wallace may never be able to invent again!",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt8864596",
+   "type": "movie",
+   "name": "Transformers One",
+   "poster": "https://image.tmdb.org/t/p/w500/iRCgqpdVE4wyLQvGYU3ZP7pAtUc.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "released": "2024-09-11T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/gfxGibm7hpZxqPl5DOb95QmHy2g.jpg",
+   "description": "The untold origin story of Optimus Prime and Megatron, better known as sworn enemies, but once were friends bonded like brothers who changed the fate of Cybertron forever.",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt8337264",
+   "type": "movie",
+   "name": "Chicken Run: Dawn of the Nugget",
+   "poster": "https://image.tmdb.org/t/p/w500/eImY0cjbH0bll8EXSqxqEZIZcmY.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "released": "2023-12-08T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/utChUdMhCEWKjHTc8DO5aK8dUVS.jpg",
+   "description": "A band of fearless chickens flock together to save poultry-kind from an unsettling new threat: a nearby farm that's cooking up something suspicious.",
+   "genres": [
+    "Family",
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt15837338",
+   "type": "movie",
+   "name": "PAW Patrol: The Mighty Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/aTvePCU7exLepwg5hWySjwxojQK.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "released": "2023-09-21T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/zgQQF04u3OgNBJqClRNby1FPz9s.jpg",
+   "description": "A magical meteor crash lands in Adventure City and gives the PAW Patrol pups superpowers, transforming them into The Mighty Pups.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Science Fiction",
+    "Family",
+    "Action"
+   ]
+  },
+  {
+   "id": "tt8589698",
+   "type": "movie",
+   "name": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+   "poster": "https://image.tmdb.org/t/p/w500/gyh0eECE2IqrW8GWl3KoHBfc45j.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "released": "2023-07-31T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/2Cpg8hUn60PK9CW9d5SWf605Ah8.jpg",
+   "description": "After years of being sheltered from the human world, the Turtle brothers set out to win the hearts of New Yorkers and be accepted as normal teenagers through heroic acts. Their new friend April O'Neil helps them take on a mysterious crime syndicate, but they soon get in over their heads when an army of mutants is unleashed upon them.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Action",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt8912936",
+   "type": "movie",
+   "name": "DC League of Super-Pets",
+   "poster": "https://image.tmdb.org/t/p/w500/qpPMewlugFaejXjz4YNDnpTniFX.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "released": "2022-07-27T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/xfNHRI2f5kHGvogxLd0C5sB90L7.jpg",
+   "description": "When Superman and the rest of the Justice League are kidnapped, Krypto the Super-Dog must convince a rag-tag shelter pack - Ace the hound, PB the potbellied pig, Merton the turtle and Chip the squirrel - to master their own newfound powers and help him rescue the superheroes.",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Animation",
+    "Science Fiction",
+    "Action"
+   ]
+  },
+  {
+   "id": "tt6714432",
+   "type": "movie",
+   "name": "The Loud House Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/mab5wPeGVjbMyYMzyzfdKKnG9cl.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "released": "2021-08-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/9p3bwHTpX5Axpyp4gxqmDxWaau0.jpg",
+   "description": "The Loud family travel to Scotland and discover they are descendants of Scottish royalty as they move into their giant ancestral castle.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt11832046",
+   "type": "movie",
+   "name": "PAW Patrol: The Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/jXavWyam2VPR6bOhLwwuP3K2Hw4.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "released": "2021-08-09T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/a17F3zXnmuwqxfiDa46mtlosjrv.jpg",
+   "description": "Ryder and the pups are called to Adventure City to stop Mayor Humdinger from turning the bustling metropolis into a state of chaos.",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt3554046",
+   "type": "movie",
+   "name": "Space Jam: A New Legacy",
+   "poster": "https://image.tmdb.org/t/p/w500/5bFK5d3mVTAvBCXi5NPWH0tYjKl.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "released": "2021-07-08T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/8s4h9friP6Ci3adRGahHARVd76E.jpg",
+   "description": "When LeBron and his young son Dom are trapped in a digital space by a rogue A.I., LeBron must get them home safe by leading Bugs, Lola Bunny and the whole gang of notoriously undisciplined Looney Tunes to victory over the A.I.'s digitized champions on the court. It's Tunes versus Goons in the highest-stakes challenge of his life.",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Science Fiction",
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt8337158",
+   "type": "movie",
+   "name": "Rumble",
+   "poster": "https://image.tmdb.org/t/p/w500/3eZRgjfFWTpejRvRKyKe1EKgt9s.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "released": "2021-02-12T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/e9o00kc7Fg5hA7SubfoZSseHOo2.jpg",
+   "description": "In a world where monster wrestling is a global sport and monsters are superstar athletes, teenage Winnie seeks to follow in her father’s footsteps by coaching a loveable underdog monster into a champion.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt1361336",
+   "type": "movie",
+   "name": "Tom & Jerry",
+   "poster": "https://image.tmdb.org/t/p/w500/8XZI9QZ7Pm3fVkigWJPbrXCMzjq.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "released": "2021-02-10T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/69USXLJEXcgMzlhZi7bmaCORxHn.jpg",
+   "description": "Tom the cat and Jerry the mouse get kicked out of their home and relocate to a fancy New York hotel, where a scrappy employee named Kayla will lose her job if she can’t evict Jerry before a high-class wedding at the hotel. Her solution? Hiring Tom to get rid of the pesky mouse.",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt4823776",
+   "type": "movie",
+   "name": "The SpongeBob Movie: Sponge on the Run",
+   "poster": "https://image.tmdb.org/t/p/w500/jlJ8nDhMhCYJuzOw3f52CP1W8MW.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "released": "2020-08-14T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/wu1uilmhM4TdluKi2ytfz8gidHf.jpg",
+   "description": "When his best friend Gary is suddenly snatched away, SpongeBob takes Patrick on a madcap mission far beyond Bikini Bottom to save their pink-shelled pal.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt3152592",
+   "type": "movie",
+   "name": "Scoob!",
+   "poster": "https://image.tmdb.org/t/p/w500/jHo2M1OiH9Re33jYtUQdfzPeUkx.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "released": "2020-07-08T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/sJjuXNHNT7PfzcgkqM3oSIkVOXB.jpg",
+   "description": "In Scooby-Doo’s greatest adventure yet, see the never-before told story of how lifelong friends Scooby and Shaggy first met and how they joined forces with young detectives Fred, Velma, and Daphne to form the famous Mystery Inc. Now, with hundreds of cases solved, Scooby and the gang face their biggest, toughest mystery ever: an evil plot to unleash the ghost dog Cerberus upon the world. As they race to stop this global “dogpocalypse,” the gang discovers that Scooby has a secret legacy and an epic destiny greater than anyone ever imagined.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt5814534",
+   "type": "movie",
+   "name": "Spies in Disguise",
+   "poster": "https://image.tmdb.org/t/p/w500/z52xI0MnoX1rqySFJYnmBqHbXRn.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "released": "2019-12-04T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/uG1v9Hk1XKICd6IJChRR20mBh8i.jpg",
+   "description": "Super spy Lance Sterling and scientist Walter Beckett are almost exact opposites. Lance is smooth, suave and debonair. Walter is… not. But what Walter lacks in social skills he makes up for in smarts and invention, creating the awesome gadgets Lance uses on his epic missions. But when events take an unexpected turn, Walter and Lance suddenly have to rely on each other in a whole new way.",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt6193408",
+   "type": "movie",
+   "name": "A Shaun the Sheep Movie: Farmageddon",
+   "poster": "https://image.tmdb.org/t/p/w500/p08FoXVFgcRm5QZBaGj0VKa2W2Y.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "released": "2019-09-26T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/4pEYqcEpmwDKZg5XFJgZUrZdQCB.jpg",
+   "description": "When an alien with amazing powers crash-lands near Mossy Bottom Farm, Shaun the Sheep goes on a mission to shepherd the intergalactic visitor home before a sinister organization can capture her.",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Animation",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt6739094",
+   "type": "movie",
+   "name": "Invader Zim: Enter the Florpus",
+   "poster": "https://image.tmdb.org/t/p/w500/lYy5EBxl8cwpyejcy85LgSdf34m.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "released": "2019-08-16T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/1CDdClx0DGembBYjRWFH7HB2uff.jpg",
+   "description": "ZIM discovers his almighty leaders never had any intention of coming to Earth and he loses confidence in himself for the first time in his life, which is the big break his human nemesis, Dib has been waiting for.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt6348138",
+   "type": "movie",
+   "name": "Missing Link",
+   "poster": "https://image.tmdb.org/t/p/w500/bqQ38oKuROlAgyZcRII9tqtoPNi.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "released": "2019-04-04T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/l36ekUEEDLMAuL0YAU2Qxfq1i6X.jpg",
+   "description": "The charismatic Sir Lionel Frost considers himself to be the world's foremost investigator of myths and monsters. Trouble is, none of his small-minded, high-society peers seems to recognize this. Hoping to finally gain acceptance from these fellow adventurers, Sir Lionel travels to the Pacific Northwest to prove the existence of a legendary creature known as the missing link.",
+   "genres": [
+    "Family",
+    "Animation",
+    "Comedy",
+    "Adventure",
+    "Action"
+   ]
+  },
+  {
+   "id": "tt6428676",
+   "type": "movie",
+   "name": "Wonder Park",
+   "poster": "https://image.tmdb.org/t/p/w500/8KomINZhIuJeB4oB7k7tkq8tmE.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "released": "2019-03-13T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/h5Vxa8BRTeuY2MEu6lnJjv6p2Zr.jpg",
+   "description": "A young girl named June with a big imagination makes an incredible discovery -- the amusement park of her dreams has come to life. Filled with the world's wildest rides operated by fun-loving animals, the excitement never ends. But when trouble hits, June and her misfit team of furry friends begin an unforgettable journey to save the park.",
+   "genres": [
+    "Comedy",
+    "Animation",
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt3513498",
+   "type": "movie",
+   "name": "The Lego Movie 2: The Second Part",
+   "poster": "https://image.tmdb.org/t/p/w500/QTESAsBVZwjtGJNDP7utiGV37z.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "released": "2019-02-06T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/2U2h8PpsaWn90jdtyG0tu9ZxttZ.jpg",
+   "description": "It's been five years since everything was awesome and the citizens are facing a huge new threat: LEGO DUPLO® invaders from outer space, wrecking everything faster than they can rebuild.",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt6182908",
+   "type": "movie",
+   "name": "Smallfoot",
+   "poster": "https://image.tmdb.org/t/p/w500/zfaiO7QgpcvR8XDOMokWLRfKeTE.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "released": "2018-09-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/26fyATgCQNuZnWAh8AMQk2oBpM4.jpg",
+   "description": "A bright young yeti finds something he thought didn't exist—a human. News of this “smallfoot” throws the simple yeti community into an uproar over what else might be out there in the big world beyond their snowy village.",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Animation",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt4701724",
+   "type": "movie",
+   "name": "Early Man",
+   "poster": "https://image.tmdb.org/t/p/w500/bXRjyHbK55HeHIqJCTks8MlDP6Q.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "released": "2018-01-26T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/o3XZUwX37gqhpoQcBpqturGTF3Z.jpg",
+   "description": "Dug, along with his sidekick Hognob, unite a cavemen tribe to save their hidden valley from being spoiled and, all together as a team, to face the menace of a mysterious and mighty enemy, on the turf of an ancient and sacred sport.",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Animation",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt3411444",
+   "type": "movie",
+   "name": "Ferdinand",
+   "poster": "https://image.tmdb.org/t/p/w500/rMm94JsRfcOPiPVsTRcBiiVBOhz.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "released": "2017-12-09T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/sTOhZruocNubL0HxjvdouwCEL9I.jpg",
+   "description": "Ferdinand, a little bull, prefers sitting quietly under a cork tree just smelling the flowers versus jumping around, snorting, and butting heads with other bulls. As Ferdinand grows big and strong, his temperament remains mellow. But one day five men come to choose the \"biggest, fastest, roughest bull\" for the bullfights in Madrid— and Ferdinand is mistakenly chosen.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt3014284",
+   "type": "movie",
+   "name": "The Lego Ninjago Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/vUo0pNXGhp2ffTJxiStWt6fHL7F.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "released": "2017-09-21T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/6BQis8u6Q8U5J4EHqdyRRIE0njI.jpg",
+   "description": "Six young ninjas are tasked with defending their island home of Ninjago. By night, they're gifted warriors using their skill and awesome fleet of vehicles to fight villains and monsters. By day, they're ordinary teens struggling against their greatest enemy....high school.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Adventure",
+    "Action",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt4116284",
+   "type": "movie",
+   "name": "The Lego Batman Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/e1TliRWOdXQ73pRunbpFiGst6Kd.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "released": "2017-02-08T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/jqnbac3oind5VOcAN0mTXyapOGh.jpg",
+   "description": "A cooler-than-ever Batman must face the usual villains as the Joker plots a takeover of Gotham City. But when Bruce Wayne accidentally adopts a teenage orphan who wishes to become his sidekick, he’s forced to give up his lone-vigilante ways and learn to work with others.",
+   "genres": [
+    "Animation",
+    "Action",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt4624424",
+   "type": "movie",
+   "name": "Storks",
+   "poster": "https://image.tmdb.org/t/p/w500/pwGolX8JmGJhhcUjO5SJt38Uk0m.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "released": "2016-09-22T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/3dhuShnYmB0UOQrn8v8gT9DBf0T.jpg",
+   "description": "Storks deliver babies…or at least they used to. Now they deliver packages for a global internet retail giant. Junior, the company’s top delivery stork, is about to be promoted when he accidentally activates the Baby Making Machine, producing an adorable and wholly unauthorized baby girl...",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt4302938",
+   "type": "movie",
+   "name": "Kubo and the Two Strings",
+   "poster": "https://image.tmdb.org/t/p/w500/la6QA9tk4Foq8OBH2Dyh5dTcw6H.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "released": "2016-08-18T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/bhspYsRMHgMqzUlxiVpIY8OrqMt.jpg",
+   "description": "Kubo mesmerizes the people in his village with his magical gift for spinning wild tales with origami. When he accidentally summons an evil spirit seeking vengeance, Kubo is forced to go on a quest to solve the mystery of his fallen samurai father and his mystical weaponry, as well as discover his own magical powers.",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt3416828",
+   "type": "movie",
+   "name": "Ice Age: Collision Course",
+   "poster": "https://image.tmdb.org/t/p/w500/tFzUkdhPOForVrEfvxydXfPLrZR.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "released": "2016-06-23T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/rBEH34dgPMy1WuqZ0AFXR2ThmNo.jpg",
+   "description": "Set after the events of Continental Drift, Scrat's epic pursuit of his elusive acorn catapults him outside of Earth, where he accidentally sets off a series of cosmic events that transform and threaten the planet. To save themselves from peril, Manny, Sid, Diego, and the rest of the herd leave their home and embark on a quest full of thrills and spills, highs and lows, laughter and adventure while traveling to exotic new lands and locations.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family",
+    "Comedy",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt2452042",
+   "type": "movie",
+   "name": "The Peanuts Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/aiwdwnl7RFs1vcBanOKr13ye3wE.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "released": "2015-11-05T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/1l1013J6IQIipxN7KHTWipVngT0.jpg",
+   "description": "Born loser Charlie Brown’s ordinary winter is turned upside down when the Little Red-Haired Girl arrives at school. Determined to impress her, the insecure and accident-prone Charlie Brown tries to become a winner through a series of hilarious attempts. Meanwhile, his loyal dog Snoopy takes to the skies as he writes a larger-than life story about his arch-nemesis—The Red Baron.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt2872750",
+   "type": "movie",
+   "name": "Shaun the Sheep Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/8rmX3vvVeR21M3x7Srb66FvAtAd.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "released": "2015-02-05T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/sQbpfYoGiEBUnr8tBjHP51heNNT.jpg",
+   "description": "When Shaun decides to take the day off and have some fun, he gets a little more action than he bargained for. A mix up with the Farmer, a caravan and a very steep hill lead them all to the Big City and it's up to Shaun and the flock to return everyone safely to the green grass of home.",
+   "genres": [
+    "Family",
+    "Animation",
+    "Comedy",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt2279373",
+   "type": "movie",
+   "name": "The SpongeBob Movie: Sponge Out of Water",
+   "poster": "https://image.tmdb.org/t/p/w500/2WDmjUlSAPlA27i2OwEC7sRTFw3.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "released": "2015-01-28T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/sqcqFzAj3IPSFprQSLHr5JOBU4m.jpg",
+   "description": "Evil pirate Burger Beard is in search of the final page of a magical book that makes any evil plan he writes in it come true, but the final page happens to be the Krabby Patty secret formula. When Burger Beard endangers Bikini Bottom, SpongeBob, Patrick, Mr. Krabs, Squidward, Sandy, and Plankton must embark on a quest to retrieve the recipe and save their city...a quest that takes them to the surface world and transforms them into superheroes.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0787474",
+   "type": "movie",
+   "name": "The Boxtrolls",
+   "poster": "https://image.tmdb.org/t/p/w500/npBf0yc5Gt7aAyyVOcYtFyT2IPa.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "released": "2014-09-10T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/dkBx0XNzsngDDqiWiPG08eMWBm7.jpg",
+   "description": "An orphaned boy raised by underground creatures called Boxtrolls comes up from the sewers and out of his box to save his family and the town from the evil exterminator, Archibald Snatcher.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt2357291",
+   "type": "movie",
+   "name": "Rio 2",
+   "poster": "https://image.tmdb.org/t/p/w500/gVNTBrjxh2YRmQFjlaqrNbHVvrd.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "released": "2014-03-19T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/eg2jxQ1FFi6ENDfyMIMC5odpcU0.jpg",
+   "description": "It's a jungle out there for Blu, Jewel and their three kids after they're hurtled from Rio de Janeiro to the wilds of the Amazon. As Blu tries to fit in, he goes beak-to-beak with the vengeful Nigel, and meets the most fearsome adversary of all: his father-in-law.",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt1490017",
+   "type": "movie",
+   "name": "The Lego Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/lbctonEnewCYZ4FYoTZhs8cidAl.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "released": "2014-02-06T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/6gI1dAkOaUQ6659OdRPsTLlsem5.jpg",
+   "description": "An ordinary Lego mini-figure, mistakenly thought to be the extraordinary MasterBuilder, is recruited to join a quest to stop an evil Lego tyrant from conquering the universe.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0848537",
+   "type": "movie",
+   "name": "Epic",
+   "poster": "https://image.tmdb.org/t/p/w500/81cSsWzjTfR3cJSqnTiHwy1eyPK.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "released": "2013-05-15T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/zFyuN8vF2XNSzxIdACES0IyNrhK.jpg",
+   "description": "A teenager finds herself transported to a deep forest setting where a battle between the forces of good and the forces of evil is taking place. She bands together with a rag-tag group of characters in order to save their world—and ours.",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt1623288",
+   "type": "movie",
+   "name": "ParaNorman",
+   "poster": "https://image.tmdb.org/t/p/w500/9DZPtuYTKYxt6vzHvZ5FLThG4fl.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "released": "2012-08-03T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/fRhpdmaA1wTAboeiKW2ZHvDezIm.jpg",
+   "description": "In the town of Blithe Hollow, Norman Babcock can speak to the dead, but no one other than his eccentric new friend believes his ability is real. One day, Norman's eccentric uncle tells him of a ritual he must perform to protect the town from a curse cast by a witch centuries ago.",
+   "genres": [
+    "Family",
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt1667889",
+   "type": "movie",
+   "name": "Ice Age: Continental Drift",
+   "poster": "https://image.tmdb.org/t/p/w500/dfp1BZF7FxbBUyzHvMOI9t8NWDD.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "released": "2012-06-27T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/scLQDnf1m2AqEEQSjAEdMRD6K9I.jpg",
+   "description": "Manny, Diego, and Sid embark upon another adventure after their continent is set adrift. Using an iceberg as a ship, they encounter sea creatures and battle pirates as they explore a new world.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt1430626",
+   "type": "movie",
+   "name": "The Pirates! In an Adventure with Scientists!",
+   "poster": "https://image.tmdb.org/t/p/w500/bkLeXPDP6sramrTiF5W7TzUl4t0.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "released": "2012-03-12T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/9UZnCIeUVHzZQLDXN7lht2T4ndB.jpg",
+   "description": "The enthusiastic Pirate Captain, along with his rag-tag crew, sets out to beat his bitter rivals. The chaotic adventure takes them from exotic shores to Victorian London, and from a haplessly smitten scientist to a diabolical queen.",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt1430607",
+   "type": "movie",
+   "name": "Arthur Christmas",
+   "poster": "https://image.tmdb.org/t/p/w500/brELZkSbkLrcCXJ0xt5hQUMXhut.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "released": "2011-11-10T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/hwtYE4Gs0IsBnrJ0nTZItOXlz19.jpg",
+   "description": "For hundreds of years, the Claus family has delegated the title \"Santa\" to a chosen few of its members, which can be passed down upon retirement. Each Christmas, Santa and his vast army of highly trained elves produce gifts and distribute them around the world in a one-night high-tech operation. However, when one of 600 million children to receive a gift from Santa on Christmas Eve is missed, it is deemed ‘acceptable’ to all but one—Arthur Claus, the current Santa’s misfit son deemed ineligible for the title, who executes an unauthorised rookie mission to get the last present halfway around the globe before dawn on Christmas morning.",
+   "genres": [
+    "Drama",
+    "Animation",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0983193",
+   "type": "movie",
+   "name": "The Adventures of Tintin",
+   "poster": "https://image.tmdb.org/t/p/w500/fQZ3sLR1Fi63NMsNRbjm9q5qODJ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "released": "2011-10-24T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/yMAqgJyxLm7wqeuQOr3J6FlIHxf.jpg",
+   "description": "Intrepid young reporter, Tintin, and his loyal dog, Snowy, are thrust into a world of high adventure when they discover a ship carrying an explosive secret. As Tintin is drawn into a centuries-old mystery, Ivan Ivanovitch Sakharine suspects him of stealing a priceless treasure. Tintin and Snowy, with the help of salty, cantankerous Captain Haddock and bumbling detectives, Thompson and Thomson, travel half the world, one step ahead of their enemies, as Tintin endeavors to find the Unicorn, a sunken ship that may hold a vast fortune, but also an ancient curse.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt1436562",
+   "type": "movie",
+   "name": "Rio",
+   "poster": "https://image.tmdb.org/t/p/w500/4nJxhUknKV8Gqdhov8pU1YWDYfb.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "released": "2011-04-03T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/yoyLhm534GHsWvx5cNBDhfZdTG7.jpg",
+   "description": "Captured by smugglers when he was just a hatchling, a macaw named Blu never learned to fly and lives a happily domesticated life in Minnesota with his human friend, Linda. Blu is thought to be the last of his kind, but when word comes that Jewel, a lone female, lives in Rio de Janeiro, Blu and Linda go to meet her. Animal smugglers kidnap Blu and Jewel, but the pair soon escape and begin a perilous adventure back to freedom -- and Linda.",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt1192628",
+   "type": "movie",
+   "name": "Rango",
+   "poster": "https://image.tmdb.org/t/p/w500/A5MP1guV8pbruieG0tnpPIbaJtt.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "released": "2011-03-02T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/mOtKQlXdL5J4lwqcSFlkZmgmFeZ.jpg",
+   "description": "When Rango, a lost family pet, accidentally winds up in the gritty, gun-slinging Western town of Dirt, the theater-loving lizard suddenly finds himself the newly appointed sheriff. Welcomed as the last hope the town has been waiting for, Rango is forced to play his new role to the hilt and uncover the truth behind a looming water crisis—before his act catches up with him.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Western",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt1080016",
+   "type": "movie",
+   "name": "Ice Age: Dawn of the Dinosaurs",
+   "poster": "https://image.tmdb.org/t/p/w500/cXOLaxcNjNAYmEx1trZxOTKhK3Q.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "released": "2009-06-26T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/o0zPARvs47f0UhAJuUqdQsyQaji.jpg",
+   "description": "Times are changing for Manny the moody mammoth, Sid the motor mouthed sloth and Diego the crafty saber-toothed tiger. Life heats up for our heroes when they meet some new and none-too-friendly neighbors – the mighty dinosaurs.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt0327597",
+   "type": "movie",
+   "name": "Coraline",
+   "poster": "https://image.tmdb.org/t/p/w500/4jeFXQYytChdZYE9JYO7Un87IlW.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "released": "2009-02-05T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/8GHxjXlI5rqyTBuVNekGTPjG5T6.jpg",
+   "description": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Horror"
+   ]
+  },
+  {
+   "id": "tt0451079",
+   "type": "movie",
+   "name": "Horton Hears a Who!",
+   "poster": "https://image.tmdb.org/t/p/w500/6k47Z3A5zI2rxubTMwiLyIqQLLr.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "released": "2008-03-03T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/vs2kMR95pXOsD69OIslazHOEE8U.jpg",
+   "description": "An imaginative elephant named Horton hears a faint cry for help coming from a tiny speck of dust floating through the air. Horton suspects there may be life on that speck and despite a surrounding community, who thinks he has lost his mind, he is determined to save the tiny particle.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0424095",
+   "type": "movie",
+   "name": "Flushed Away",
+   "poster": "https://image.tmdb.org/t/p/w500/o4JlinGGDwxfmtvyUotZQdDdLA2.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "released": "2006-10-22T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/7xQk3HdCvkNmk3gblDGn9fVnbsT.jpg",
+   "description": "London high-society mouse, Roddy is flushed down the toilet by Sid, a common sewer rat. Hang on for a madcap adventure deep in the sewer bowels of Ratropolis, where Roddy meets the resourceful Rita, the rodent-hating Toad and his faithful thugs, Spike and Whitey.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0414853",
+   "type": "movie",
+   "name": "Barnyard",
+   "poster": "https://image.tmdb.org/t/p/w500/qB9jFInwUEb2VLhMeKQX17Vdrnp.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "released": "2006-08-04T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/gwX3SeLU9vX3NYJPDW79Vn8bEJN.jpg",
+   "description": "Otis is a mischievous, carefree Holstein cow who lives on a farm where, unbeknownst to humans, the animals are anthropomorphic. He prefers having fun with his best friends: Pip the mouse, Freddy the ferret, Peck the rooster, and Pig the pig - rather than following strict rules and accepting responsibility. But when his adoptive father is killed in a coyote attack, he has a heavy responsibility thrust upon him to become leader of his farm home's community.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0438097",
+   "type": "movie",
+   "name": "Ice Age: The Meltdown",
+   "poster": "https://image.tmdb.org/t/p/w500/zDduhCHasKQ9YOTvlOreHem7Wbi.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "released": "2006-03-29T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/o1jr0UqVjxIZ1JnFzuVLN4ulWey.jpg",
+   "description": "Diego, Manny and Sid return in this sequel to the hit animated movie Ice Age. This time around, the deep freeze is over, and the ice-covered earth is starting to melt, which will destroy the trio's cherished valley. The impending disaster prompts them to reunite and warn all the other beasts about the desperate situation.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt0312004",
+   "type": "movie",
+   "name": "Wallace & Gromit: The Curse of the Were-Rabbit",
+   "poster": "https://image.tmdb.org/t/p/w500/cMQ2lNd7sBe6PCf6zF5QxrKzbRG.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "released": "2005-09-15T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/Aqvtwgu1G4eEwIf8nSIxiCN5ewC.jpg",
+   "description": "Cheese-loving eccentric Wallace and his cunning canine pal Gromit run a business ridding the town of garden pests. Using only humane methods, which turns their home into a halfway house for evicted vermin, the pair stumble upon a mystery involving a voracious vegetarian monster that threatens to ruin the annual veggie-growing contest.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0121164",
+   "type": "movie",
+   "name": "Corpse Bride",
+   "poster": "https://image.tmdb.org/t/p/w500/3RAoVTxUk1OzZClscAsynuu670p.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "released": "2005-09-12T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/v23fWgJUEt8EMmvn19btIacxP8E.jpg",
+   "description": "In a 19th-century European village, a young man about to be married is whisked away to the underworld and wed to a mysterious corpse bride, while his real bride waits bereft in the land of the living.",
+   "genres": [
+    "Romance",
+    "Fantasy",
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt0358082",
+   "type": "movie",
+   "name": "Robots",
+   "poster": "https://image.tmdb.org/t/p/w500/fnKCh67l2DDG9NxxIlk9IpsXQ99.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "released": "2005-03-10T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/8p4gCdDT55PMY3UMDvo6ybzMrai.jpg",
+   "description": "Rodney Copperbottom is a young robot inventor who dreams of making the world a better place, until the evil Ratchet takes over Bigweld Industries. Now, Rodney's dreams – and those of his friends – are in danger of becoming obsolete.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0345950",
+   "type": "movie",
+   "name": "The SpongeBob SquarePants Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/1rvzKV1d18EbDVaEd4VDzK3cgnY.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "released": "2004-11-19T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/6ZnHQKcqQ8nmfP6woZu2v5EtXoW.jpg",
+   "description": "There's trouble brewing in Bikini Bottom. Someone has stolen King Neptune's crown, and it looks like Mr. Krab, SpongeBob's boss, is the culprit. Though he's just been passed over for the promotion of his dreams, SpongeBob stands by his boss, and along with his best pal Patrick, sets out on a treacherous mission to Shell City to reclaim the crown and save Mr. Krab's life.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0337711",
+   "type": "movie",
+   "name": "Rugrats Go Wild",
+   "poster": "https://image.tmdb.org/t/p/w500/hpVpXRNY2IsU0xvfXtYOxu0QDwc.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "released": "2003-06-13T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/7jhCBakn96BcRpjQfFyMZdnrKEY.jpg",
+   "description": "When the Rugrats find themselves stranded on a deserted island, they meet the Thornberrys, a family who agrees to help them escape.",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Animation",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0282120",
+   "type": "movie",
+   "name": "The Wild Thornberrys Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/nmWpcUQtWHC4kjVCygiFEDR1wCY.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "released": "2002-12-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/xAsjesWKuxkMub8w8GRoMjZYRZm.jpg",
+   "description": "Eliza and Debbie are two sisters who don't always get along. But their relationship is put to the test when Debbie's life is in danger, and Eliza might have to give up her power to talk to animals....",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt0314166",
+   "type": "movie",
+   "name": "Hey Arnold! The Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/etxcq4qiFNi5p0q71APw8MNzPPT.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "released": "2002-06-28T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/1pEMcogCLU2z9s3Vl10UUKswLLk.jpg",
+   "description": "Arnold and his friends must recover a stolen document in order to prevent the neighborhood from being bulldozed.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0268380",
+   "type": "movie",
+   "name": "Ice Age",
+   "poster": "https://image.tmdb.org/t/p/w500/gLhHHZUzeseRXShoDyC4VqLgsNv.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "released": "2002-03-14T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/tyVAGH1vw9JDgxPyTUQPn91nIYc.jpg",
+   "description": "Manny the mammoth, Sid the loquacious sloth, and Diego the sabre-toothed tiger go on a comical quest to return a human baby back to his father, across a world on the brink of an ice age.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt0268397",
+   "type": "movie",
+   "name": "Jimmy Neutron: Boy Genius",
+   "poster": "https://image.tmdb.org/t/p/w500/pUwdquA6Bf3Gq8yT5iQL1Yq0jkl.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "released": "2001-12-14T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/9stTjA64EvFfNtrlO5XKvpBX351.jpg",
+   "description": "Jimmy Neutron is a boy genius and way ahead of his friends, but when it comes to being cool, he's a little behind. All until one day when his parents, and parents all over Earth are kidnapped by aliens, it's up to him to lead all the children of the world to rescue their parents.",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure",
+    "Animation",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0213203",
+   "type": "movie",
+   "name": "Rugrats in Paris: The Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/grIL8mvfLznaWsv7EEEPhCpkH81.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "released": "2000-11-17T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/4JbPQv5OiEhDypNFlF6jCvhdzWq.jpg",
+   "description": "A group of rambunctious toddlers travel a trip to Paris. As they journey from the Eiffel Tower to Notre Dame, they learn new lessons about trust, loyalty and love.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt0120630",
+   "type": "movie",
+   "name": "Chicken Run",
+   "poster": "https://image.tmdb.org/t/p/w500/8XgmIsbpVamdhwcNVsYzohFZTtT.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "released": "2000-06-23T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/3eYkMSjWbvTaZso7ow5ub9ikNNq.jpg",
+   "description": "The creators of Wallace & Gromit bring you an exciting and original story about a group of chickens determined to fly the coop–even if they can’t fly! It’s hardly poultry in motion when Rocky attempts to teach Ginger and her feathered friends to fly…but, with teamwork, determination and a little bit o’ cluck, the fearless flock plots one last attempt in a spectacular bid for freedom.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0134067",
+   "type": "movie",
+   "name": "The Rugrats Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/uZejGKCSd6nwfMx8U0Td37U2fTc.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "released": "1998-11-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/cC9oBBqGcOdBheKre24YfthsptI.jpg",
+   "description": "The Pickles family welcome a new arrival, Dil, whose constant crying and need for attention quickly exhaust the other toddlers. Seeking to return the \"broken\" baby to the hospital, the gang embarks on a journey in a Reptar Wagon that inadvertently veers off course, leaving them stranded in a vast, dangerous forest. While facing off against escaped circus monkeys and a predatory wolf, Tommy must overcome his own resentment to protect his brother and make it back home.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  }
+ ]
+}

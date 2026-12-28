@@ -1,0 +1,182 @@
+{
+ "metas": [
+  {
+   "id": "tt7631058",
+   "type": "series",
+   "name": "The Lord of the Rings: The Rings of Power",
+   "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2022-",
+   "released": "2022-09-01T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+   "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+   "genres": [
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt14824600",
+   "type": "movie",
+   "name": "The Lord of the Rings: The War of the Rohirrim",
+   "poster": "https://image.tmdb.org/t/p/w500/23WCoDo6wzBfzbX7BGTNwVUqZfi.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "released": "2024-12-05T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/ie8OSgIHEl6yQiGJ90dsyBWOpQA.jpg",
+   "description": "A sudden attack by Wulf, a clever and traitorous lord of Rohan seeking vengeance for the death of his father, forces Helm Hammerhand, the King of Rohan, and his people to make a daring last stand in the ancient stronghold of the Hornburg.",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Adventure",
+    "Action"
+   ]
+  },
+  {
+   "id": "tt0903624",
+   "type": "movie",
+   "name": "The Hobbit: An Unexpected Journey",
+   "poster": "https://image.tmdb.org/t/p/w500/yHA9Fc37VmpUA5UncTxxo3rTGVA.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "released": "2012-12-12T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/e9XpCB9XoTSvek6O7PNvJMhSlIK.jpg",
+   "description": "Bilbo Baggins, a hobbit enjoying his quiet life, is swept into an epic quest by Gandalf the Grey and thirteen dwarves who seek to reclaim their mountain home from Smaug, the dragon.",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Action"
+   ]
+  },
+  {
+   "id": "tt1170358",
+   "type": "movie",
+   "name": "The Hobbit: The Desolation of Smaug",
+   "poster": "https://image.tmdb.org/t/p/w500/xQYiXsheRCDBA39DOrmaw1aSpbk.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "released": "2013-12-11T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/5ZYxL6k4ZHrEmrFvmY4HZVzerxG.jpg",
+   "description": "The Dwarves, Bilbo and Gandalf have successfully escaped the Misty Mountains, and Bilbo has gained the One Ring. They all continue their journey to get their gold back from the Dragon, Smaug.",
+   "genres": [
+    "Fantasy",
+    "Adventure",
+    "Action"
+   ]
+  },
+  {
+   "id": "tt2310332",
+   "type": "movie",
+   "name": "The Hobbit: The Battle of the Five Armies",
+   "poster": "https://image.tmdb.org/t/p/w500/xT98tLqatZPQApyRmlPL12LtiWp.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "released": "2014-12-10T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/3UbaCMmqOd7mca4Y5DOzY2ZVTyX.jpg",
+   "description": "Following Smaug's attack on Laketown, Bilbo and the dwarves try to defend Erebor's mountain of treasure from others who claim it: the men of the ruined Laketown and the elves of Mirkwood. Meanwhile an army of Orcs led by Azog the Defiler is marching on Erebor, fueled by the rise of the dark lord Sauron. Dwarves, elves and men must unite, and the hope for Middle-Earth falls into Bilbo's hands.",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0120737",
+   "type": "movie",
+   "name": "The Lord of the Rings: The Fellowship of the Ring",
+   "poster": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "released": "2001-12-18T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
+   "description": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Action"
+   ]
+  },
+  {
+   "id": "tt0167261",
+   "type": "movie",
+   "name": "The Lord of the Rings: The Two Towers",
+   "poster": "https://image.tmdb.org/t/p/w500/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "released": "2002-12-18T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
+   "description": "Frodo Baggins and the other members of the Fellowship continue on their sacred quest to destroy the One Ring--but on separate paths. Their destinies lie at two towers - Orthanc Tower in Isengard, where the corrupt wizard Saruman awaits, and Sauron's fortress at Barad-dur, deep within the dark lands of Mordor.",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Action"
+   ]
+  },
+  {
+   "id": "tt0167260",
+   "type": "movie",
+   "name": "The Lord of the Rings: The Return of the King",
+   "poster": "https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "released": "2003-12-17T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+   "description": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Action"
+   ]
+  },
+  {
+   "id": "tt0077687",
+   "type": "movie",
+   "name": "The Hobbit",
+   "poster": "https://image.tmdb.org/t/p/w500/2ohvyMPhvjftLrM6S6Ljr6QrL0u.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1977",
+   "released": "1977-11-27T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/qNVf39jp9fZSLd1bWMYjOrrEkI2.jpg",
+   "description": "The story follows the adventures of Bilbo Baggins, a diminutive creative who resides in a place called Middle-Earth before he is compelled to go on a quest to find a treasure buried deep in the heart of the Lonely Mountain.",
+   "genres": [
+    "Family",
+    "Fantasy",
+    "Animation",
+    "Adventure",
+    "TV Movie"
+   ]
+  },
+  {
+   "id": "tt0077869",
+   "type": "movie",
+   "name": "The Lord of the Rings",
+   "poster": "https://image.tmdb.org/t/p/w500/9DWamUNW6OV5U4iGvbXmAD1SHCS.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1978",
+   "released": "1978-11-15T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/x1iOj7itb8vu0eAmVw05zaiPY1H.jpg",
+   "description": "Young Hobbit Frodo Baggins is thrown into an amazing adventure when he's tasked with destroying the One Ring, created by the dark lord Sauron. Frodo must travel in a small fellowship of nine warriors and accomplices. But it won't be an easy journey for the Fellowship of the Ring, on the ultimate quest to rid Middle-earth of evil.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0079802",
+   "type": "movie",
+   "name": "The Return of the King",
+   "poster": "https://image.tmdb.org/t/p/w500/lTwUT4NsSyUQlHV20Mx3C96JHq4.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "released": "1980-05-11T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/fBzwSM5zl4xp9L3rFu1PihmY0vh.jpg",
+   "description": "Two Hobbits struggle to destroy the Ring in Mount Doom while their friends desperately fight evil Lord Sauron's forces in a final battle.",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Adventure"
+   ]
+  }
+ ]
+}

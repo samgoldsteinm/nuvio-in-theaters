@@ -1,0 +1,57 @@
+{
+  "id": "personal.animated",
+  "version": "1.0.0",
+  "name": "Animated Movies",
+  "description": "Popular animated movies, plus Disney, Pixar, DreamWorks, Studio Ghibli, Illumination, Sony and more, each in its own row. Uses the TMDB API but is not endorsed or certified by TMDB.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "popular",
+      "name": "Animated: Popular Now"
+    },
+    {
+      "type": "movie",
+      "id": "disney",
+      "name": "Animated: Disney"
+    },
+    {
+      "type": "movie",
+      "id": "pixar",
+      "name": "Animated: Pixar"
+    },
+    {
+      "type": "movie",
+      "id": "dreamworks",
+      "name": "Animated: DreamWorks"
+    },
+    {
+      "type": "movie",
+      "id": "ghibli",
+      "name": "Animated: Studio Ghibli"
+    },
+    {
+      "type": "movie",
+      "id": "illumination",
+      "name": "Animated: Illumination"
+    },
+    {
+      "type": "movie",
+      "id": "sony",
+      "name": "Animated: Sony"
+    },
+    {
+      "type": "movie",
+      "id": "more",
+      "name": "Animated: More Studios"
+    }
+  ]
+}

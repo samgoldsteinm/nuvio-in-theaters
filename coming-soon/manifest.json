@@ -1,0 +1,22 @@
+{
+  "id": "personal.coming-soon",
+  "version": "1.0.0",
+  "name": "Coming Soon",
+  "description": "Major movies coming to US theaters in the next 26 weeks, soonest first. Uses the TMDB API but is not endorsed or certified by TMDB.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "coming-soon",
+      "name": "Coming Soon"
+    }
+  ]
+}
