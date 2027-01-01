@@ -4,7 +4,7 @@
    "id": "tt27714581",
    "type": "movie",
    "name": "Sentimental Value",
-   "poster": "https://image.tmdb.org/t/p/w500/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg",
    "posterShape": "poster",
    "releaseInfo": "2025",
    "released": "2025-08-20T00:00:00.000Z",
@@ -167,7 +167,7 @@
    "id": "tt2718492",
    "type": "movie",
    "name": "Ida",
-   "poster": "https://image.tmdb.org/t/p/w500/gkZzErWo7Hc3dAsQhRs5HZ2MJYc.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/oFrwnliM6TtAyWo6nIP8YpJbIvi.jpg",
    "posterShape": "poster",
    "releaseInfo": "2013",
    "released": "2013-10-25T00:00:00.000Z",
@@ -245,9 +245,10 @@
    "background": "https://image.tmdb.org/t/p/w1280/zaANf06OtqDJr5saqp5ymEkDPsi.jpg",
    "description": "Hoping to put to rest years of unease concerning a past case, retired criminal investigator Benjamín begins writing a novel based on the unsolved mystery of a newlywed’s rape and murder. With the help of a former colleague, judge Irene, he attempts to make sense of the past.",
    "genres": [
+    "Drama",
     "Mystery",
     "Thriller",
-    "Drama"
+    "Romance"
    ]
   },
   {
@@ -633,7 +634,7 @@
    "posterShape": "poster",
    "releaseInfo": "1982",
    "released": "1982-12-17T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/8reX3CMog1QHqGoym2Esvuk5MnK.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/jVzoKlWUpsKV3y5oLafLQhEvgX6.jpg",
    "description": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander.",
    "genres": [
     "Fantasy",

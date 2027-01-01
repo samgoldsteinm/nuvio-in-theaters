@@ -52,40 +52,6 @@
    ]
   },
   {
-   "id": "tt0245429",
-   "type": "movie",
-   "name": "Spirited Away",
-   "poster": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "released": "2001-07-20T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
-   "description": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
-   "genres": [
-    "Animation",
-    "Family",
-    "Fantasy",
-    "Adventure"
-   ]
-  },
-  {
-   "id": "tt2709692",
-   "type": "movie",
-   "name": "The Grinch",
-   "poster": "https://image.tmdb.org/t/p/w500/Al7DMUp8bqUN4JwXVNxfJYyv5cH.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "released": "2018-11-08T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
-   "description": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things.",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Fantasy"
-   ]
-  },
-  {
    "id": "tt1756855",
    "type": "movie",
    "name": "Coyote vs. Acme",
@@ -103,15 +69,32 @@
    ]
   },
   {
-   "id": "tt4633694",
+   "id": "tt0245429",
    "type": "movie",
-   "name": "Spider-Man: Into the Spider-Verse",
-   "poster": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+   "name": "Spirited Away",
+   "poster": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2018",
-   "released": "2018-12-06T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
-   "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension.",
+   "releaseInfo": "2001",
+   "released": "2001-07-20T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+   "description": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt9362722",
+   "type": "movie",
+   "name": "Spider-Man: Across the Spider-Verse",
+   "poster": "https://image.tmdb.org/t/p/w500/b0h6oQPbfGIE4xohgl0Y4mAoYVk.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "released": "2023-05-31T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+   "description": "After reuniting with Gwen Stacy, Brooklyn's full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
    "genres": [
     "Animation",
     "Action",
@@ -137,73 +120,6 @@
    ]
   },
   {
-   "id": "tt9362722",
-   "type": "movie",
-   "name": "Spider-Man: Across the Spider-Verse",
-   "poster": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "released": "2023-05-31T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
-   "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
-   "genres": [
-    "Animation",
-    "Action",
-    "Adventure",
-    "Science Fiction"
-   ]
-  },
-  {
-   "id": "tt0338348",
-   "type": "movie",
-   "name": "The Polar Express",
-   "poster": "https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "released": "2004-11-10T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-   "description": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Family",
-    "Fantasy"
-   ]
-  },
-  {
-   "id": "tt4729430",
-   "type": "movie",
-   "name": "Klaus",
-   "poster": "https://image.tmdb.org/t/p/w500/q125RHUDgR4gjwh1QkfYuJLYkL.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "released": "2019-11-08T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
-   "description": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it.",
-   "genres": [
-    "Animation",
-    "Family",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt32333324",
-   "type": "movie",
-   "name": "Batman: Knightfall Part 1: Knightfall",
-   "poster": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "released": "2026-06-23T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
-   "description": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
-   "genres": [
-    "Animation",
-    "Action",
-    "Adventure",
-    "Drama"
-   ]
-  },
-  {
    "id": "tt2380307",
    "type": "movie",
    "name": "Coco",
@@ -221,18 +137,19 @@
    ]
   },
   {
-   "id": "tt0910970",
+   "id": "tt4633694",
    "type": "movie",
-   "name": "WALL·E",
-   "poster": "https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
+   "name": "Spider-Man: Into the Spider-Verse",
+   "poster": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2008",
-   "released": "2008-06-26T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
-   "description": "After hundreds of lonely years of doing what he was built for, the curious and lovable robot WALL·E discovers a new purpose in life when he meets a sleek robot named EVE.",
+   "releaseInfo": "2018",
+   "released": "2018-12-06T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+   "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension.",
    "genres": [
     "Animation",
-    "Family",
+    "Action",
+    "Adventure",
     "Science Fiction"
    ]
   },
@@ -254,21 +171,54 @@
    ]
   },
   {
-   "id": "tt26443597",
+   "id": "tt29623480",
    "type": "movie",
-   "name": "Zootopia 2",
-   "poster": "https://image.tmdb.org/t/p/w500/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+   "name": "The Wild Robot",
+   "poster": "https://image.tmdb.org/t/p/w500/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2025",
-   "released": "2025-11-26T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
-   "description": "After cracking the biggest case in Zootopia's history, rookie cops Judy Hopps and Nick Wilde find themselves on the twisting trail of a great mystery when Gary De'Snake arrives and turns the animal metropolis upside down. To crack the case, Judy and Nick must go undercover to unexpected new parts of town, where their growing partnership is tested like never before.",
+   "releaseInfo": "2024",
+   "released": "2024-09-12T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+   "description": "After a shipwreck, an intelligent robot called Roz is stranded on an uninhabited island. To survive the harsh environment, Roz bonds with the island's animals and cares for an orphaned baby goose.",
    "genres": [
+    "Family",
+    "Animation",
+    "Science Fiction",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt32333324",
+   "type": "movie",
+   "name": "Batman: Knightfall Part 1: Knightfall",
+   "poster": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "released": "2026-06-23T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
+   "description": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
+   "genres": [
+    "Animation",
+    "Action",
     "Adventure",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt2709692",
+   "type": "movie",
+   "name": "The Grinch",
+   "poster": "https://image.tmdb.org/t/p/w500/Al7DMUp8bqUN4JwXVNxfJYyv5cH.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "released": "2018-11-08T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
+   "description": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things.",
+   "genres": [
     "Animation",
     "Comedy",
-    "Mystery",
-    "Family"
+    "Family",
+    "Fantasy"
    ]
   },
   {
@@ -322,55 +272,72 @@
    ]
   },
   {
-   "id": "tt29623480",
+   "id": "tt2096673",
    "type": "movie",
-   "name": "The Wild Robot",
-   "poster": "https://image.tmdb.org/t/p/w500/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+   "name": "Inside Out",
+   "poster": "https://image.tmdb.org/t/p/w500/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2024",
-   "released": "2024-09-12T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
-   "description": "After a shipwreck, an intelligent robot called Roz is stranded on an uninhabited island. To survive the harsh environment, Roz bonds with the island's animals and cares for an orphaned baby goose.",
+   "releaseInfo": "2015",
+   "released": "2015-06-17T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
+   "description": "When 11-year-old Riley moves to a new city, her Emotions team up to help her through the transition. Joy, Fear, Anger, Disgust and Sadness work together, but when Joy and Sadness get lost, they must journey through unfamiliar places to get back home.",
    "genres": [
-    "Family",
     "Animation",
-    "Science Fiction",
-    "Adventure"
+    "Family",
+    "Adventure",
+    "Drama",
+    "Comedy"
    ]
   },
   {
-   "id": "tt0126029",
+   "id": "tt0910970",
    "type": "movie",
-   "name": "Shrek",
-   "poster": "https://image.tmdb.org/t/p/w500/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
+   "name": "WALL·E",
+   "poster": "https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2001",
-   "released": "2001-05-18T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
-   "description": "It ain't easy bein' green -- especially if you're a likable (albeit smelly) ogre named Shrek. On a mission to retrieve a gorgeous princess from the clutches of a fire-breathing dragon, Shrek teams up with an unlikely compatriot -- a wisecracking donkey.",
+   "releaseInfo": "2008",
+   "released": "2008-06-26T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
+   "description": "After hundreds of lonely years of doing what he was built for, the curious and lovable robot WALL·E discovers a new purpose in life when he meets a sleek robot named EVE.",
    "genres": [
     "Animation",
-    "Comedy",
-    "Fantasy",
+    "Family",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt26443597",
+   "type": "movie",
+   "name": "Zootopia 2",
+   "poster": "https://image.tmdb.org/t/p/w500/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "released": "2025-11-26T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
+   "description": "After cracking the biggest case in Zootopia's history, rookie cops Judy Hopps and Nick Wilde find themselves on the twisting trail of a great mystery when Gary De'Snake arrives and turns the animal metropolis upside down. To crack the case, Judy and Nick must go undercover to unexpected new parts of town, where their growing partnership is tested like never before.",
+   "genres": [
     "Adventure",
+    "Animation",
+    "Comedy",
+    "Mystery",
     "Family"
    ]
   },
   {
-   "id": "tt0198781",
+   "id": "tt22022452",
    "type": "movie",
-   "name": "Monsters, Inc.",
-   "poster": "https://image.tmdb.org/t/p/w500/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+   "name": "Inside Out 2",
+   "poster": "https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2001",
-   "released": "2001-11-01T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/c7VbRPlev1bRfKvTxr98erw5T7B.jpg",
-   "description": "Lovable Sulley and his wisecracking sidekick Mike Wazowski are the top scare team at Monsters, Inc., the scream-processing factory in Monstropolis. When a little girl named Boo wanders into their world, it's the monsters who are scared silly, and it's up to Sulley and Mike to keep her out of sight and get her back home.",
+   "releaseInfo": "2024",
+   "released": "2024-06-11T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/xg27NrXi7VXCGUr7MG75UqLl6Vg.jpg",
+   "description": "Teenager Riley's mind headquarters is undergoing a sudden demolition to make room for something entirely unexpected: new Emotions! Joy, Sadness, Anger, Fear and Disgust, who’ve long been running a successful operation by all accounts, aren’t sure how to feel when Anxiety shows up. And it looks like she’s not alone.",
    "genres": [
     "Animation",
+    "Adventure",
     "Comedy",
-    "Family",
-    "Fantasy"
+    "Family"
    ]
   },
   {
@@ -387,109 +354,23 @@
     "Animation",
     "Action",
     "Fantasy",
-    "Drama",
-    "Horror"
-   ]
-  },
-  {
-   "id": "tt26443616",
-   "type": "movie",
-   "name": "Hoppers",
-   "poster": "https://image.tmdb.org/t/p/w500/pBDLAQTS2dvQ2lWMLX1NXXnWU0t.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "released": "2026-03-04T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
-   "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
-   "genres": [
-    "Animation",
-    "Adventure",
-    "Comedy",
-    "Family",
-    "Science Fiction"
-   ]
-  },
-  {
-   "id": "tt1049413",
-   "type": "movie",
-   "name": "Up",
-   "poster": "https://image.tmdb.org/t/p/w500/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "released": "2009-05-28T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
-   "description": "Carl Fredricksen spent his entire life dreaming of exploring the globe and experiencing life to its fullest. But at age 78, life seems to have passed him by, until a twist of fate (and a persistent 8-year old Wilderness Explorer named Russell) gives him a new lease on life.",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Adventure"
-   ]
-  },
-  {
-   "id": "tt0110357",
-   "type": "movie",
-   "name": "The Lion King",
-   "poster": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "released": "1994-06-15T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/wXsQvli6tWqja51pYxXNG1LFIGV.jpg",
-   "description": "Young lion prince Simba, eager to one day become king of the Pride Lands, grows up under the watchful eye of his father Mufasa; all the while his villainous uncle Scar conspires to take the throne for himself. Amid betrayal and tragedy, Simba must confront his past and find his rightful place in the Circle of Life.",
-   "genres": [
-    "Animation",
-    "Family",
     "Drama"
    ]
   },
   {
-   "id": "tt0120363",
+   "id": "tt0347149",
    "type": "movie",
-   "name": "Toy Story 2",
-   "poster": "https://image.tmdb.org/t/p/w500/4rbcp3ng8n1MKHjpeqW0L7Fnpzz.jpg",
+   "name": "Howl's Moving Castle",
+   "poster": "https://image.tmdb.org/t/p/w500/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1999",
-   "released": "1999-10-30T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/nsfVr4QbbunUrHINN9N7JdVAMTf.jpg",
-   "description": "Andy heads off to Cowboy Camp, leaving his toys to their own devices. Things shift into high gear when an obsessive toy collector named Al McWhiggen, owner of Al's Toy Barn kidnaps Woody. Andy's toys mount a daring rescue mission, Buzz Lightyear meets his match and Woody has to decide where he and his heart truly belong.",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt0107688",
-   "type": "movie",
-   "name": "The Nightmare Before Christmas",
-   "poster": "https://image.tmdb.org/t/p/w500/oQffRNjK8e19rF7xVYEN8ew0j7b.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "released": "1993-10-09T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/dSfrsjhqC6lYe7LYDYnzWeXZmEl.jpg",
-   "description": "Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning in his place. But, as the holiday approaches, Jack's rag-doll girlfriend Sally tries to foil his well-meaning yet misguided plans.",
+   "releaseInfo": "2004",
+   "released": "2004-09-09T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/nv5wwZou159v5OC61i4ElR7OqyY.jpg",
+   "description": "Sophie, a young milliner, is turned into an elderly woman by a witch who enters her shop and curses her. She encounters a wizard named Howl and gets caught up in his resistance to fighting for the king.",
    "genres": [
     "Fantasy",
     "Animation",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt2096673",
-   "type": "movie",
-   "name": "Inside Out",
-   "poster": "https://image.tmdb.org/t/p/w500/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "released": "2015-06-17T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
-   "description": "When 11-year-old Riley moves to a new city, her Emotions team up to help her through the transition. Joy, Fear, Anger, Disgust and Sadness work together, but when Joy and Sadness get lost, they must journey through unfamiliar places to get back home.",
-   "genres": [
-    "Animation",
-    "Family",
-    "Adventure",
-    "Drama",
-    "Comedy"
+    "Adventure"
    ]
   },
   {
@@ -511,48 +392,51 @@
    ]
   },
   {
-   "id": "tt0347149",
+   "id": "tt0126029",
    "type": "movie",
-   "name": "Howl's Moving Castle",
-   "poster": "https://image.tmdb.org/t/p/w500/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg",
+   "name": "Shrek",
+   "poster": "https://image.tmdb.org/t/p/w500/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2004",
-   "released": "2004-09-09T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/nv5wwZou159v5OC61i4ElR7OqyY.jpg",
-   "description": "Sophie, a young milliner, is turned into an elderly woman by a witch who enters her shop and curses her. She encounters a wizard named Howl and gets caught up in his resistance to fighting for the king.",
-   "genres": [
-    "Fantasy",
-    "Animation",
-    "Adventure"
-   ]
-  },
-  {
-   "id": "tt0382932",
-   "type": "movie",
-   "name": "Ratatouille",
-   "poster": "https://image.tmdb.org/t/p/w500/t3vaWRPSf6WjDSamIkKDs1iQWna.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "released": "2007-06-28T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
-   "description": "In one of Paris's finest restaurants, Remy, a determined young rat, dreams of becoming a renowned French chef. Torn between his family's wishes and his true calling, Remy and his pal Linguini set in motion a hilarious chain of events that turns the City of Lights upside down.",
+   "releaseInfo": "2001",
+   "released": "2001-05-18T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+   "description": "It ain't easy bein' green -- especially if you're a likable (albeit smelly) ogre named Shrek. On a mission to retrieve a gorgeous princess from the clutches of a fire-breathing dragon, Shrek teams up with an unlikely compatriot -- a wisecracking donkey.",
    "genres": [
     "Animation",
     "Comedy",
+    "Fantasy",
+    "Adventure",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt2948372",
+   "type": "movie",
+   "name": "Soul",
+   "poster": "https://image.tmdb.org/t/p/w500/hm58Jw4Lw8OIeECIq5qyPYhAeRJ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "released": "2020-12-25T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/rQaHA74pevnGsxcKGaoZVGWe9TC.jpg",
+   "description": "Joe Gardner is a middle school teacher with a love for jazz music. After a successful audition at the Half Note Club, he suddenly gets into an accident that separates his soul from his body and is transported to the You Seminar, a center in which souls develop and gain passions before being transported to a newborn child. Joe must enlist help from the other souls-in-training, like 22, a soul who has spent eons in the You Seminar, in order to get back to Earth.",
+   "genres": [
+    "Animation",
+    "Drama",
     "Family",
+    "Music",
     "Fantasy"
    ]
   },
   {
-   "id": "tt27613895",
+   "id": "tt0120363",
    "type": "movie",
-   "name": "GOAT",
-   "poster": "https://image.tmdb.org/t/p/w500/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
+   "name": "Toy Story 2",
+   "poster": "https://image.tmdb.org/t/p/w500/4rbcp3ng8n1MKHjpeqW0L7Fnpzz.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2026",
-   "released": "2026-02-11T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/vcM0CWnMGdOo6ty1iyt7zE1jtd6.jpg",
-   "description": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
+   "releaseInfo": "1999",
+   "released": "1999-10-30T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/nsfVr4QbbunUrHINN9N7JdVAMTf.jpg",
+   "description": "Andy heads off to Cowboy Camp, leaving his toys to their own devices. Things shift into high gear when an obsessive toy collector named Al McWhiggen, owner of Al's Toy Barn kidnaps Woody. Andy's toys mount a daring rescue mission, Buzz Lightyear meets his match and Woody has to decide where he and his heart truly belong.",
    "genres": [
     "Animation",
     "Comedy",
@@ -560,19 +444,53 @@
    ]
   },
   {
-   "id": "tt30472557",
+   "id": "tt26443616",
    "type": "movie",
-   "name": "Chainsaw Man - The Movie: Reze Arc",
-   "poster": "https://image.tmdb.org/t/p/w500/crBfxNvvsQV3rATX12EuX4W9ECo.jpg",
+   "name": "Hoppers",
+   "poster": "https://image.tmdb.org/t/p/w500/pBDLAQTS2dvQ2lWMLX1NXXnWU0t.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2025",
-   "released": "2025-09-19T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
-   "description": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos.",
+   "releaseInfo": "2026",
+   "released": "2026-03-04T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
+   "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
    "genres": [
     "Animation",
-    "Action",
-    "Romance",
+    "Adventure",
+    "Comedy",
+    "Family",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0110357",
+   "type": "movie",
+   "name": "The Lion King",
+   "poster": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "released": "1994-06-15T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/wXsQvli6tWqja51pYxXNG1LFIGV.jpg",
+   "description": "Young lion prince Simba, eager to one day become king of the Pride Lands, grows up under the watchful eye of his father Mufasa; all the while his villainous uncle Scar conspires to take the throne for himself. Amid betrayal and tragedy, Simba must confront his past and find his rightful place in the Circle of Life.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0198781",
+   "type": "movie",
+   "name": "Monsters, Inc.",
+   "poster": "https://image.tmdb.org/t/p/w500/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "released": "2001-11-01T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/c7VbRPlev1bRfKvTxr98erw5T7B.jpg",
+   "description": "Lovable Sulley and his wisecracking sidekick Mike Wazowski are the top scare team at Monsters, Inc., the scream-processing factory in Monstropolis. When a little girl named Boo wanders into their world, it's the monsters who are scared silly, and it's up to Sulley and Mike to keep her out of sight and get her back home.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
     "Fantasy"
    ]
   },
@@ -595,19 +513,154 @@
    ]
   },
   {
-   "id": "tt22022452",
+   "id": "tt1049413",
    "type": "movie",
-   "name": "Inside Out 2",
-   "poster": "https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
+   "name": "Up",
+   "poster": "https://image.tmdb.org/t/p/w500/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2024",
-   "released": "2024-06-11T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/xg27NrXi7VXCGUr7MG75UqLl6Vg.jpg",
-   "description": "Teenager Riley's mind headquarters is undergoing a sudden demolition to make room for something entirely unexpected: new Emotions! Joy, Sadness, Anger, Fear and Disgust, who’ve long been running a successful operation by all accounts, aren’t sure how to feel when Anxiety shows up. And it looks like she’s not alone.",
+   "releaseInfo": "2009",
+   "released": "2009-05-28T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
+   "description": "Carl Fredricksen spent his entire life dreaming of exploring the globe and experiencing life to its fullest. But at age 78, life seems to have passed him by, until a twist of fate (and a persistent 8-year old Wilderness Explorer named Russell) gives him a new lease on life.",
    "genres": [
     "Animation",
-    "Adventure",
     "Comedy",
+    "Family",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt0382932",
+   "type": "movie",
+   "name": "Ratatouille",
+   "poster": "https://image.tmdb.org/t/p/w500/t3vaWRPSf6WjDSamIkKDs1iQWna.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "released": "2007-06-28T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/qxGmHvmjlBlH5WZOhdHEHAjHaMB.jpg",
+   "description": "In one of Paris's finest restaurants, Remy, a determined young rat, dreams of becoming a renowned French chef. Torn between his family's wishes and his true calling, Remy and his pal Linguini set in motion a hilarious chain of events that turns the City of Lights upside down.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0266543",
+   "type": "movie",
+   "name": "Finding Nemo",
+   "poster": "https://image.tmdb.org/t/p/w500/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "released": "2003-05-30T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+   "description": "Nemo, an adventurous young clownfish, is unexpectedly taken from his Great Barrier Reef home to a dentist's office aquarium. It's up to his worrisome father Marlin and a friendly but forgetful fish Dory to bring Nemo home -- meeting vegetarian sharks, surfer dude turtles, hypnotic jellyfish, hungry seagulls, and more along the way.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt4729430",
+   "type": "movie",
+   "name": "Klaus",
+   "poster": "https://image.tmdb.org/t/p/w500/q125RHUDgR4gjwh1QkfYuJLYkL.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "released": "2019-11-08T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
+   "description": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it.",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt4772188",
+   "type": "movie",
+   "name": "Flow",
+   "poster": "https://image.tmdb.org/t/p/w500/z2sG41PxfL1hnL1mHbxzSREUtOf.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "released": "2024-08-29T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg",
+   "description": "A solitary cat, displaced by a great flood, finds refuge on a boat with various species and must navigate the challenges of adapting to a transformed world together.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0338348",
+   "type": "movie",
+   "name": "The Polar Express",
+   "poster": "https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "released": "2004-11-10T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+   "description": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0317705",
+   "type": "movie",
+   "name": "The Incredibles",
+   "poster": "https://image.tmdb.org/t/p/w500/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "released": "2004-10-27T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+   "description": "Bob Parr has given up his superhero days to log in time as an insurance adjuster and raise his three children with his formerly heroic wife in suburbia. But when he receives a mysterious assignment, it's time to get back into costume.",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt29552248",
+   "type": "movie",
+   "name": "Swapped",
+   "poster": "https://image.tmdb.org/t/p/w500/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "released": "2026-05-01T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/zMwhWailP1WY7sb6AoE6b8ugoy.jpg",
+   "description": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat—one that could endanger not only their species, but the entire valley they call home.",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt1323594",
+   "type": "movie",
+   "name": "Despicable Me",
+   "poster": "https://image.tmdb.org/t/p/w500/b1BT309QWjtFUlJPLmXmrcHOWEL.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "released": "2010-07-08T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/2XSeKDmIa2KxaiJy4J9e8FrIZhk.jpg",
+   "description": "Determined to prove he's the world's greatest supervillain, Gru hatches an audacious plan to steal the Moon. To pull it off, he adopts three orphaned girls—Margo, Edith, and Agnes—intending to use them as pawns in his scheme. But the unexpected bond they form forces him to question the criminal life he's always known.",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Crime",
+    "Science Fiction",
     "Family"
    ]
   },
@@ -627,56 +680,6 @@
     "Animation",
     "Action",
     "Comedy"
-   ]
-  },
-  {
-   "id": "tt36583977",
-   "type": "movie",
-   "name": "Forgotten Island",
-   "poster": "https://image.tmdb.org/t/p/w500/myd1K3gefdNAWFsGNRDdMeiK9Qg.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "released": "2026-09-10T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
-   "description": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
-   "genres": [
-    "Animation",
-    "Fantasy",
-    "Adventure",
-    "Family",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt0119698",
-   "type": "movie",
-   "name": "Princess Mononoke",
-   "poster": "https://image.tmdb.org/t/p/w500/cMYCDADoLKLbB83g4WnJegaZimC.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "released": "1997-07-12T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/gl0jzn4BupSbL2qMVeqrjKkF9Js.jpg",
-   "description": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure. Along the way, he encounters San, a young human woman fighting to protect the forest, and Lady Eboshi, who is trying to destroy it. Ashitaka must find a way to bring balance to this conflict.",
-   "genres": [
-    "Adventure",
-    "Fantasy",
-    "Animation"
-   ]
-  },
-  {
-   "id": "tt0266543",
-   "type": "movie",
-   "name": "Finding Nemo",
-   "poster": "https://image.tmdb.org/t/p/w500/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "released": "2003-05-30T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
-   "description": "Nemo, an adventurous young clownfish, is unexpectedly taken from his Great Barrier Reef home to a dentist's office aquarium. It's up to his worrisome father Marlin and a friendly but forgetful fish Dory to bring Nemo home -- meeting vegetarian sharks, surfer dude turtles, hypnotic jellyfish, hungry seagulls, and more along the way.",
-   "genres": [
-    "Animation",
-    "Family",
-    "Adventure"
    ]
   }
  ]

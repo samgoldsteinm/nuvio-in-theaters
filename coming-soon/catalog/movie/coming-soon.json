@@ -8,8 +8,8 @@
    "posterShape": "poster",
    "releaseInfo": "2027",
    "released": "2027-01-08T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-   "description": "In theaters January 8, 2027. In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+   "background": "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
+   "description": "In theaters January 8, 2027. When brilliant computer scientist Ilya Sutskever makes an historic breakthrough, he partners with Bay Area tech entrepreneur Sam Altman, which kicks off an AI arms race.",
    "genres": [
     "Drama",
     "Comedy"
@@ -55,7 +55,7 @@
    "posterShape": "poster",
    "releaseInfo": "2027",
    "released": "2027-01-15T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/6wg1yoSjhPZCTuTCJDYg97aB5Ar.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/jc99hPAJ5hykOwMwg9J5yDbFHxN.jpg",
    "description": "In theaters January 15, 2027. After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
    "genres": [
     "Horror",
@@ -76,6 +76,21 @@
     "Action",
     "Crime",
     "Thriller"
+   ]
+  },
+  {
+   "id": "tt27052307",
+   "type": "movie",
+   "name": "Maserati: The Brothers",
+   "poster": "https://image.tmdb.org/t/p/w500/UR3OkO9vUCjzMZI8DHDTowzBAy.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2027",
+   "released": "2027-01-29T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/2DFlJCi9QtRQSVcNdnPvOvLcH0A.jpg",
+   "description": "In theaters January 29, 2027. Chronicles the Maserati family's journey, from its founding in 1914 to becoming a renowned Italian luxury car manufacturer, alongside rivals Ferrari and Lamborghini.",
+   "genres": [
+    "Drama",
+    "History"
    ]
   },
   {
@@ -118,7 +133,7 @@
    "posterShape": "poster",
    "releaseInfo": "2027",
    "released": "2027-02-05T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/v7kL3an4ornAOWOxZucZilfTDbR.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/glgG9e7D8Dt2lgacRivTNXXXpQl.jpg",
    "description": "In theaters February 5, 2027. When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
    "genres": [
     "Romance",
@@ -211,7 +226,7 @@
    "id": "tt26443610",
    "type": "movie",
    "name": "Gatto",
-   "poster": "https://image.tmdb.org/t/p/w500/jNDWZ8hV7LHATIhaA3pDV5iWWcZ.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/sPxU3gfl4p5LJula9G9Ap0K0ESc.jpg",
    "posterShape": "poster",
    "releaseInfo": "2027",
    "released": "2027-03-05T00:00:00.000Z",
@@ -244,7 +259,7 @@
    "id": "tt32492552",
    "type": "movie",
    "name": "The Exorcist: Martyrs",
-   "poster": "https://image.tmdb.org/t/p/w500/po4sBLwLy5gFmJaVWumsOf3KU5a.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/i3kvS445sWWIhuxgXywPuUcsoP0.jpg",
    "posterShape": "poster",
    "releaseInfo": "2027",
    "released": "2027-03-12T00:00:00.000Z",
@@ -276,11 +291,11 @@
    "id": "tt4540534",
    "type": "movie",
    "name": "The Nightingale",
-   "poster": "https://image.tmdb.org/t/p/w500/riRTpweWJjbeTjxHxnwFUBRQUp7.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/b6CN8AAjev9ud7z9DXCKk0ipAsm.jpg",
    "posterShape": "poster",
    "releaseInfo": "2027",
    "released": "2027-03-19T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/q7MGYSDVZ0WB1Z1Cx5X8jtUbwza.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/8FdubY8urgN3Yq6eGSLkv0F1TQK.jpg",
    "description": "In theaters March 19, 2027. Two sisters are forced to embark on separate courageous, dangerous paths in a fight for survival and freedom during World War II.",
    "genres": [
     "Drama"
@@ -373,8 +388,8 @@
    "posterShape": "poster",
    "releaseInfo": "2027",
    "released": "2027-04-30T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/aquTdNuaS2wHOl7FPLMIRTOpIGg.jpg",
-   "description": "In theaters April 30, 2027. A live-action adaptation of Nintendo's Legend of Zelda video game series.",
+   "background": "https://image.tmdb.org/t/p/w1280/r7oFHcqNHbedefw5fPh9ETfTZK5.jpg",
+   "description": "In theaters April 30, 2027. A live-action adaptation of the video game franchise. ‘The Legend of Zelda’ follows Link, a young warrior destined to protect the magical kingdom of Hyrule from the forces of darkness. The land is under threat from Ganon, a ruthless warlord who seeks the Triforce—an ancient relic said to grant limitless power. To stop him, Link must embark on a perilous journey, battling monstrous creatures, exploring treacherous dungeons, and solving intricate puzzles to uncover sacred artifacts that can aid him in his quest.",
    "genres": [
     "Action",
     "Adventure",
@@ -418,27 +433,13 @@
    "posterShape": "poster",
    "releaseInfo": "2027",
    "released": "2027-05-21T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/lldw2h0FgIj7Ad96JKJ25s5pFoO.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/4abViR21aToP3xty8K2ujPh1EMl.jpg",
    "description": "In theaters May 21, 2027. Two years after Hiccup, Toothless, Astrid, and their friends united Vikings and dragons, harmony reigns on the island of Berk. Chief Stoick the Vast is now beginning to prepare Hiccup to lead, even if Hiccup himself isn’t quite sure about that plan. He would much rather be traveling the wider world with Toothless, helping to resolve human-dragon conflicts beyond Berk, and that goal will lead him to a life-changing discovery. However, a new threat is brewing. A vengeful warlord, who harbors a simmering rage toward Hiccup’s family, is building an army powerful enough to destroy the peace that Hiccup and his friends fought to create. Now, all of Berk must bring together everything they know about dragons and justice to protect the people, and dragons, they most love.",
    "genres": [
     "Fantasy",
     "Family",
     "Action",
     "Adventure"
-   ]
-  },
-  {
-   "id": "tt37897207",
-   "type": "movie",
-   "name": "The Revenge of La Llorona",
-   "poster": "https://image.tmdb.org/t/p/w500/tkfqRt8bmBbZl2LSzJRxB0LK0QT.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2027",
-   "released": "2027-05-21T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/l9o48ZIdxgG88G9Ex6Ui9xLfvw1.jpg",
-   "description": "In theaters May 21, 2027. When the vengeful spirit of La Llorona returns, the already fractured Olvera family must confront their past and join forces with their estranged curandero grandfather to battle ancient evils… before the Weeping Woman destroys their family forever. However, they soon discover that defeating one supernatural force may require summoning another in this haunting tale of folklore, family bonds and survival.",
-   "genres": [
-    "Horror"
    ]
   },
   {
@@ -490,6 +491,24 @@
     "Action",
     "Adventure",
     "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt6113186",
+   "type": "movie",
+   "name": "Shrek 5",
+   "poster": "https://image.tmdb.org/t/p/w500/8XwmMjwiQ91Rm0eU4AcxyFA3XUZ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2027",
+   "released": "2027-06-30T00:00:00.000Z",
+   "background": "https://image.tmdb.org/t/p/w1280/wHbZr627WHFPMpfskRwX6NBgjxv.jpg",
+   "description": "In theaters June 30, 2027. Shrek, Donkey and Fiona team up for another whirlwind, big-city adventure—this time, along with Fiona and their sons Fergus and Farkle, they travel to the magical city of Further, Further Away to rescue Felicia, who has left the swamp to learn magic.",
+   "genres": [
+    "Comedy",
+    "Animation",
+    "Fantasy",
+    "Adventure",
+    "Family"
    ]
   }
  ]

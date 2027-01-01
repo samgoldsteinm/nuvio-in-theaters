@@ -4,11 +4,11 @@
       "id": "tt21357150",
       "type": "movie",
       "name": "Avengers: Doomsday",
-      "poster": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
       "released": "2026-12-18T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
       "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "genres": [
         "Science Fiction",
@@ -24,27 +24,12 @@
       "posterShape": "poster",
       "releaseInfo": "2026",
       "released": "2026-12-18T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
       "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "genres": [
         "Science Fiction",
         "Drama",
         "Action"
-      ]
-    },
-    {
-      "id": "tt38686316",
-      "type": "movie",
-      "name": "Ghost Soldier",
-      "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "released": "2026-11-11T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-      "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-      "genres": [
-        "Action",
-        "Thriller"
       ]
     },
     {
@@ -65,21 +50,6 @@
       ]
     },
     {
-      "id": "tt38773219",
-      "type": "movie",
-      "name": "Ebenezer",
-      "poster": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "released": "2026-11-13T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-      "genres": [
-        "Fantasy",
-        "Comedy"
-      ]
-    },
-    {
       "id": "tt35514120",
       "type": "movie",
       "name": "Werwulf",
@@ -87,10 +57,26 @@
       "posterShape": "poster",
       "releaseInfo": "2026",
       "released": "2026-12-25T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1FJ1T657TcQFqavlf4blZayajOr.jpg",
       "description": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "genres": [
         "Horror"
+      ]
+    },
+    {
+      "id": "tt26439541",
+      "type": "movie",
+      "name": "Irandu Vaanam",
+      "poster": "https://image.tmdb.org/t/p/w500/yebcpkAmZBU2m9JpFUkPwPatgWe.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-12-30T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/hr0N6ce18nYY4TGjirYehHq3ANB.jpg",
+      "description": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Fantasy"
       ]
     },
     {
@@ -120,26 +106,27 @@
       "background": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "description": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy",
         "Family",
         "Science Fiction"
       ]
     },
     {
-      "id": "tt31450459",
+      "id": "tt34384661",
       "type": "movie",
-      "name": "Digger",
-      "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "name": "Godzilla Minus Zero",
+      "poster": "https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "released": "2026-10-02T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
-      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "released": "2026-11-06T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+      "description": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "genres": [
-        "Drama",
-        "Comedy"
+        "Science Fiction",
+        "Horror",
+        "Action"
       ]
     },
     {
@@ -161,34 +148,19 @@
       ]
     },
     {
-      "id": "tt34966140",
+      "id": "tt34718200",
       "type": "movie",
-      "name": "Focker In-Law",
-      "poster": "https://image.tmdb.org/t/p/w500/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+      "name": "The Debut",
+      "poster": "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "released": "2026-11-25T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-      "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+      "released": "2026-12-25T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
+      "description": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show's domineering director.",
       "genres": [
+        "Music",
         "Comedy",
-        "Romance"
-      ]
-    },
-    {
-      "id": "tt34384661",
-      "type": "movie",
-      "name": "Godzilla Minus Zero",
-      "poster": "https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "released": "2026-11-06T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-      "description": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-      "genres": [
-        "Science Fiction",
-        "Horror",
-        "Action"
+        "Drama"
       ]
     },
     {
@@ -206,32 +178,18 @@
       ]
     },
     {
-      "id": "tt32432428",
+      "id": "tt15799564",
       "type": "movie",
-      "name": "Violent Night 2",
-      "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+      "name": "Wild Horse Nine",
+      "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "released": "2026-12-04T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-      "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+      "released": "2026-11-06T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+      "description": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
       "genres": [
-        "Action",
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tt34491649",
-      "type": "movie",
-      "name": "Zero A.D.: The Birth of Christ",
-      "poster": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "released": "2026-12-11T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
-      "description": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
-      "genres": [
-        "Drama",
+        "Comedy",
+        "Crime",
         "Thriller"
       ]
     },
@@ -252,19 +210,18 @@
       ]
     },
     {
-      "id": "tt15799564",
+      "id": "tt32432428",
       "type": "movie",
-      "name": "Wild Horse Nine",
-      "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+      "name": "Violent Night 2",
+      "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "released": "2026-11-06T00:00:00.000Z",
-      "background": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
-      "description": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+      "released": "2026-12-04T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
       "genres": [
-        "Comedy",
-        "Crime",
-        "Thriller"
+        "Action",
+        "Comedy"
       ]
     },
     {
@@ -281,6 +238,21 @@
         "Horror",
         "Action",
         "Science Fiction"
+      ]
+    },
+    {
+      "id": "tt34491649",
+      "type": "movie",
+      "name": "Zero A.D.: The Birth of Christ",
+      "poster": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "released": "2026-12-11T00:00:00.000Z",
+      "background": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+      "description": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+      "genres": [
+        "Drama",
+        "Thriller"
       ]
     }
   ]

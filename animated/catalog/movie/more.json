@@ -385,22 +385,6 @@
    ]
   },
   {
-   "id": "tt6739094",
-   "type": "movie",
-   "name": "Invader Zim: Enter the Florpus",
-   "poster": "https://image.tmdb.org/t/p/w500/lYy5EBxl8cwpyejcy85LgSdf34m.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "released": "2019-08-16T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/1CDdClx0DGembBYjRWFH7HB2uff.jpg",
-   "description": "ZIM discovers his almighty leaders never had any intention of coming to Earth and he loses confidence in himself for the first time in his life, which is the big break his human nemesis, Dib has been waiting for.",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Science Fiction"
-   ]
-  },
-  {
    "id": "tt6348138",
    "type": "movie",
    "name": "Missing Link",
@@ -839,7 +823,7 @@
    "posterShape": "poster",
    "releaseInfo": "2009",
    "released": "2009-06-26T00:00:00.000Z",
-   "background": "https://image.tmdb.org/t/p/w1280/o0zPARvs47f0UhAJuUqdQsyQaji.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/qiVAZvKejxWHfcX9ybV7YjpulMC.jpg",
    "description": "Times are changing for Manny the moody mammoth, Sid the motor mouthed sloth and Diego the crafty saber-toothed tiger. Life heats up for our heroes when they meet some new and none-too-friendly neighbors – the mighty dinosaurs.",
    "genres": [
     "Animation",
